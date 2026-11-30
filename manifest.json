@@ -1,12 +1,14 @@
 {
-  "name": "ملعب - منصة الألعاب",
+  "name": "ملعب – منصة الألعاب والتطبيقات",
   "short_name": "ملعب",
-  "start_url": ".",
-  "display": "standalone",
-  "background_color": "#0f1226",
-  "theme_color": "#0f1226",
+  "description": "منصة موحدة تجمع كل الألعاب والتطبيقات والأدوات العربية.",
   "lang": "ar",
   "dir": "rtl",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
   "icons": [
     {
       "src": "icon.svg",
