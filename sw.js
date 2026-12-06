@@ -1,4 +1,4 @@
-const CACHE = "playhub-unified-v2";
+const CACHE = "playhub-unified-v3";
 const CORE = ["./", "index.html", "manifest.json", "icon.svg", "install.js", "offline.html", "config.js", "games.js", "games2.js", "games3.js", "app.js"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
