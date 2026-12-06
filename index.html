@@ -3,33 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>try{var t=localStorage.getItem("playhub_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
 <title>ملعب – منصة الألعاب والتطبيقات</title>
-<meta name="description" content="منصة موحدة تجمع كل ألعاب وتطبيقات وأدوات محمد السيد العربية في مكان واحد — 94 مشروعاً.">
+<meta name="description" content="منصة موحدة تجمع كل ألعاب وتطبيقات وأدوات محمد السيد العربية في مكان واحد — 92 مشروعاً.">
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.json">
 <style>
-:root{--bg:#0b1020;--card:#151c33;--text:#eef1ff;--muted:#9aa7c7;--accent:#f5c542;--games:#7c5cff;--apps:#00b4a2;--tools:#ff7a59;--border:#2a3557;--card-border:#232d4d;--repo:#6f7da3;--toast-bg:#1d2a52;--toast-text:#eef1ff;--icon-bg:#232d4d}
-html[data-theme="light"]{--bg:#f2f5fc;--card:#ffffff;--text:#16203c;--muted:#5a6a8f;--border:#c9d4ec;--card-border:#dde5f5;--repo:#7d8fb5;--toast-bg:#16203c;--toast-text:#ffffff;--icon-bg:#e6ecf9}
+:root{--bg:#0b1020;--card:#151c33;--text:#eef1ff;--muted:#9aa7c7;--accent:#f5c542;--games:#7c5cff;--apps:#00b4a2;--tools:#ff7a59}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text)}
 header{padding:24px 16px 8px;text-align:center}h1{margin:0 0 6px;font-size:1.7rem}header p{color:var(--muted);margin:0}
 .controls{position:sticky;top:0;background:var(--bg);padding:12px 16px;z-index:5}
-#search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:1rem}
+#search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid #2a3557;background:var(--card);color:var(--text);font-size:1rem}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.chips button{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:7px 16px;cursor:pointer;font-size:.95rem}
+.chips button{border:1px solid #2a3557;background:var(--card);color:var(--text);border-radius:999px;padding:7px 16px;cursor:pointer;font-size:.95rem}
 .chips button.active{background:var(--accent);color:#1a1a1a;border-color:var(--accent);font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;padding:8px 16px 32px}
-.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.card{background:var(--card);border:1px solid #232d4d;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px}
 .card-top{display:flex;justify-content:space-between;align-items:center}
 .chip{font-size:.75rem;padding:3px 10px;border-radius:999px;color:#fff}
 .chip.games{background:var(--games)}.chip.apps{background:var(--apps)}.chip.tools{background:var(--tools)}
 .fav{background:none;border:none;color:var(--accent);font-size:1.3rem;cursor:pointer;line-height:1}
-.card h3{margin:0;font-size:1.05rem}.cat{color:var(--muted);margin:0;font-size:.85rem}.repo{color:var(--repo);margin:0;font-size:.75rem;text-align:left}
+.card h3{margin:0;font-size:1.05rem}.cat{color:var(--muted);margin:0;font-size:.85rem}.repo{color:#6f7da3;margin:0;font-size:.75rem;text-align:left}
 .open{margin-top:auto;text-align:center;background:var(--accent);color:#1a1a1a;text-decoration:none;font-weight:700;border-radius:10px;padding:9px}
-#installBtn{background:var(--accent);color:#1a1a1a;border:none;border-radius:12px;padding:12px 22px;font-weight:700;cursor:pointer;font-size:1rem;font-family:inherit}
-#installWrap{display:none;align-items:center;gap:6px;justify-content:center;margin-top:14px}
-#installClose{background:none;border:none;color:var(--muted);font-size:1rem;cursor:pointer;padding:4px;line-height:1}
+#installBtn{display:none;margin:14px auto 0;background:var(--accent);color:#1a1a1a;border:none;border-radius:12px;padding:12px 22px;font-weight:700;cursor:pointer;font-size:1rem}
 #empty{display:none;text-align:center;color:var(--muted);padding:24px}
 footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
 
@@ -37,264 +33,248 @@ footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
 .acts{display:inline-flex;gap:2px;align-items:center}
 .share{background:none;border:none;font-size:1.02rem;cursor:pointer;line-height:1;padding:2px}
 .sortrow{display:flex;gap:8px;align-items:center;margin-top:10px;color:var(--muted);font-size:.9rem;font-weight:700}
-.sortrow select{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:7px 10px;font-family:inherit;font-size:.92rem}
+.sortrow select{background:var(--card);color:var(--text);border:1px solid #2a3557;border-radius:10px;padding:7px 10px;font-family:inherit;font-size:.92rem}
 #resCount{color:var(--muted);font-size:.85rem;padding:10px 16px 0;margin:0}
 #recentBox{padding:12px 16px 0}
 #recentBox h2{font-size:1rem;margin:0 0 8px}
 #recentRow{display:flex;gap:8px;flex-wrap:wrap}
-.recent-chip{background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.88rem}
+.recent-chip{background:var(--card);border:1px solid #2a3557;color:var(--text);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.88rem}
 .recent-chip:hover{border-color:var(--accent)}
 #empty button{margin-inline-start:8px;background:var(--accent);color:#1a1a1a;border:none;border-radius:10px;padding:7px 16px;font-weight:700;cursor:pointer;font-family:inherit}
-.toast{position:fixed;bottom:18px;right:50%;transform:translateX(50%);background:var(--toast-bg);color:var(--toast-text);border:1px solid var(--border);padding:10px 18px;border-radius:12px;z-index:50;font-weight:700;max-width:90vw;text-align:center}
+.toast{position:fixed;bottom:18px;right:50%;transform:translateX(50%);background:#1d2a52;color:var(--text);border:1px solid #2a3557;padding:10px 18px;border-radius:12px;z-index:50;font-weight:700;max-width:90vw;text-align:center}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.title-row{display:flex;align-items:center;gap:10px}
-.card-icon{width:42px;height:42px;border-radius:11px;object-fit:cover;background:var(--icon-bg);flex:none}
-.tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:2px 10px;font-size:.75rem;cursor:pointer;font-family:inherit}
-.tag:hover{border-color:var(--accent);color:var(--text)}
-.tag.active{background:var(--accent);color:#1a1a1a;border-color:var(--accent);font-weight:700}
-.opens{color:var(--muted);margin:0;font-size:.78rem}
-.card.picked{outline:3px solid var(--accent);outline-offset:2px}
-.header-btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
-.hbtn{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:12px;padding:9px 16px;font-weight:700;cursor:pointer;font-size:.95rem;font-family:inherit}
-.hbtn:hover{border-color:var(--accent)}
-.randbtn{background:var(--accent);color:#1a1a1a;border:1px solid var(--accent);border-radius:10px;padding:7px 14px;font-weight:700;cursor:pointer;font-family:inherit;font-size:.92rem}
-#tagBar{display:none;align-items:center;gap:8px;padding:10px 16px 0;color:var(--muted);font-size:.88rem;font-weight:700}
-#tagBar button{background:var(--accent);color:#1a1a1a;border:none;border-radius:999px;padding:3px 12px;font-weight:700;cursor:pointer;font-family:inherit}
-@media print{
-body{background:#fff;color:#000}
-.controls,#recentBox,#installWrap,.header-btns,.acts,#resCount,#tagBar,.toast,.tags{display:none!important}
-.grid{display:block;padding:0}
-.card{border:1px solid #bbb;background:#fff;color:#000;break-inside:avoid;margin:0 0 10px}
-.card-icon{display:none}
-.cat,.repo,.opens{color:#444}
-.open{background:none;color:#000;text-align:right;padding:0;font-weight:400}
-.open::after{content:" — " attr(href);font-size:.8rem;color:#555}
-footer{color:#444}
-}
 </style>
 </head>
 <body>
 <header>
 <h1>ملعب – منصة الألعاب والتطبيقات</h1>
-<p id="heroSub">كل الألعاب والتطبيقات والأدوات العربية في مكان واحد — 94 مشروعاً</p>
-<div class="header-btns">
-<button id="themeBtn" class="hbtn" type="button" aria-label="تبديل المظهر">☀️ المظهر الفاتح</button>
-<button id="shareHubBtn" class="hbtn" type="button">🔗 شارك المنصة</button>
-</div>
+<p id="heroSub">كل الألعاب والتطبيقات والأدوات العربية في مكان واحد — 92 مشروعاً</p>
 <button id="installBtn" type="button">تثبيت المنصة على الجهاز</button>
 </header>
 <div class="controls">
-<input id="search" type="search" placeholder="ابحث عن لعبة أو تطبيق…" aria-label="بحث" title="اضغط / للبحث السريع">
+<input id="search" type="search" placeholder="ابحث عن لعبة أو تطبيق…" aria-label="بحث">
 <div class="chips" id="chips">
-<button type="button" data-filter="all" class="active">الكل (94)</button>
+<button type="button" data-filter="all" class="active">الكل (92)</button>
 <button type="button" data-filter="games">ألعاب (45)</button>
-<button type="button" data-filter="apps">تطبيقات (47)</button>
+<button type="button" data-filter="apps">تطبيقات (45)</button>
 <button type="button" data-filter="tools">أدوات (2)</button>
 <button type="button" data-filter="new">🆕 جديد</button>
 <button type="button" data-filter="favs">المفضلة ★</button>
 </div>
-<div class="sortrow"><label for="sortSel">ترتيب:</label><select id="sortSel" aria-label="ترتيب النتائج"><option value="default">الافتراضي</option><option value="name-asc">الاسم (أ-ي)</option><option value="name-desc">الاسم (ي-أ)</option><option value="most-opened">الأكثر فتحاً</option></select><button id="randBtn" class="randbtn" type="button">🎲 لعبة عشوائية</button></div>
+<div class="sortrow"><label for="sortSel">ترتيب:</label><select id="sortSel" aria-label="ترتيب النتائج"><option value="default">الافتراضي</option><option value="name-asc">الاسم (أ-ي)</option><option value="name-desc">الاسم (ي-أ)</option></select></div>
 </div>
-<div id="tagBar"><span id="tagBarText"></span><button id="tagClear" type="button">✕ إلغاء</button></div>
 <section id="recentBox" hidden><h2>🕘 فتحتها قريباً</h2><div id="recentRow"></div></section>
 <p id="resCount" aria-live="polite"></p>
 <main class="grid" id="grid">
-<article class="card" data-group="apps" data-repo="daily-muslim-app" data-icon="icons/icon-512.png" data-new="1" data-search="يومي المسلم daily-muslim-app عادات / حياة يومية أذكار صلاة مسبحة دعاء">
+<article class="card" data-group="apps" data-repo="daily-muslim-app" data-new="1" data-search="يومي المسلم daily-muslim-app عادات / حياة يومية أذكار صلاة مسبحة دعاء">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">🆕 جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>يومي المسلم</h3>
   <p class="cat">عادات / حياة يومية</p>
   <p class="repo" dir="ltr">daily-muslim-app</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/daily-muslim-app/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="arabic-explainer-studio" data-icon="icon-512.png" data-new="1" data-search="استوديو الشرح بالعربي arabic-explainer-studio استوديو / صانع محتوى شرح فيديو تعليم">
+<article class="card" data-group="apps" data-repo="arabic-explainer-studio" data-new="1" data-search="استوديو الشرح بالعربي arabic-explainer-studio استوديو / صانع محتوى شرح فيديو تعليم">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">🆕 جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو الشرح بالعربي</h3>
   <p class="cat">استوديو / صانع محتوى</p>
   <p class="repo" dir="ltr">arabic-explainer-studio</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/arabic-explainer-studio/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="arena-online-v2" data-icon="icon-512.png" data-new="1" data-search="ساحة الأبطال v2 arena-online-v2 لعبة متصفح 2d / تفاعلية أونلاين جماعية قتال">
+<article class="card" data-group="games" data-repo="arena-online-v2" data-new="1" data-search="ساحة الأبطال v2 arena-online-v2 لعبة متصفح 2d / تفاعلية أونلاين جماعية قتال">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="new-badge">🆕 جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ساحة الأبطال v2</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">arena-online-v2</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/arena-online-v2/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="shop-toolkit-ar" data-icon="icon-512.png" data-new="1" data-search="أداة المحل shop-toolkit-ar أداة إنتاجية / خدمة عربية محل طلبات مخزون">
+<article class="card" data-group="apps" data-repo="shop-toolkit-ar" data-new="1" data-search="أداة المحل shop-toolkit-ar أداة إنتاجية / خدمة عربية محل طلبات مخزون">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">🆕 جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>أداة المحل</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">shop-toolkit-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/shop-toolkit-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="aadati-pro" data-icon="icons/icon-512.png" data-search="عاداتي — عاداتك، مستوياتك، وأوسمتك aadati-pro عادات / حياة يومية">
+<article class="card" data-group="apps" data-repo="mohamedelsayed16399-bit.github.io" data-search="منصّة محمد | ألعاب وتطبيقات mohamedelsayed16399-bit.github.io منصة جامعة / hub">
+  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
+  <h3>منصّة محمد | ألعاب وتطبيقات</h3>
+  <p class="cat">منصة جامعة / Hub</p>
+  <p class="repo" dir="ltr">mohamedelsayed16399-bit.github.io</p>
+  <a class="open" href="https://mohamedelsayed16399-bit.github.io/" target="_blank" rel="noopener">افتح الآن</a>
+</article>
+<article class="card" data-group="apps" data-repo="aadati-pro" data-search="عاداتي — عاداتك، مستوياتك، وأوسمتك aadati-pro عادات / حياة يومية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عاداتي — عاداتك، مستوياتك، وأوسمتك</h3>
   <p class="cat">عادات / حياة يومية</p>
   <p class="repo" dir="ltr">aadati-pro</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/aadati-pro/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="arabic-snake-game" data-icon="icon.svg" data-search="لعبة الثعبان arabic-snake-game لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="arabic-snake-game" data-search="لعبة الثعبان arabic-snake-game لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>لعبة الثعبان</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">arabic-snake-game</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/arabic-snake-game/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="masareefy" data-icon="icon-512.png" data-search="مصاريفي — متتبع المصاريف والميزانية masareefy أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="masareefy" data-search="مصاريفي — متتبع المصاريف والميزانية masareefy أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مصاريفي — متتبع المصاريف والميزانية</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">masareefy</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/masareefy/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="harb-el-cards" data-icon="icon-512.png" data-search="حرب البطاقات — لعبة بطاقات روغ‑لايك عربية harb-el-cards لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="harb-el-cards" data-search="حرب البطاقات — لعبة بطاقات روغ‑لايك عربية harb-el-cards لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حرب البطاقات — لعبة بطاقات روغ‑لايك عربية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">harb-el-cards</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/harb-el-cards/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="hafez-cards" data-icon="icon-512.png" data-search="حافظ — احفظ الإنجليزي كل يوم hafez-cards تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="hafez-cards" data-search="حافظ — احفظ الإنجليزي كل يوم hafez-cards تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حافظ — احفظ الإنجليزي كل يوم</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">hafez-cards</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/hafez-cards/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="ikhtar-moghamartak-ar" data-icon="icon-512.png" data-search="اختار مغامرتك | قصص تفاعلية عربية ikhtar-moghamartak-ar تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="ikhtar-moghamartak-ar" data-search="اختار مغامرتك | قصص تفاعلية عربية ikhtar-moghamartak-ar تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>اختار مغامرتك | قصص تفاعلية عربية</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">ikhtar-moghamartak-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/ikhtar-moghamartak-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="iqaa-game" data-icon="icons/icon-512.png" data-search="إيقاع | لعبة الإيقاع العربية iqaa-game لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="iqaa-game" data-search="إيقاع | لعبة الإيقاع العربية iqaa-game لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>إيقاع | لعبة الإيقاع العربية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">iqaa-game</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/iqaa-game/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="marsama-ar" data-icon="icons/icon-512.png" data-search="مرسمة — استوديو رسم البكسل marsama-ar استوديو / صانع محتوى">
+<article class="card" data-group="apps" data-repo="marsama-ar" data-search="مرسمة — استوديو رسم البكسل marsama-ar استوديو / صانع محتوى">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مرسمة — استوديو رسم البكسل</h3>
   <p class="cat">استوديو / صانع محتوى</p>
   <p class="repo" dir="ltr">marsama-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/marsama-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="kalemat-alyoum-ar" data-icon="icon-512.png" data-search="كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم kalemat-alyoum-ar تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="kalemat-alyoum-ar" data-search="كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم kalemat-alyoum-ar تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">kalemat-alyoum-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/kalemat-alyoum-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="tahaddi-almalumat" data-icon="icon-512.png" data-search="تحدي المعلومات tahaddi-almalumat تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="tahaddi-almalumat" data-search="تحدي المعلومات tahaddi-almalumat تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تحدي المعلومات</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">tahaddi-almalumat</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/tahaddi-almalumat/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="typing-race-ar" data-icon="icon-512.png" data-search="سباق الكتابة — تعلّم الطباعة العربية بالسرعة typing-race-ar تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="typing-race-ar" data-search="سباق الكتابة — تعلّم الطباعة العربية بالسرعة typing-race-ar تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>سباق الكتابة — تعلّم الطباعة العربية بالسرعة</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">typing-race-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/typing-race-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="js-playground-ar" data-icon="icon.svg" data-search="ملعب الجافاسكربت js-playground-ar لعبة 3d">
+<article class="card" data-group="games" data-repo="js-playground-ar" data-search="ملعب الجافاسكربت js-playground-ar لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ملعب الجافاسكربت</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">js-playground-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/js-playground-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="living-city-3d" data-icon="icon.svg" data-search="المدينة الحية — مدينة 3d تنبض بالحياة living-city-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="living-city-3d" data-search="المدينة الحية — مدينة 3d تنبض بالحياة living-city-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>المدينة الحية — مدينة 3D تنبض بالحياة</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">living-city-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/living-city-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="castle-guard-3d" data-icon="icon.svg" data-search="حارس القلعة 3d — النسخة الأسطورية castle-guard-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="castle-guard-3d" data-search="حارس القلعة 3d — النسخة الأسطورية castle-guard-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حارس القلعة 3D — النسخة الأسطورية</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">castle-guard-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/castle-guard-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="tasbeeh-app-ar" data-icon="icon-512.png" data-search="المسبحة tasbeeh-app-ar عادات / حياة يومية">
+<article class="card" data-group="apps" data-repo="tasbeeh-app-ar" data-search="المسبحة tasbeeh-app-ar عادات / حياة يومية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>المسبحة</h3>
   <p class="cat">عادات / حياة يومية</p>
   <p class="repo" dir="ltr">tasbeeh-app-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/tasbeeh-app-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="skeleton-battle-3d" data-icon="icon.svg" data-search="معركة الهياكل - الملحمة skeleton-battle-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="skeleton-battle-3d" data-search="معركة الهياكل - الملحمة skeleton-battle-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>معركة الهياكل - الملحمة</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">skeleton-battle-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/skeleton-battle-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="galaxy-runner-3d" data-icon="icon.svg" data-search="عدّاء المجرة: حرب الخلية 2 galaxy-runner-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="galaxy-runner-3d" data-search="عدّاء المجرة: حرب الخلية 2 galaxy-runner-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عدّاء المجرة: حرب الخلية 2</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">galaxy-runner-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/galaxy-runner-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="econ-world-sim" data-icon="icon.svg" data-search="اقتصاد حي | محاكي عالم الأسواق econ-world-sim لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="econ-world-sim" data-search="اقتصاد حي | محاكي عالم الأسواق econ-world-sim لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>اقتصاد حي | محاكي عالم الأسواق</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">econ-world-sim</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/econ-world-sim/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="alamna-virtual-world" data-icon="icon.svg" data-search="عالمنا | عالم افتراضي اجتماعي alamna-virtual-world لعبة 3d">
+<article class="card" data-group="games" data-repo="alamna-virtual-world" data-search="عالمنا | عالم افتراضي اجتماعي alamna-virtual-world لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عالمنا | عالم افتراضي اجتماعي</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">alamna-virtual-world</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/alamna-virtual-world/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="Chat-tool" data-icon="icon-512.png" data-search="what&#x27;s app viewer chat-tool أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="Chat-tool" data-search="what&#x27;s app viewer chat-tool أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>What&#x27;s App Viewer</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">Chat-tool</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/Chat-tool/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="arena-online" data-icon="icon.svg" data-search="ساحة الأبطال | لعبة أونلاين جماعية arena-online لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="arena-online" data-search="ساحة الأبطال | لعبة أونلاين جماعية arena-online لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ساحة الأبطال | لعبة أونلاين جماعية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">arena-online</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/arena-online/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="video-studio-ar" data-icon="icon.svg" data-search="استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك video-studio-ar استوديو / صانع محتوى">
+<article class="card" data-group="apps" data-repo="video-studio-ar" data-search="استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك video-studio-ar استوديو / صانع محتوى">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك</h3>
   <p class="cat">استوديو / صانع محتوى</p>
   <p class="repo" dir="ltr">video-studio-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/video-studio-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="game-maker-ar" data-icon="icon.svg" data-search="صانع الألعاب - اصنع لعبتك بالسحب والإفلات game-maker-ar لعبة 3d">
+<article class="card" data-group="games" data-repo="game-maker-ar" data-search="صانع الألعاب - اصنع لعبتك بالسحب والإفلات game-maker-ar لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>صانع الألعاب - اصنع لعبتك بالسحب والإفلات</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">game-maker-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/game-maker-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="game-engine-3d-ar" data-icon="icon.svg" data-search="محرك ألعاب 3d في المتصفح game-engine-3d-ar لعبة 3d">
+<article class="card" data-group="games" data-repo="game-engine-3d-ar" data-search="محرك ألعاب 3d في المتصفح game-engine-3d-ar لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>محرك ألعاب 3D في المتصفح</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">game-engine-3d-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/game-engine-3d-ar/" target="_blank" rel="noopener">افتح الآن</a>
+</article>
+<article class="card" data-group="games" data-repo="playhub-ar" data-search="ملعب – منصة الألعاب playhub-ar لعبة متصفح 2d / تفاعلية">
+  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
+  <h3>ملعب – منصة الألعاب</h3>
+  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
+  <p class="repo" dir="ltr">playhub-ar</p>
+  <a class="open" href="https://mohamedelsayed16399-bit.github.io/playhub-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
 <article class="card" data-group="tools" data-repo="phone-organizer" data-search="phone-organizer phone-organizer أداة نظام / termux">
   <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
@@ -303,119 +283,119 @@ footer{color:#444}
   <p class="repo" dir="ltr">phone-organizer</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/phone-organizer/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="taarafni" data-icon="icon.svg" data-search="تعرفني قد إيه؟ | اختبر أصحابك taarafni تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="taarafni" data-search="تعرفني قد إيه؟ | اختبر أصحابك taarafni تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تعرفني قد إيه؟ | اختبر أصحابك</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">taarafni</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/taarafni/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="tools" data-repo="ai-image-bot" data-icon="icon.svg" data-search="بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي ai-image-bot ذكاء اصطناعي / بوت">
+<article class="card" data-group="tools" data-repo="ai-image-bot" data-search="بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي ai-image-bot ذكاء اصطناعي / بوت">
   <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي</h3>
   <p class="cat">ذكاء اصطناعي / بوت</p>
   <p class="repo" dir="ltr">ai-image-bot</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/ai-image-bot/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="ghost-yourself-game" data-icon="icon-512.png" data-search="شبح نفسك ghost-yourself-game لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="ghost-yourself-game" data-search="شبح نفسك ghost-yourself-game لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>شبح نفسك</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">ghost-yourself-game</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/ghost-yourself-game/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="speech-to-text" data-icon="icon-512.png" data-search="كلامي نص — تحويل الكلام والريكورد لكتابة speech-to-text أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="speech-to-text" data-search="كلامي نص — تحويل الكلام والريكورد لكتابة speech-to-text أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كلامي نص — تحويل الكلام والريكورد لكتابة</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">speech-to-text</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/speech-to-text/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="shahada" data-icon="icon.svg" data-search="شهادة تقدير ظريفة | اعمل شهادة لصاحبك shahada أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="shahada" data-search="شهادة تقدير ظريفة | اعمل شهادة لصاحبك shahada أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>شهادة تقدير ظريفة | اعمل شهادة لصاحبك</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">shahada</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/shahada/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="masrofy-app" data-icon="icon-512.png" data-search="مصروفي - متتبع المصاريف masrofy-app أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="masrofy-app" data-search="مصروفي - متتبع المصاريف masrofy-app أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مصروفي - متتبع المصاريف</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">masrofy-app</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/masrofy-app/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="pharaoh-world-3d" data-icon="icon.svg" data-search="عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد pharaoh-world-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="pharaoh-world-3d" data-search="عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد pharaoh-world-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">pharaoh-world-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-world-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="bill-split-ar" data-icon="icon-512.png" data-search="قسّم الحساب bill-split-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="bill-split-ar" data-search="قسّم الحساب bill-split-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قسّم الحساب</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">bill-split-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/bill-split-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="Survey" data-icon="icon.svg" data-search="أداة تقارير الجودة survey أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="Survey" data-search="أداة تقارير الجودة survey أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>أداة تقارير الجودة</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">Survey</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/Survey/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="whatsapp-chat-viewer" data-icon="icon.svg" data-search="عارض شات واتساب whatsapp-chat-viewer أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="whatsapp-chat-viewer" data-search="عارض شات واتساب whatsapp-chat-viewer أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عارض شات واتساب</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">whatsapp-chat-viewer</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/whatsapp-chat-viewer/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="cinema-studio-3d" data-icon="icon.svg" data-search="استوديو السينما ٣d — اصنع فيلمك القصير cinema-studio-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="cinema-studio-3d" data-search="استوديو السينما ٣d — اصنع فيلمك القصير cinema-studio-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو السينما ٣D — اصنع فيلمك القصير</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">cinema-studio-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/cinema-studio-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="nile-civilization-ar" data-icon="icon.svg" data-search="حضارة النيل - من قرية إلى إمبراطورية nile-civilization-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="nile-civilization-ar" data-search="حضارة النيل - من قرية إلى إمبراطورية nile-civilization-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حضارة النيل - من قرية إلى إمبراطورية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">nile-civilization-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/nile-civilization-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="rule-flip-ar" data-icon="icon.svg" data-search="القانون اتغير | لعبة البقاء rule-flip-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="rule-flip-ar" data-search="القانون اتغير | لعبة البقاء rule-flip-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>القانون اتغير | لعبة البقاء</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">rule-flip-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/rule-flip-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="quality-report-tool" data-icon="icon.svg" data-search="أداة تقارير الجودة quality-report-tool أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="quality-report-tool" data-search="أداة تقارير الجودة quality-report-tool أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>أداة تقارير الجودة</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">quality-report-tool</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/quality-report-tool/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="face-studio-ar" data-icon="icon.svg" data-search="استوديو الوجوه والفيديو face-studio-ar استوديو / صانع محتوى">
+<article class="card" data-group="apps" data-repo="face-studio-ar" data-search="استوديو الوجوه والفيديو face-studio-ar استوديو / صانع محتوى">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو الوجوه والفيديو</h3>
   <p class="cat">استوديو / صانع محتوى</p>
   <p class="repo" dir="ltr">face-studio-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/face-studio-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="sand-sword-rpg" data-icon="icon.svg" data-search="سيف الرمال | لعبة أدوار عربية sand-sword-rpg لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="sand-sword-rpg" data-search="سيف الرمال | لعبة أدوار عربية sand-sword-rpg لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>سيف الرمال | لعبة أدوار عربية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">sand-sword-rpg</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/sand-sword-rpg/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="Love-game" data-icon="icon.svg" data-search="لعبة الحب أونلاين 💞 love-game لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="Love-game" data-search="لعبة الحب أونلاين 💞 love-game لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>لعبة الحب أونلاين 💞</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -429,322 +409,322 @@ footer{color:#444}
   <p class="repo" dir="ltr">we-guide-v22</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/we-guide-v22/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="echo-loop-ar" data-icon="icon.svg" data-search="صدى الزمن | لغز الحلقة الزمنية echo-loop-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="echo-loop-ar" data-search="صدى الزمن | لغز الحلقة الزمنية echo-loop-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>صدى الزمن | لغز الحلقة الزمنية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">echo-loop-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/echo-loop-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="typing-test-ar" data-icon="icon.svg" data-search="سرعتك بالعربي | اختبار سرعة الكتابة typing-test-ar تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="typing-test-ar" data-search="سرعتك بالعربي | اختبار سرعة الكتابة typing-test-ar تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>سرعتك بالعربي | اختبار سرعة الكتابة</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">typing-test-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/typing-test-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="pharaoh-curse-3d" data-icon="icon.svg" data-search="لعنة الفرعون | pharaoh&#x27;s curse 3d pharaoh-curse-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="pharaoh-curse-3d" data-search="لعنة الفرعون | pharaoh&#x27;s curse 3d pharaoh-curse-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>لعنة الفرعون | Pharaoh&#x27;s Curse 3D</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">pharaoh-curse-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-curse-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="mind-arena-ar" data-icon="icon.svg" data-search="ساحة العقل | لعبة استراتيجية بخصم بيتعلم mind-arena-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="mind-arena-ar" data-search="ساحة العقل | لعبة استراتيجية بخصم بيتعلم mind-arena-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ساحة العقل | لعبة استراتيجية بخصم بيتعلم</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">mind-arena-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/mind-arena-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="neon-storm-3d" data-icon="icon.svg" data-search="عاصفة النيون - neon storm 3d neon-storm-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="neon-storm-3d" data-search="عاصفة النيون - neon storm 3d neon-storm-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عاصفة النيون - Neon Storm 3D</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">neon-storm-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/neon-storm-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="meme-studio-ar" data-icon="icon-512.png" data-search="استوديو الميمز | ميمز وبوستات بالعربي meme-studio-ar استوديو / صانع محتوى">
+<article class="card" data-group="apps" data-repo="meme-studio-ar" data-search="استوديو الميمز | ميمز وبوستات بالعربي meme-studio-ar استوديو / صانع محتوى">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو الميمز | ميمز وبوستات بالعربي</h3>
   <p class="cat">استوديو / صانع محتوى</p>
   <p class="repo" dir="ltr">meme-studio-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/meme-studio-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="gam3eya" data-icon="icon-512.png" data-search="جمعيتي - دفتر الجمعية الذكي gam3eya أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="gam3eya" data-search="جمعيتي - دفتر الجمعية الذكي gam3eya أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>جمعيتي - دفتر الجمعية الذكي</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">gam3eya</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/gam3eya/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="desert-deck-ar" data-icon="icon.svg" data-search="كروت الصحرا | desert deck desert-deck-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="desert-deck-ar" data-search="كروت الصحرا | desert deck desert-deck-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كروت الصحرا | Desert Deck</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">desert-deck-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/desert-deck-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="time-loop-ar" data-icon="icon.svg" data-search="حلقة الزمن | time loop time-loop-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="time-loop-ar" data-search="حلقة الزمن | time loop time-loop-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حلقة الزمن | Time Loop</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">time-loop-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/time-loop-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="space-guard-3d" data-icon="icons/icon-512.png" data-search="حارس الفضاء space-guard-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="space-guard-3d" data-search="حارس الفضاء space-guard-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حارس الفضاء</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">space-guard-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/space-guard-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="zombie-siege-3d" data-icon="icon.svg" data-search="حصار الزومبي 3d - zombie siege zombie-siege-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="zombie-siege-3d" data-search="حصار الزومبي 3d - zombie siege zombie-siege-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حصار الزومبي 3D - Zombie Siege</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">zombie-siege-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/zombie-siege-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="countdown-ar" data-icon="icon.svg" data-search="فاضل إيه؟ | عدّاد المناسبات countdown-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="countdown-ar" data-search="فاضل إيه؟ | عدّاد المناسبات countdown-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>فاضل إيه؟ | عدّاد المناسبات</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">countdown-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/countdown-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="tank-war-3d" data-icon="icons/icon-512.png" data-search="حرب الدبابات tank-war-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="tank-war-3d" data-search="حرب الدبابات tank-war-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حرب الدبابات</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">tank-war-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/tank-war-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="speed-reader-ar" data-icon="icons/icon-512.png" data-search="قارئ سريع | تدرب على القراءة السريعة بالعربي speed-reader-ar تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="speed-reader-ar" data-search="قارئ سريع | تدرب على القراءة السريعة بالعربي speed-reader-ar تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قارئ سريع | تدرب على القراءة السريعة بالعربي</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">speed-reader-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/speed-reader-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="seefy-cv" data-icon="icon.svg" data-search="سيفي - اعمل سيرتك الذاتية في دقايق seefy-cv أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="seefy-cv" data-search="سيفي - اعمل سيرتك الذاتية في دقايق seefy-cv أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>سيفي - اعمل سيرتك الذاتية في دقايق</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">seefy-cv</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/seefy-cv/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="orbit-hopper-ar" data-icon="icon-512.png" data-search="قفّاز المدارات orbit-hopper-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="orbit-hopper-ar" data-search="قفّاز المدارات orbit-hopper-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قفّاز المدارات</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">orbit-hopper-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/orbit-hopper-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="weather-app-ar" data-icon="icon.svg" data-search="طقسي - توقعات الطقس weather-app-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="weather-app-ar" data-search="طقسي - توقعات الطقس weather-app-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>طقسي - توقعات الطقس</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">weather-app-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/weather-app-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="habits-tracker-app" data-icon="icon.svg" data-search="عاداتي - متتبع العادات habits-tracker-app عادات / حياة يومية">
+<article class="card" data-group="apps" data-repo="habits-tracker-app" data-search="عاداتي - متتبع العادات habits-tracker-app عادات / حياة يومية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عاداتي - متتبع العادات</h3>
   <p class="cat">عادات / حياة يومية</p>
   <p class="repo" dir="ltr">habits-tracker-app</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/habits-tracker-app/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="focus-timer-app" data-icon="icon.svg" data-search="تركيز - مؤقت بومودورو focus-timer-app أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="focus-timer-app" data-search="تركيز - مؤقت بومودورو focus-timer-app أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تركيز - مؤقت بومودورو</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">focus-timer-app</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/focus-timer-app/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="kartak-cards" data-icon="icon.svg" data-search="كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية kartak-cards أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="kartak-cards" data-search="كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية kartak-cards أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">kartak-cards</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/kartak-cards/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="knight-arena-3d" data-icon="icon.svg" data-search="ساحة الفارس knight-arena-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="knight-arena-3d" data-search="ساحة الفارس knight-arena-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ساحة الفارس</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">knight-arena-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/knight-arena-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="karti-card" data-icon="icon.svg" data-search="كارتي - كارت أعمالك الرقمي على واتساب karti-card أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="karti-card" data-search="كارتي - كارت أعمالك الرقمي على واتساب karti-card أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كارتي - كارت أعمالك الرقمي على واتساب</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">karti-card</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/karti-card/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="pirate-battle-3d" data-icon="icon.svg" data-search="معركة القراصنة pirate-battle-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="pirate-battle-3d" data-search="معركة القراصنة pirate-battle-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>معركة القراصنة</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">pirate-battle-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pirate-battle-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="highway-chase-3d" data-icon="icon.svg" data-search="مطاردة الطريق السريع highway-chase-3d لعبة 3d">
+<article class="card" data-group="games" data-repo="highway-chase-3d" data-search="مطاردة الطريق السريع highway-chase-3d لعبة 3d">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مطاردة الطريق السريع</h3>
   <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">highway-chase-3d</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/highway-chase-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="shadow-dungeon-ar" data-icon="icon.svg" data-search="زنزانة الظلال shadow-dungeon-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="shadow-dungeon-ar" data-search="زنزانة الظلال shadow-dungeon-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>زنزانة الظلال</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">shadow-dungeon-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/shadow-dungeon-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="watsdirect-ar" data-icon="icon.svg" data-search="واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه watsdirect-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="watsdirect-ar" data-search="واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه watsdirect-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">watsdirect-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/watsdirect-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="laser-mirrors-ar" data-icon="icon.svg" data-search="ليزر المرايا laser-mirrors-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="laser-mirrors-ar" data-search="ليزر المرايا laser-mirrors-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ليزر المرايا</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">laser-mirrors-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/laser-mirrors-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="dawwarha-wheel" data-icon="icon.svg" data-search="دوّرها - عجلة تختارلك وتحسم الخناقة dawwarha-wheel لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="dawwarha-wheel" data-search="دوّرها - عجلة تختارلك وتحسم الخناقة dawwarha-wheel لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>دوّرها - عجلة تختارلك وتحسم الخناقة</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">dawwarha-wheel</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/dawwarha-wheel/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="js-flashcards-ar" data-icon="icon.svg" data-search="بطاقات جافاسكريبت js-flashcards-ar تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="js-flashcards-ar" data-search="بطاقات جافاسكريبت js-flashcards-ar تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>بطاقات جافاسكريبت</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">js-flashcards-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/js-flashcards-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="fatoorty-ar" data-icon="icon.svg" data-search="فاتورتي - اعمل فاتورة أو عرض سعر pdf بالعربي fatoorty-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="fatoorty-ar" data-search="فاتورتي - اعمل فاتورة أو عرض سعر pdf بالعربي fatoorty-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>فاتورتي - اعمل فاتورة أو عرض سعر PDF بالعربي</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">fatoorty-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/fatoorty-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="notes-app-ar" data-icon="icon-512.png" data-search="مذكرتي notes-app-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="notes-app-ar" data-search="مذكرتي notes-app-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مذكرتي</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">notes-app-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/notes-app-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="planet-merge-ar" data-icon="icon-512.png" data-search="دمج الكواكب planet-merge-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="planet-merge-ar" data-search="دمج الكواكب planet-merge-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>دمج الكواكب</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">planet-merge-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/planet-merge-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="aqsatha-ar" data-icon="icon.svg" data-search="قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية aqsatha-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="aqsatha-ar" data-search="قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية aqsatha-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">aqsatha-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/aqsatha-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="tahnea-cards" data-icon="icons/icon-512.png" data-search="تهنئتي - كروت تهنئة باسم اللي بتحبه tahnea-cards أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="tahnea-cards" data-search="تهنئتي - كروت تهنئة باسم اللي بتحبه tahnea-cards أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تهنئتي - كروت تهنئة باسم اللي بتحبه</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">tahnea-cards</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/tahnea-cards/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="pdfy-ar" data-icon="icon-512.png" data-search="صور لـ pdf - حوّل صورك لملف pdf واحد pdfy-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="pdfy-ar" data-search="صور لـ pdf - حوّل صورك لملف pdf واحد pdfy-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>صور لـ PDF - حوّل صورك لملف PDF واحد</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">pdfy-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pdfy-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="zakhrafha-ar" data-icon="icon.svg" data-search="زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب zakhrafha-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="zakhrafha-ar" data-search="زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب zakhrafha-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">zakhrafha-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/zakhrafha-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="qassemha-ar" data-icon="icon.svg" data-search="قسّمها - تقسيم حساب المطعم qassemha-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="qassemha-ar" data-search="قسّمها - تقسيم حساب المطعم qassemha-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قسّمها - تقسيم حساب المطعم</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">qassemha-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/qassemha-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="dagt-ar" data-icon="icon.svg" data-search="ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (kb) dagt-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="dagt-ar" data-search="ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (kb) dagt-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (KB)</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">dagt-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/dagt-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="feteer-factory-ar" data-icon="icon.svg" data-search="مصنع الفطير feteer-factory-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="feteer-factory-ar" data-search="مصنع الفطير feteer-factory-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مصنع الفطير</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">feteer-factory-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/feteer-factory-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="cairo-tower-ar" data-icon="icon.svg" data-search="برج القاهرة cairo-tower-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="cairo-tower-ar" data-search="برج القاهرة cairo-tower-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>برج القاهرة</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">cairo-tower-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/cairo-tower-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="desert-snake-ar" data-icon="icon.svg" data-search="ثعبان الصحرا desert-snake-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="desert-snake-ar" data-search="ثعبان الصحرا desert-snake-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ثعبان الصحرا</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">desert-snake-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/desert-snake-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="mohafzat-quiz-ar" data-icon="icon-512.png" data-search="تحدي المحافظات المصرية mohafzat-quiz-ar تعليم / كلمات / قصص">
+<article class="card" data-group="apps" data-repo="mohafzat-quiz-ar" data-search="تحدي المحافظات المصرية mohafzat-quiz-ar تعليم / كلمات / قصص">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تحدي المحافظات المصرية</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
   <p class="repo" dir="ltr">mohafzat-quiz-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/mohafzat-quiz-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="night-word-ar" data-icon="icon-512.png" data-search="كلمة الليلة night-word-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="night-word-ar" data-search="كلمة الليلة night-word-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كلمة الليلة</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">night-word-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/night-word-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="omrak-ar" data-icon="icon-512.png" data-search="عمرك بالتفصيل - عشت كام يوم؟ omrak-ar أداة إنتاجية / خدمة عربية">
+<article class="card" data-group="apps" data-repo="omrak-ar" data-search="عمرك بالتفصيل - عشت كام يوم؟ omrak-ar أداة إنتاجية / خدمة عربية">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عمرك بالتفصيل - عشت كام يوم؟</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">omrak-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/omrak-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="rat-hunt-ar" data-icon="icon-512.png" data-search="صيد الفئران rat-hunt-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="rat-hunt-ar" data-search="صيد الفئران rat-hunt-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>صيد الفئران</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
   <p class="repo" dir="ltr">rat-hunt-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/rat-hunt-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="pharaoh-memory-ar" data-icon="icon-512.png" data-search="ذاكرة الفراعنة pharaoh-memory-ar لعبة متصفح 2d / تفاعلية">
+<article class="card" data-group="games" data-repo="pharaoh-memory-ar" data-search="ذاكرة الفراعنة pharaoh-memory-ar لعبة متصفح 2d / تفاعلية">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ذاكرة الفراعنة</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -765,12 +745,6 @@ footer{color:#444}
 <script>
 const FAV_KEY = "playhub_favorites";
 const REC_KEY = "playhub_recent_repos";
-const COUNT_KEY = "playhub_open_counts";
-const THEME_KEY = "playhub_theme";
-let openCounts = {};
-try { openCounts = JSON.parse(localStorage.getItem(COUNT_KEY) || "{}"); } catch(e){ openCounts = {}; }
-let tagFilter = "";
-let tagFilterLabel = "";
 let favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
 let filter = "all";
 let sortMode = "default";
@@ -778,31 +752,6 @@ const gridEl = document.getElementById("grid");
 const cardsEls = [...gridEl.querySelectorAll(".card")];
 function nrm(s){return String(s||"").toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/ؤ/g,"و").replace(/ئ/g,"ي");}
 cardsEls.forEach((c,i)=>{ c.dataset.idx = i; c._hay = nrm(c.dataset.search || ""); });
-cardsEls.forEach(c=>{
-  const ip = c.dataset.icon;
-  if (ip) {
-    const h3 = c.querySelector("h3");
-    const row = document.createElement("div"); row.className = "title-row";
-    const img = document.createElement("img");
-    img.className = "card-icon"; img.loading = "lazy"; img.alt = "";
-    img.src = c.querySelector(".open").href + ip;
-    img.onerror = ()=>{ img.remove(); };
-    h3.parentNode.insertBefore(row, h3); row.appendChild(img); row.appendChild(h3);
-  }
-  const catEl = c.querySelector(".cat");
-  if (catEl) {
-    const tags = catEl.textContent.split("/").map(s=>s.trim()).filter(Boolean);
-    c._tags = tags.map(nrm);
-    const tw = document.createElement("div"); tw.className = "tags";
-    tags.forEach(t=>{
-      const b = document.createElement("button"); b.type = "button"; b.className = "tag";
-      b.textContent = t; b.dataset.tag = nrm(t);
-      b.setAttribute("aria-label", "تصفية حسب: " + t);
-      tw.appendChild(b);
-    });
-    catEl.replaceWith(tw);
-  } else { c._tags = []; }
-});
 function paintFavs(){cardsEls.forEach(c=>{const b=c.querySelector(".fav");const on=favs.has(c.dataset.repo);b.textContent=on?"★":"☆";b.setAttribute("aria-pressed",on);});}
 function paintCounts(){
   const total = cardsEls.length;
@@ -824,22 +773,17 @@ function apply(){
   cardsEls.forEach(c=>{
     const okG = filter==="all" || (filter==="favs" ? favs.has(c.dataset.repo) : filter==="new" ? !!c.dataset.new : c.dataset.group===filter);
     const okQ = !words.length || words.every(w=>c._hay.includes(w));
-    const okT = !tagFilter || (c._tags||[]).includes(tagFilter);
-    const show = okG && okQ && okT;
+    const show = okG && okQ;
     c.style.display = show ? "" : "none";
     if (show) shown++;
   });
   document.getElementById("empty").style.display = shown ? "none" : "block";
   document.getElementById("resCount").textContent = "عدد النتائج: " + shown;
-  const tb = document.getElementById("tagBar");
-  tb.style.display = tagFilter ? "flex" : "none";
-  if (tagFilter) document.getElementById("tagBarText").textContent = "تصنيف: " + tagFilterLabel;
 }
 function applySort(){
   const sorted = [...cardsEls].sort((a,b)=>{
     if (sortMode==="name-asc") return a.querySelector("h3").textContent.localeCompare(b.querySelector("h3").textContent,"ar");
     if (sortMode==="name-desc") return b.querySelector("h3").textContent.localeCompare(a.querySelector("h3").textContent,"ar");
-    if (sortMode==="most-opened") return ((openCounts[b.dataset.repo]||0) - (openCounts[a.dataset.repo]||0)) || ((+a.dataset.idx) - (+b.dataset.idx));
     return (+a.dataset.idx) - (+b.dataset.idx);
   });
   sorted.forEach(c=>gridEl.appendChild(c));
@@ -866,26 +810,6 @@ function pushRecent(repo){
   localStorage.setItem(REC_KEY, JSON.stringify(r.slice(0,8)));
   renderRecent();
 }
-function countOpen(repo){
-  openCounts[repo] = (openCounts[repo]||0) + 1;
-  localStorage.setItem(COUNT_KEY, JSON.stringify(openCounts));
-  paintOpens();
-  if (sortMode==="most-opened") applySort();
-}
-function paintOpens(){
-  cardsEls.forEach(c=>{
-    const n = openCounts[c.dataset.repo] || 0;
-    let el = c.querySelector(".opens");
-    if (n > 0) {
-      if (!el) { el = document.createElement("p"); el.className = "opens"; c.querySelector(".repo").after(el); }
-      el.textContent = "🔥 فتحتها " + n + (n===1 ? " مرة" : " مرات");
-      el.hidden = false;
-    } else if (el) { el.hidden = true; }
-  });
-}
-function paintTags(){
-  document.querySelectorAll(".tag").forEach(b=>b.classList.toggle("active", b.dataset.tag===tagFilter && tagFilter!==""));
-}
 function toast(m){
   const t = document.getElementById("toast");
   t.textContent = m; t.hidden = false;
@@ -907,12 +831,7 @@ document.getElementById("chips").addEventListener("click", e=>{
 document.getElementById("sortSel").addEventListener("change", e=>{ sortMode = e.target.value; applySort(); });
 document.getElementById("grid").addEventListener("click", e=>{
   const card = e.target.closest(".card"); if (!card) return;
-  if (e.target.closest(".tag")) {
-    const t = e.target.closest(".tag");
-    if (tagFilter === t.dataset.tag) { tagFilter = ""; tagFilterLabel = ""; }
-    else { tagFilter = t.dataset.tag; tagFilterLabel = t.textContent; }
-    paintTags(); apply();
-  } else if (e.target.closest(".fav")) {
+  if (e.target.closest(".fav")) {
     const repo = card.dataset.repo;
     favs.has(repo) ? favs.delete(repo) : favs.add(repo);
     localStorage.setItem(FAV_KEY, JSON.stringify([...favs]));
@@ -921,11 +840,10 @@ document.getElementById("grid").addEventListener("click", e=>{
     shareCard(card);
   } else if (e.target.closest(".open")) {
     pushRecent(card.dataset.repo);
-    countOpen(card.dataset.repo);
   }
 });
 document.getElementById("recentRow").addEventListener("click", e=>{
-  const a = e.target.closest(".recent-chip"); if (a) { pushRecent(a.dataset.repo); countOpen(a.dataset.repo); }
+  const a = e.target.closest(".recent-chip"); if (a) pushRecent(a.dataset.repo);
 });
 document.getElementById("clearBtn").addEventListener("click", ()=>{
   document.getElementById("search").value = "";
@@ -933,44 +851,7 @@ document.getElementById("clearBtn").addEventListener("click", ()=>{
   document.querySelectorAll("#chips button").forEach(x=>x.classList.toggle("active", x.dataset.filter==="all"));
   paintCounts(); apply();
 });
-document.getElementById("tagClear").addEventListener("click", ()=>{
-  tagFilter = ""; tagFilterLabel = "";
-  paintTags(); apply();
-});
-document.getElementById("randBtn").addEventListener("click", ()=>{
-  const vis = cardsEls.filter(c=>c.style.display!=="none");
-  if (!vis.length) { toast("لا نتائج للاختيار منها"); return; }
-  const pick = vis[Math.floor(Math.random()*vis.length)];
-  cardsEls.forEach(c=>c.classList.remove("picked"));
-  pick.classList.add("picked");
-  pick.scrollIntoView({behavior:"smooth", block:"center"});
-  toast("🎲 اخترنا لك: " + pick.querySelector("h3").textContent);
-});
-const themeBtn = document.getElementById("themeBtn");
-function paintTheme(){
-  const light = document.documentElement.dataset.theme === "light";
-  themeBtn.textContent = light ? "🌙 المظهر الداكن" : "☀️ المظهر الفاتح";
-  const mc = document.querySelector('meta[name="theme-color"]');
-  if (mc) mc.setAttribute("content", light ? "#f2f5fc" : "#0b1020");
-}
-themeBtn.addEventListener("click", ()=>{
-  const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
-  document.documentElement.dataset.theme = next;
-  localStorage.setItem(THEME_KEY, next);
-  paintTheme();
-});
-document.getElementById("shareHubBtn").addEventListener("click", async ()=>{
-  const url = location.href, title = document.title;
-  if (navigator.share) { try { await navigator.share({title:title, url:url}); } catch(e){} }
-  else { try { await navigator.clipboard.writeText(url); toast("🔗 اتنسخ رابط المنصة"); } catch(e){ toast(url); } }
-});
-document.addEventListener("keydown", e=>{
-  const t = e.target;
-  const typing = t && (t.tagName==="INPUT" || t.tagName==="TEXTAREA" || t.tagName==="SELECT" || t.isContentEditable);
-  if (e.key === "/" && !typing) { e.preventDefault(); document.getElementById("search").focus(); }
-  else if (e.key === "Escape" && t === document.getElementById("search")) { t.value = ""; apply(); }
-});
-paintFavs(); paintCounts(); renderRecent(); paintOpens(); paintTheme(); apply();
+paintFavs(); paintCounts(); renderRecent(); apply();
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
 <div id="toast" class="toast" hidden></div>
