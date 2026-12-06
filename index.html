@@ -941,10 +941,13 @@ const REC_KEY = "playhub_recent_repos";
 const COUNT_KEY = "playhub_open_counts";
 const THEME_KEY = "playhub_theme";
 let openCounts = {};
-try { openCounts = JSON.parse(localStorage.getItem(COUNT_KEY) || "{}"); } catch(e){ openCounts = {}; }
+try { openCounts = JSON.parse(localStorage.getItem(COUNT_KEY) || "{}"); } catch(e){ openCounts = {}; try{localStorage.removeItem(COUNT_KEY);}catch(_){} }
+if (!openCounts || typeof openCounts !== "object" || Array.isArray(openCounts)) openCounts = {};
+Object.keys(openCounts).forEach(k=>{ const v = +openCounts[k]; if (isFinite(v) && v > 0) openCounts[k] = v; else delete openCounts[k]; });
 let tagFilter = "";
 let tagFilterLabel = "";
-let favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
+let favs = new Set();
+try { const f = JSON.parse(localStorage.getItem(FAV_KEY) || "[]"); if (Array.isArray(f)) favs = new Set(f.filter(x=>typeof x==="string")); } catch(e){ try{localStorage.removeItem(FAV_KEY);}catch(_){} }
 let filter = "all";
 let sortMode = "default";
 const gridEl = document.getElementById("grid");
@@ -1066,7 +1069,7 @@ function applySort(){
   });
   sorted.forEach(c=>gridEl.appendChild(c));
 }
-function getRecent(){ try { return JSON.parse(localStorage.getItem(REC_KEY) || "[]"); } catch(e){ return []; } }
+function getRecent(){ try { const r = JSON.parse(localStorage.getItem(REC_KEY) || "[]"); return Array.isArray(r) ? r.filter(x=>typeof x==="string") : []; } catch(e){ try{localStorage.removeItem(REC_KEY);}catch(_){} return []; } }
 function renderRecent(){
   const box = document.getElementById("recentBox"), row = document.getElementById("recentRow");
   const items = getRecent().map(repo=>cardsEls.find(c=>c.dataset.repo===repo)).filter(Boolean);

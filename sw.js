@@ -1,4 +1,4 @@
-const CACHE = "playhub-unified-v9";
+const CACHE = "playhub-unified-v10";
 const CORE = ["./", "index.html", "manifest.json", "icon.svg", "install.js", "offline.html", "config.js", "games.js", "games2.js", "games3.js", "app.js"];
 const ICONS = [
   "https://mohamedelsayed16399-bit.github.io/daily-muslim-app/icons/icon-512.png",
