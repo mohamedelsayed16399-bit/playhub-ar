@@ -1174,7 +1174,7 @@ function apply(){
     const okT = !tagFilter || (c._tags||[]).includes(tagFilter);
     const hits = words.filter(w=>c._hay.includes(w)).length;
     const strict = !words.length || hits===words.length;
-    return {c, okG, okT, hits, strict};
+    return {c, okG, okC, okT, hits, strict};
   });
   const strictShown = info.filter(x=>x.okG && x.okT && x.okC && x.strict).length;
   const fallback = words.length>1 && strictShown===0;
