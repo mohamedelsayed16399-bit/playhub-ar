@@ -131,7 +131,8 @@ header p{color:var(--muted);margin:0}
 #installBtn:hover{filter:brightness(1.07)}
 #installBtn:active{transform:scale(.97)}
 #installWrap{display:none;align-items:center;gap:6px;justify-content:center;margin-top:14px}
-#installClose{background:none;border:none;color:var(--muted);font-size:1rem;cursor:pointer;padding:4px;line-height:1}
+#installClose{background:none;border:none;color:var(--muted);font-size:1rem;cursor:pointer;padding:4px;line-height:1;min-width:44px;min-height:44px;display:grid;place-items:center}
+#installBtn[hidden]{display:none}
 #empty{display:none;text-align:center;color:var(--muted);padding:28px 16px}
 footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
 .new-badge{background:linear-gradient(135deg,#34d399,#10b981);color:#052e21;font-size:.72rem;font-weight:800;border-radius:999px;padding:3px 10px;box-shadow:0 4px 10px rgba(16,185,129,.35)}
@@ -144,7 +145,7 @@ footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
 #recentBox h2{font-size:1rem;margin:0 0 8px;border-inline-start:3px solid var(--accent);padding-inline-start:9px}
 #recentBox h2 svg{width:18px;height:18px;vertical-align:-3px;color:var(--accent)}
 #recentRow{display:flex;gap:8px;flex-wrap:wrap}
-.recent-chip{background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:8px 16px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:.88rem;box-shadow:var(--shadow-sm);transition:border-color .2s,transform .15s}
+.recent-chip{background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:8px 16px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-size:.88rem;box-shadow:var(--shadow-sm);transition:border-color .2s,transform .15s}
 .recent-chip:hover{border-color:var(--accent);transform:translateY(-1px)}
 #empty button{margin-inline-start:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none;border-radius:10px;padding:9px 18px;min-height:44px;font-weight:800;cursor:pointer;font-family:inherit}
 .toast{position:fixed;bottom:18px;right:50%;transform:translateX(50%);background:var(--toast-bg);color:var(--toast-text);border:1px solid var(--border);padding:11px 20px;border-radius:12px;z-index:50;font-weight:700;max-width:90vw;text-align:center;box-shadow:var(--shadow)}
@@ -159,7 +160,7 @@ footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
 .card:hover .icon-wrap{transform:scale(1.07) rotate(-2deg)}
 .icon-fallback{display:grid;place-items:center;font-size:1.7rem;font-weight:800;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.35);background:radial-gradient(120% 120% at 30% 18%,rgba(255,255,255,.4),transparent 55%),linear-gradient(135deg,var(--cat),var(--cat-d))}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{background:var(--chip-bg);border:1px solid transparent;color:var(--muted);border-radius:999px;padding:4px 12px;min-height:32px;font-size:.78rem;cursor:pointer;font-family:inherit;transition:border-color .2s,color .2s,transform .15s}
+.tag{background:var(--chip-bg);border:1px solid transparent;color:var(--muted);border-radius:999px;padding:8px 14px;min-height:44px;font-size:.78rem;cursor:pointer;font-family:inherit;transition:border-color .2s,color .2s,transform .15s}
 .tag:hover{border-color:var(--cat);color:var(--text)}
 .tag:active{transform:scale(.95)}
 .tag.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);font-weight:700}
@@ -175,7 +176,7 @@ footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
 .randbtn:hover{filter:brightness(1.07)}
 .randbtn:active{transform:scale(.96)}
 #tagBar{display:none;align-items:center;gap:8px;padding:10px 16px 0;margin:0 auto;max-width:1280px;color:var(--muted);font-size:.88rem;font-weight:700}
-#tagBar button{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none;border-radius:999px;padding:5px 14px;min-height:36px;font-weight:800;cursor:pointer;font-family:inherit}
+#tagBar button{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none;border-radius:999px;padding:8px 16px;min-height:44px;font-weight:800;cursor:pointer;font-family:inherit}
 #progressBar{position:fixed;top:0;inset-inline-start:0;height:3px;width:100%;z-index:60;background:linear-gradient(90deg,var(--games),var(--accent),var(--apps));transform:scaleX(0);transform-origin:right center;pointer-events:none}
 .controls.scrolled{box-shadow:0 14px 30px rgba(2,6,20,.30)}
 .cover{position:relative;height:54px;margin:-16px -16px 2px;border-radius:18px 18px 0 0;background:linear-gradient(120deg,var(--cat),var(--cat-d));overflow:hidden;flex:none}
@@ -243,21 +244,21 @@ footer{color:#444}
 <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#1c1602" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h4M8 7v4M15 10h.01M18 8h.01M17.3 5H6.7a4.7 4.7 0 0 0-4.6 5.6l.9 4.6A3 3 0 0 0 8 17.6c.8 0 1.6-.4 2.1-1L11 15h2l.9 1.6c.5.6 1.3 1 2.1 1a3 3 0 0 0 3-2.4l.9-4.6A4.7 4.7 0 0 0 17.3 5z"/></svg></div>
 <h1>ملعب – منصة الألعاب والتطبيقات</h1>
 <p id="heroSub">كل الألعاب والتطبيقات والأدوات العربية في مكان واحد — 94 مشروعاً</p>
-<div class="stats" aria-hidden="true"><span class="stat"><b id="statTotal">94</b> مشروعاً</span><span class="stat"><span class="dot" style="background:var(--games)"></span><b id="statGames">45</b> لعبة</span><span class="stat"><span class="dot" style="background:var(--apps)"></span><b id="statApps">47</b> تطبيقاً</span><span class="stat"><span class="dot" style="background:var(--tools)"></span><b id="statTools">2</b> أدوات</span></div>
+<div class="stats" aria-hidden="true"><span class="stat"><b id="statTotal">94</b> مشروعاً</span><span class="stat"><span class="dot" style="background:var(--games)"></span><b id="statGames">44</b> لعبة</span><span class="stat"><span class="dot" style="background:var(--apps)"></span><b id="statApps">47</b> تطبيقاً</span><span class="stat"><span class="dot" style="background:var(--tools)"></span><b id="statTools">3</b> أدوات</span></div>
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>ألعاب ثلاثية الأبعاد</span><b>✦</b><span>ألعاب متصفح</span><b>✦</b><span>تطبيقات إنتاجية</span><b>✦</b><span>تعليم وكلمات</span><b>✦</b><span>استوديوهات وصناعة محتوى</span><b>✦</b><span>عادات وحياة يومية</span><b>✦</b><span>ذكاء اصطناعي</span><b>✦</b><span>أدوات نظام</span><b>✦</b><span>ألعاب ثلاثية الأبعاد</span><b>✦</b><span>ألعاب متصفح</span><b>✦</b><span>تطبيقات إنتاجية</span><b>✦</b><span>تعليم وكلمات</span><b>✦</b><span>استوديوهات وصناعة محتوى</span><b>✦</b><span>عادات وحياة يومية</span><b>✦</b><span>ذكاء اصطناعي</span><b>✦</b><span>أدوات نظام</span><b>✦</b></div></div>
 <div class="header-btns">
 <button id="themeBtn" class="hbtn" type="button" aria-label="تبديل المظهر">المظهر الفاتح</button>
 <button id="shareHubBtn" class="hbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> شارك المنصة</button>
 </div>
-<button id="installBtn" type="button">تثبيت المنصة على الجهاز</button>
+<button id="installBtn" type="button" hidden>تثبيت المنصة على الجهاز</button>
 </header>
 <div class="controls">
 <div class="searchwrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><input id="search" type="search" placeholder="ابحث عن لعبة أو تطبيق…" aria-label="بحث" title="اضغط / للبحث السريع"></div>
 <div class="chips" id="chips">
 <button type="button" data-filter="all" class="active">الكل (94)</button>
-<button type="button" data-filter="games">ألعاب (45)</button>
+<button type="button" data-filter="games">ألعاب (44)</button>
 <button type="button" data-filter="apps">تطبيقات (47)</button>
-<button type="button" data-filter="tools">أدوات (2)</button>
+<button type="button" data-filter="tools">أدوات (3)</button>
 <button type="button" data-filter="new">جديد</button>
 <button type="button" data-filter="favs">المفضلة ★</button>
 </div>
@@ -918,17 +919,17 @@ footer{color:#444}
   <p class="repo" dir="ltr">pharaoh-memory-ar</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-memory-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="Mo" data-search="mo mo لعبة متصفح 2d / تفاعلية">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>Mo</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
+<article class="card" data-group="tools" data-repo="Mo" data-icon="icons/icon-512.png" data-search="محسّن الصور تحسين الصور تلقائيًا mo أداة إنتاجية تحسين صور فلاتر سطوع تباين حدة">
+  <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
+  <h3>محسّن الصور</h3>
+  <p class="cat">تحسين صور / فلاتر</p>
   <p class="repo" dir="ltr">Mo</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/Mo/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
 </main>
 <p id="empty"><svg class="empty-art" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="38" r="24"/><path d="M68 56l20 20"/><path d="M42 38h16M50 30v16" stroke-width="2"/><path d="M96 14l1.8 4.6L102.5 20.4l-4.7 1.8L96 27l-1.8-4.8L89.5 20.4l4.7-1.8z" fill="currentColor" stroke="none"/><path d="M16 66l1.3 3.4 3.4 1.3-3.4 1.3L16 75.4l-1.3-3.4-3.4-1.3 3.4-1.3z" fill="currentColor" stroke="none"/><circle cx="104" cy="52" r="1.8" fill="currentColor" stroke="none"/></svg>لا نتائج مطابقة — جرّب كلمة أخرى.<button id="clearBtn" type="button">مسح البحث</button></p>
 <footer>
-<div class="foot-stats"><span><b class="fstat-total">94</b> مشروعاً</span><span><b class="fstat-games">45</b> لعبة</span><span><b class="fstat-apps">47</b> تطبيقاً</span><span><b class="fstat-tools">2</b> أدوات</span></div>
+<div class="foot-stats"><span><b class="fstat-total">94</b> مشروعاً</span><span><b class="fstat-games">44</b> لعبة</span><span><b class="fstat-apps">47</b> تطبيقاً</span><span><b class="fstat-tools">3</b> أدوات</span></div>
 <p>منصة موحدة للمشاريع العامة على GitHub Pages · تُفتح كل بطاقة في موقعها المباشر</p>
 <p class="credit">✦ <b>ملعب</b> — صُنع بواسطة محمد السيد</p>
 </footer>
@@ -951,7 +952,7 @@ const cardsEls = [...gridEl.querySelectorAll(".card")];
 function nrm(s){return String(s||"").toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/ؤ/g,"و").replace(/ئ/g,"ي");}
 cardsEls.forEach((c,i)=>{ c.dataset.idx = i; c.style.setProperty("--i", i); c._hay = nrm(c.dataset.search || ""); });
 const SHARE_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
-const FALLBACK_ICONS = {"phone-organizer":"📂","we-guide-v22":"🧭","Mo":"🎮"};
+const FALLBACK_ICONS = {"phone-organizer":"📂","we-guide-v22":"🧭","Mo":"🖼️"};
 function fallbackTile(c){
   const d = document.createElement("div");
   d.className = "card-icon icon-fallback loaded " + (c.dataset.group || "");
@@ -1023,19 +1024,35 @@ function paintCounts(){
   const setCls = (cls, v)=>{ document.querySelectorAll("." + cls).forEach(el=>{ el.textContent = v; }); };
   setCls("fstat-total", total); setCls("fstat-games", by.games||0); setCls("fstat-apps", by.apps||0); setCls("fstat-tools", by.tools||0);
 }
+let rankedBySearch = false;
 function apply(){
   const words = nrm(document.getElementById("search").value).split(/\s+/).filter(Boolean);
-  let shown = 0;
-  cardsEls.forEach(c=>{
+  const info = cardsEls.map(c=>{
     const okG = filter==="all" || (filter==="favs" ? favs.has(c.dataset.repo) : filter==="new" ? !!c.dataset.new : c.dataset.group===filter);
-    const okQ = !words.length || words.every(w=>c._hay.includes(w));
     const okT = !tagFilter || (c._tags||[]).includes(tagFilter);
-    const show = okG && okQ && okT;
-    c.style.display = show ? "" : "none";
+    const hits = words.filter(w=>c._hay.includes(w)).length;
+    const strict = !words.length || hits===words.length;
+    return {c, okG, okT, hits, strict};
+  });
+  const strictShown = info.filter(x=>x.okG && x.okT && x.strict).length;
+  const fallback = words.length>1 && strictShown===0;
+  let shown = 0;
+  info.forEach(x=>{
+    const show = x.okG && x.okT && (fallback ? x.hits>0 : x.strict);
+    x.c.style.display = show ? "" : "none";
     if (show) shown++;
   });
+  if (fallback) {
+    [...info].sort((a,b)=>(b.hits-a.hits) || ((+a.c.dataset.idx)-(+b.c.dataset.idx))).forEach(x=>gridEl.appendChild(x.c));
+    rankedBySearch = true;
+  } else if (rankedBySearch) {
+    rankedBySearch = false;
+    applySort();
+  }
   document.getElementById("empty").style.display = shown ? "none" : "block";
   document.getElementById("resCount").textContent = "عدد النتائج: " + shown;
+  const rb = document.getElementById("recentBox");
+  if (rb) rb.hidden = shown===0 || !document.getElementById("recentRow").children.length;
   const tb = document.getElementById("tagBar");
   tb.style.display = tagFilter ? "flex" : "none";
   if (tagFilter) document.getElementById("tagBarText").textContent = "تصنيف: " + tagFilterLabel;
@@ -1053,14 +1070,14 @@ function getRecent(){ try { return JSON.parse(localStorage.getItem(REC_KEY) || "
 function renderRecent(){
   const box = document.getElementById("recentBox"), row = document.getElementById("recentRow");
   const items = getRecent().map(repo=>cardsEls.find(c=>c.dataset.repo===repo)).filter(Boolean);
-  box.hidden = !items.length;
+  box.hidden = !items.length || document.getElementById("empty").style.display === "block";
   row.innerHTML = "";
   items.forEach(c=>{
     const a = document.createElement("a");
     a.className = "recent-chip";
     a.href = c.querySelector(".open").href;
     a.target = "_blank"; a.rel = "noopener";
-    a.dataset.repo = c.dataset.repo;
+    a.dataset.recentRepo = c.dataset.repo;
     a.textContent = c.querySelector("h3").textContent;
     row.appendChild(a);
   });
@@ -1089,7 +1106,7 @@ function paintOpens(){
   });
 }
 function paintTags(){
-  document.querySelectorAll(".tag").forEach(b=>b.classList.toggle("active", b.dataset.tag===tagFilter && tagFilter!==""));
+  gridEl.querySelectorAll(".tag").forEach(b=>b.classList.toggle("active", b.dataset.tag===tagFilter && tagFilter!==""));
 }
 function toast(m){
   const t = document.getElementById("toast");
@@ -1130,7 +1147,7 @@ document.getElementById("grid").addEventListener("click", e=>{
   }
 });
 document.getElementById("recentRow").addEventListener("click", e=>{
-  const a = e.target.closest(".recent-chip"); if (a) { pushRecent(a.dataset.repo); countOpen(a.dataset.repo); }
+  const a = e.target.closest(".recent-chip"); if (a) { pushRecent(a.dataset.recentRepo); countOpen(a.dataset.recentRepo); }
 });
 document.getElementById("clearBtn").addEventListener("click", ()=>{
   document.getElementById("search").value = "";
@@ -1192,7 +1209,14 @@ function onScroll(){
   if (toTopBtn) toTopBtn.classList.toggle("show", y > 600);
   ticking = false;
 }
-window.addEventListener("scroll", ()=>{ if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
+function scheduleScroll(){
+  if (ticking) return;
+  ticking = true;
+  requestAnimationFrame(onScroll);
+  setTimeout(()=>{ if (ticking) onScroll(); }, 60);
+}
+window.addEventListener("scroll", scheduleScroll, {passive:true});
+window.addEventListener("resize", scheduleScroll, {passive:true});
 onScroll();
 if (toTopBtn) toTopBtn.addEventListener("click", ()=>{ window.scrollTo({top:0, behavior: reducedMotion ? "auto" : "smooth"}); });
 if (window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches) {

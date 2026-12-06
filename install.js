@@ -1,5 +1,6 @@
 (function () {
   var btn = document.getElementById("installBtn");
+  if (btn) btn.hidden = true;
   var deferred = null;
   var DISMISS_KEY = "playhub_install_dismissed";
   var wrap = null;
@@ -24,14 +25,21 @@
     wrap.appendChild(close);
     return wrap;
   }
+  function showToast(msg) {
+    var t = document.getElementById("toast");
+    if (!t) return;
+    t.textContent = msg; t.hidden = false;
+    clearTimeout(t._h); t._h = setTimeout(function () { t.hidden = true; }, 2600);
+  }
   function show() {
     if (dismissed()) return;
     var w = ensureWrap();
+    if (btn) btn.hidden = false;
     if (w) w.style.display = "flex";
   }
   function hide() {
     if (wrap) wrap.style.display = "none";
-    else if (btn) btn.style.display = "none";
+    if (btn) btn.hidden = true;
   }
   window.addEventListener("beforeinstallprompt", function (e) {
     e.preventDefault();
@@ -44,7 +52,7 @@
         deferred.prompt();
         deferred.userChoice.then(function () { deferred = null; hide(); });
       } else {
-        alert("لتثبيت المنصة: من قائمة المتصفح اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».");
+        showToast("لتثبيت المنصة: من قائمة المتصفح اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».");
       }
     });
   }
