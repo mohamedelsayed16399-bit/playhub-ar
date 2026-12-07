@@ -1,4 +1,7 @@
-const CACHE = "playhub-unified-v13";
+const CACHE = "playhub-ar-v14";
+const PREFIX = 'playhub-ar-';
+const LEGACY = ['playhub-unified-v13'];
+function isOwnCache(k) { return (k.startsWith(PREFIX) || LEGACY.indexOf(k) !== -1) && k !== CACHE; }
 const CORE = ["./", "index.html", "manifest.json", "icon.svg", "install.js", "offline.html", "config.js", "games.js", "games2.js", "games3.js", "app.js"];
 const ICONS = [
   "https://mohamedelsayed16399-bit.github.io/daily-muslim-app/icons/icon-512.png",
@@ -99,11 +102,11 @@ self.addEventListener("install", e => {
     caches.open(CACHE).then(async c => {
       await c.addAll(CORE);
       await Promise.all(ICONS.map(u => c.add(u).catch(() => {})));
-    }).then(() => self.skipWaiting())
+    })
   );
 });
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(isOwnCache).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
