@@ -152,6 +152,8 @@ footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
 .toast{position:fixed;bottom:18px;right:50%;transform:translateX(50%);background:var(--toast-bg);color:var(--toast-text);border:1px solid var(--border);padding:11px 20px;border-radius:12px;z-index:50;font-weight:700;max-width:90vw;text-align:center;box-shadow:var(--shadow)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .title-row{display:flex;align-items:center;gap:12px}
+.card-icon.glyph{display:flex;align-items:center;justify-content:center;color:var(--accent,#7dd3fc);background-color:color-mix(in srgb,var(--cat, #2a3560) 22%,var(--icon-bg));background-image:none}
+.card-icon.glyph svg{width:62%;height:62%;display:block}
 .card-icon{width:56px;height:56px;border-radius:16px;object-fit:cover;background-color:color-mix(in srgb,var(--cat) 20%,var(--icon-bg));background-image:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.16) 50%,transparent 70%);background-size:220% 100%;animation:shim 1.5s linear infinite;flex:none}
 .icon-wrap{position:relative;flex:none;border-radius:16px;line-height:0;box-shadow:0 0 0 2px color-mix(in srgb,var(--cat) 55%,transparent),0 0 0 4px color-mix(in srgb,var(--cat-d) 38%,transparent),0 6px 14px rgba(2,6,20,.3);transition:transform .25s}
 .icon-wrap::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,rgba(255,255,255,.42),rgba(255,255,255,.06) 42%,transparent 62%);pointer-events:none}
@@ -252,7 +254,7 @@ footer{color:#444}
 .card[data-cat="games"]{--cat:var(--games);--cat-d:var(--games-d)}
 </style>
 </head>
-<body>
+<body><svg id="glyph-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="gl-action" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></symbol><symbol id="gl-racing" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7"/><path d="M12 13l4-4"/><path d="M5 6h4M15 6h4"/></symbol><symbol id="gl-puzzle" viewBox="0 0 24 24"><path d="M9 3h4a2 2 0 0 1 0 4v2h2a2 2 0 0 1 4 0v4h-2a2 2 0 0 0 0 4h2v4H9v-2a2 2 0 0 0-4 0v2H3v-6h2a2 2 0 0 0 0-4H3V5h6V3z"/></symbol><symbol id="gl-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="9" height="13" rx="2"/><path d="M15 8h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-4"/><path d="M7 10v5"/></symbol><symbol id="gl-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol><symbol id="gl-learn" viewBox="0 0 24 24"><path d="M2 8l10-4 10 4-10 4-10-4z"/><path d="M6 10v5c0 2 12 2 12 0v-5"/></symbol><symbol id="gl-tool" viewBox="0 0 24 24"><path d="M14 3a5 5 0 0 0-4 8l-7 7 3 3 7-7a5 5 0 0 0 8-4l-3 3-3-1-1-3 3-3a5 5 0 0 0-3-3z"/></symbol><symbol id="gl-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol><symbol id="gl-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3V9z"/></symbol><symbol id="gl-text" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol><symbol id="gl-money" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10h5M9.5 14h5"/></symbol><symbol id="gl-habit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol><symbol id="gl-cv" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="9" r="2"/><path d="M8 16c0-2 8-2 8 0"/></symbol><symbol id="gl-gift" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="11" rx="1"/><path d="M3 13h18M12 9v11"/><path d="M12 9C9 9 7 7 8 5s4 0 4 4c0-4 3-6 4-4s-1 4-4 4z"/></symbol><symbol id="gl-map" viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol><symbol id="gl-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></symbol><symbol id="gl-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 10h8"/></symbol><symbol id="gl-quiz" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7"/><circle cx="12" cy="17" r=".6" fill="currentColor" stroke="none"/></symbol><symbol id="gl-sport" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.5 5.5c4 3 9 3 13 0M5.5 18.5c4-3 9-3 13 0"/></symbol><symbol id="gl-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol></svg>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <div id="progressBar" aria-hidden="true"></div>
 <header>
@@ -295,7 +297,7 @@ footer{color:#444}
 <section id="recentBox" hidden><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> فتحتها قريباً</h2><div id="recentRow"></div></section>
 <p id="resCount" aria-live="polite"></p>
 <main class="grid" id="grid">
-<article class="card" data-group="apps" data-repo="daily-muslim-app" data-cat="deen" data-icon="icons/icon-512.png" data-new="1" data-search="يومي المسلم daily-muslim-app عادات / حياة يومية مسبحة وأذكار الصباح والمساء ومواعيد الصلاة، ويشتغل بدون نت.">
+<article class="card" data-group="apps" data-repo="daily-muslim-app" data-glyph="habit" data-cat="deen" data-icon="icons/icon-512.png" data-new="1" data-search="يومي المسلم daily-muslim-app عادات / حياة يومية مسبحة وأذكار الصباح والمساء ومواعيد الصلاة، ويشتغل بدون نت.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>يومي المسلم</h3>
   <p class="cat">عادات / حياة يومية</p>
@@ -303,7 +305,7 @@ footer{color:#444}
   <p class="desc">مسبحة وأذكار الصباح والمساء ومواعيد الصلاة، ويشتغل بدون نت.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/daily-muslim-app/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="arabic-explainer-studio" data-cat="prod" data-icon="icon-512.png" data-new="1" data-search="استوديو الشرح بالعربي arabic-explainer-studio استوديو / صانع محتوى حوّل أي موضوع لسيناريو مشاهد شرح بمعاينة وتعليق صوتي عربي.">
+<article class="card" data-group="apps" data-repo="arabic-explainer-studio" data-glyph="learn" data-cat="prod" data-icon="icon-512.png" data-new="1" data-search="استوديو الشرح بالعربي arabic-explainer-studio استوديو / صانع محتوى حوّل أي موضوع لسيناريو مشاهد شرح بمعاينة وتعليق صوتي عربي.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو الشرح بالعربي</h3>
   <p class="cat">استوديو / صانع محتوى</p>
@@ -311,7 +313,7 @@ footer{color:#444}
   <p class="desc">حوّل أي موضوع لسيناريو مشاهد شرح بمعاينة وتعليق صوتي عربي.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/arabic-explainer-studio/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="arena-online-v2" data-cat="games" data-icon="icon-512.png" data-new="1" data-search="ساحة الأبطال v2 arena-online-v2 لعبة متصفح 2D / تفاعلية نسخة تانية من ساحة الأبطال: معارك أونلاين جماعية بالعربي.">
+<article class="card" data-group="games" data-repo="arena-online-v2" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-new="1" data-search="ساحة الأبطال v2 arena-online-v2 لعبة متصفح 2D / تفاعلية نسخة تانية من ساحة الأبطال: معارك أونلاين جماعية بالعربي.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ساحة الأبطال v2</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -319,7 +321,7 @@ footer{color:#444}
   <p class="desc">نسخة تانية من ساحة الأبطال: معارك أونلاين جماعية بالعربي.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/arena-online-v2/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="shop-toolkit-ar" data-cat="money" data-icon="icon-512.png" data-new="1" data-search="أداة المحل shop-toolkit-ar أداة إنتاجية / خدمة عربية طلبات واتساب وكتالوج منتجات وتقارير مبيعات للمحل الصغير.">
+<article class="card" data-group="apps" data-repo="shop-toolkit-ar" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-new="1" data-search="أداة المحل shop-toolkit-ar أداة إنتاجية / خدمة عربية طلبات واتساب وكتالوج منتجات وتقارير مبيعات للمحل الصغير.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>أداة المحل</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -327,7 +329,7 @@ footer{color:#444}
   <p class="desc">طلبات واتساب وكتالوج منتجات وتقارير مبيعات للمحل الصغير.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/shop-toolkit-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="aadati-pro" data-cat="prod" data-icon="icons/icon-512.png" data-search="عاداتي — عاداتك، مستوياتك، وأوسمتك aadati-pro عادات / حياة يومية تتبّع عاداتك اليومية: مستويات وأوسمة وسلاسل أيام وتحديات مع أصحابك.">
+<article class="card" data-group="apps" data-repo="aadati-pro" data-glyph="habit" data-cat="prod" data-icon="icons/icon-512.png" data-search="عاداتي — عاداتك، مستوياتك، وأوسمتك aadati-pro عادات / حياة يومية تتبّع عاداتك اليومية: مستويات وأوسمة وسلاسل أيام وتحديات مع أصحابك.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عاداتي — عاداتك، مستوياتك، وأوسمتك</h3>
   <p class="cat">عادات / حياة يومية</p>
@@ -335,7 +337,7 @@ footer{color:#444}
   <p class="desc">تتبّع عاداتك اليومية: مستويات وأوسمة وسلاسل أيام وتحديات مع أصحابك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/aadati-pro/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="arabic-snake-game" data-cat="games" data-icon="icon.svg" data-search="لعبة الثعبان arabic-snake-game لعبة متصفح 2D / تفاعلية لعبة الثعبان الكلاسيكية بالعربي، تتحكم بالسحب أو الأسهم والسرعة بتزيد.">
+<article class="card" data-group="games" data-repo="arabic-snake-game" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="لعبة الثعبان arabic-snake-game لعبة متصفح 2D / تفاعلية لعبة الثعبان الكلاسيكية بالعربي، تتحكم بالسحب أو الأسهم والسرعة بتزيد.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>لعبة الثعبان</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -343,7 +345,7 @@ footer{color:#444}
   <p class="desc">لعبة الثعبان الكلاسيكية بالعربي، تتحكم بالسحب أو الأسهم والسرعة بتزيد.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/arabic-snake-game/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="masareefy" data-cat="money" data-icon="icon-512.png" data-search="مصاريفي — متتبع المصاريف والميزانية masareefy أداة إنتاجية / خدمة عربية متتبع مصاريف وميزانية بالجنيه المصري، ويشتغل بدون إنترنت.">
+<article class="card" data-group="apps" data-repo="masareefy" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-search="مصاريفي — متتبع المصاريف والميزانية masareefy أداة إنتاجية / خدمة عربية متتبع مصاريف وميزانية بالجنيه المصري، ويشتغل بدون إنترنت.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مصاريفي — متتبع المصاريف والميزانية</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -351,7 +353,7 @@ footer{color:#444}
   <p class="desc">متتبع مصاريف وميزانية بالجنيه المصري، ويشتغل بدون إنترنت.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/masareefy/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="harb-el-cards" data-cat="games" data-icon="icon-512.png" data-search="حرب البطاقات — لعبة بطاقات روغ‑لايك عربية harb-el-cards لعبة متصفح 2D / تفاعلية لعبة بطاقات روغ-لايك عربية: مجموعات قابلة للبناء وآثار وأعداء وزعماء.">
+<article class="card" data-group="games" data-repo="harb-el-cards" data-glyph="cards" data-cat="games" data-icon="icon-512.png" data-search="حرب البطاقات — لعبة بطاقات روغ‑لايك عربية harb-el-cards لعبة متصفح 2D / تفاعلية لعبة بطاقات روغ-لايك عربية: مجموعات قابلة للبناء وآثار وأعداء وزعماء.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حرب البطاقات — لعبة بطاقات روغ‑لايك عربية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -359,7 +361,7 @@ footer{color:#444}
   <p class="desc">لعبة بطاقات روغ-لايك عربية: مجموعات قابلة للبناء وآثار وأعداء وزعماء.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/harb-el-cards/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="hafez-cards" data-cat="edu" data-icon="icon-512.png" data-search="حافظ — احفظ الإنجليزي كل يوم hafez-cards تعليم / كلمات / قصص بطاقات عربي وإنجليزي بمراجعة متباعدة وألعاب وإحصائيات، وبدون نت.">
+<article class="card" data-group="apps" data-repo="hafez-cards" data-glyph="learn" data-cat="edu" data-icon="icon-512.png" data-search="حافظ — احفظ الإنجليزي كل يوم hafez-cards تعليم / كلمات / قصص بطاقات عربي وإنجليزي بمراجعة متباعدة وألعاب وإحصائيات، وبدون نت.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حافظ — احفظ الإنجليزي كل يوم</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -367,7 +369,7 @@ footer{color:#444}
   <p class="desc">بطاقات عربي وإنجليزي بمراجعة متباعدة وألعاب وإحصائيات، وبدون نت.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/hafez-cards/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="ikhtar-moghamartak-ar" data-cat="fun" data-icon="icon-512.png" data-search="اختار مغامرتك | قصص تفاعلية عربية ikhtar-moghamartak-ar تعليم / كلمات / قصص قصص تفاعلية بالفصحى بنهايات متشعبة، وتقدر تكتب قصتك وتشاركها.">
+<article class="card" data-group="apps" data-repo="ikhtar-moghamartak-ar" data-glyph="quiz" data-cat="fun" data-icon="icon-512.png" data-search="اختار مغامرتك | قصص تفاعلية عربية ikhtar-moghamartak-ar تعليم / كلمات / قصص قصص تفاعلية بالفصحى بنهايات متشعبة، وتقدر تكتب قصتك وتشاركها.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>اختار مغامرتك | قصص تفاعلية عربية</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -375,7 +377,7 @@ footer{color:#444}
   <p class="desc">قصص تفاعلية بالفصحى بنهايات متشعبة، وتقدر تكتب قصتك وتشاركها.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/ikhtar-moghamartak-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="iqaa-game" data-cat="games" data-icon="icons/icon-512.png" data-search="إيقاع | لعبة الإيقاع العربية iqaa-game لعبة متصفح 2D / تفاعلية لعبة إيقاع عربية: اضغط على النغمات في وقتها واصنع إيقاعك.">
+<article class="card" data-group="games" data-repo="iqaa-game" data-glyph="audio" data-cat="games" data-icon="icons/icon-512.png" data-search="إيقاع | لعبة الإيقاع العربية iqaa-game لعبة متصفح 2D / تفاعلية لعبة إيقاع عربية: اضغط على النغمات في وقتها واصنع إيقاعك.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>إيقاع | لعبة الإيقاع العربية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -383,7 +385,7 @@ footer{color:#444}
   <p class="desc">لعبة إيقاع عربية: اضغط على النغمات في وقتها واصنع إيقاعك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/iqaa-game/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="marsama-ar" data-cat="tools" data-icon="icons/icon-512.png" data-search="مرسمة — استوديو رسم البكسل marsama-ar استوديو / صانع محتوى استوديو رسم بكسل آرت في المتصفح: طبقات وفريمات وتصدير GIF.">
+<article class="card" data-group="apps" data-repo="marsama-ar" data-glyph="image" data-cat="tools" data-icon="icons/icon-512.png" data-search="مرسمة — استوديو رسم البكسل marsama-ar استوديو / صانع محتوى استوديو رسم بكسل آرت في المتصفح: طبقات وفريمات وتصدير GIF.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مرسمة — استوديو رسم البكسل</h3>
   <p class="cat">استوديو / صانع محتوى</p>
@@ -391,7 +393,7 @@ footer{color:#444}
   <p class="desc">استوديو رسم بكسل آرت في المتصفح: طبقات وفريمات وتصدير GIF.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/marsama-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="kalemat-alyoum-ar" data-cat="edu" data-icon="icon-512.png" data-search="كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم kalemat-alyoum-ar تعليم / كلمات / قصص ألعاب كلمات عربية جديدة كل يوم مع سلسلة أيام وأرشيف.">
+<article class="card" data-group="apps" data-repo="kalemat-alyoum-ar" data-glyph="learn" data-cat="edu" data-icon="icon-512.png" data-search="كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم kalemat-alyoum-ar تعليم / كلمات / قصص ألعاب كلمات عربية جديدة كل يوم مع سلسلة أيام وأرشيف.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -399,7 +401,7 @@ footer{color:#444}
   <p class="desc">ألعاب كلمات عربية جديدة كل يوم مع سلسلة أيام وأرشيف.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/kalemat-alyoum-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="tahaddi-almalumat" data-cat="edu" data-icon="icon-512.png" data-search="تحدي المعلومات tahaddi-almalumat تعليم / كلمات / قصص أسئلة وأجوبة عربية: تحدي يومي وماراثون وتحدي أصحاب برابط.">
+<article class="card" data-group="apps" data-repo="tahaddi-almalumat" data-glyph="quiz" data-cat="edu" data-icon="icon-512.png" data-search="تحدي المعلومات tahaddi-almalumat تعليم / كلمات / قصص أسئلة وأجوبة عربية: تحدي يومي وماراثون وتحدي أصحاب برابط.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تحدي المعلومات</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -407,7 +409,7 @@ footer{color:#444}
   <p class="desc">أسئلة وأجوبة عربية: تحدي يومي وماراثون وتحدي أصحاب برابط.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/tahaddi-almalumat/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="typing-race-ar" data-cat="edu" data-icon="icon-512.png" data-search="سباق الكتابة — تعلّم الطباعة العربية بالسرعة typing-race-ar تعليم / كلمات / قصص تعلّم الطباعة العربية: دروس متدرجة وتحدٍ يومي وأشباح تتسابق معك.">
+<article class="card" data-group="apps" data-repo="typing-race-ar" data-glyph="learn" data-cat="edu" data-icon="icon-512.png" data-search="سباق الكتابة — تعلّم الطباعة العربية بالسرعة typing-race-ar تعليم / كلمات / قصص تعلّم الطباعة العربية: دروس متدرجة وتحدٍ يومي وأشباح تتسابق معك.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>سباق الكتابة — تعلّم الطباعة العربية بالسرعة</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -415,7 +417,7 @@ footer{color:#444}
   <p class="desc">تعلّم الطباعة العربية: دروس متدرجة وتحدٍ يومي وأشباح تتسابق معك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/typing-race-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="js-playground-ar" data-cat="tools" data-icon="icon.svg" data-search="ملعب الجافاسكربت js-playground-ar لعبة 3D اكتب كود جافاسكريبت وشغّله في المتصفح، بأمثلة جاهزة ومشاركة.">
+<article class="card" data-group="games" data-repo="js-playground-ar" data-glyph="tool" data-cat="tools" data-icon="icon.svg" data-search="ملعب الجافاسكربت js-playground-ar لعبة 3D اكتب كود جافاسكريبت وشغّله في المتصفح، بأمثلة جاهزة ومشاركة.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ملعب الجافاسكربت</h3>
   <p class="cat">لعبة 3D</p>
@@ -423,7 +425,7 @@ footer{color:#444}
   <p class="desc">اكتب كود جافاسكريبت وشغّله في المتصفح، بأمثلة جاهزة ومشاركة.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/js-playground-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="living-city-3d" data-cat="games" data-icon="icon.svg" data-search="المدينة الحية — مدينة 3D تنبض بالحياة living-city-3d لعبة 3D مدينة 3D بتبنيها بنفسك: بيوت ومحلات وأبراج ومدارس ومستشفيات.">
+<article class="card" data-group="games" data-repo="living-city-3d" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="المدينة الحية — مدينة 3D تنبض بالحياة living-city-3d لعبة 3D مدينة 3D بتبنيها بنفسك: بيوت ومحلات وأبراج ومدارس ومستشفيات.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>المدينة الحية — مدينة 3D تنبض بالحياة</h3>
   <p class="cat">لعبة 3D</p>
@@ -431,7 +433,7 @@ footer{color:#444}
   <p class="desc">مدينة 3D بتبنيها بنفسك: بيوت ومحلات وأبراج ومدارس ومستشفيات.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/living-city-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="castle-guard-3d" data-cat="games" data-icon="icon.svg" data-search="حارس القلعة 3D — النسخة الأسطورية castle-guard-3d لعبة 3D دافع عن القلعة 3D: 8 مراحل و9 أبراج وبطل فارس.">
+<article class="card" data-group="games" data-repo="castle-guard-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="حارس القلعة 3D — النسخة الأسطورية castle-guard-3d لعبة 3D دافع عن القلعة 3D: 8 مراحل و9 أبراج وبطل فارس.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حارس القلعة 3D — النسخة الأسطورية</h3>
   <p class="cat">لعبة 3D</p>
@@ -439,7 +441,7 @@ footer{color:#444}
   <p class="desc">دافع عن القلعة 3D: 8 مراحل و9 أبراج وبطل فارس.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/castle-guard-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="tasbeeh-app-ar" data-cat="deen" data-icon="icon-512.png" data-search="المسبحة tasbeeh-app-ar عادات / حياة يومية مسبحة إلكترونية تحفظ العدّ، مع أذكار ومواعيد صلاة وأذان.">
+<article class="card" data-group="apps" data-repo="tasbeeh-app-ar" data-glyph="habit" data-cat="deen" data-icon="icon-512.png" data-search="المسبحة tasbeeh-app-ar عادات / حياة يومية مسبحة إلكترونية تحفظ العدّ، مع أذكار ومواعيد صلاة وأذان.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>المسبحة</h3>
   <p class="cat">عادات / حياة يومية</p>
@@ -447,7 +449,7 @@ footer{color:#444}
   <p class="desc">مسبحة إلكترونية تحفظ العدّ، مع أذكار ومواعيد صلاة وأذان.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/tasbeeh-app-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="skeleton-battle-3d" data-cat="games" data-icon="icon.svg" data-search="معركة الهياكل - الملحمة skeleton-battle-3d لعبة 3D معركة هياكل 3D: اقضي على موجات الأعداء وزعماء الملحمة.">
+<article class="card" data-group="games" data-repo="skeleton-battle-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="معركة الهياكل - الملحمة skeleton-battle-3d لعبة 3D معركة هياكل 3D: اقضي على موجات الأعداء وزعماء الملحمة.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>معركة الهياكل - الملحمة</h3>
   <p class="cat">لعبة 3D</p>
@@ -455,7 +457,7 @@ footer{color:#444}
   <p class="desc">معركة هياكل 3D: اقضي على موجات الأعداء وزعماء الملحمة.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/skeleton-battle-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="galaxy-runner-3d" data-cat="games" data-icon="icon.svg" data-search="عدّاء المجرة: حرب الخلية 2 galaxy-runner-3d لعبة 3D لعبة فضاء 3D: اعبر 5 عوالم واهزم حارس كل عالم وطوّر سفينتك.">
+<article class="card" data-group="games" data-repo="galaxy-runner-3d" data-glyph="racing" data-cat="games" data-icon="icon.svg" data-search="عدّاء المجرة: حرب الخلية 2 galaxy-runner-3d لعبة 3D لعبة فضاء 3D: اعبر 5 عوالم واهزم حارس كل عالم وطوّر سفينتك.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عدّاء المجرة: حرب الخلية 2</h3>
   <p class="cat">لعبة 3D</p>
@@ -463,7 +465,7 @@ footer{color:#444}
   <p class="desc">لعبة فضاء 3D: اعبر 5 عوالم واهزم حارس كل عالم وطوّر سفينتك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/galaxy-runner-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="econ-world-sim" data-cat="games" data-icon="icon.svg" data-search="اقتصاد حي | محاكي عالم الأسواق econ-world-sim لعبة متصفح 2D / تفاعلية محاكي اقتصاد في المتصفح: محفظة وسوق وشركة وبنك وأخبار.">
+<article class="card" data-group="games" data-repo="econ-world-sim" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="اقتصاد حي | محاكي عالم الأسواق econ-world-sim لعبة متصفح 2D / تفاعلية محاكي اقتصاد في المتصفح: محفظة وسوق وشركة وبنك وأخبار.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>اقتصاد حي | محاكي عالم الأسواق</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -471,7 +473,7 @@ footer{color:#444}
   <p class="desc">محاكي اقتصاد في المتصفح: محفظة وسوق وشركة وبنك وأخبار.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/econ-world-sim/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="alamna-virtual-world" data-cat="games" data-icon="icon.svg" data-search="عالمنا | عالم افتراضي اجتماعي alamna-virtual-world لعبة 3D عالم افتراضي اجتماعي أونلاين تقابل فيه ناس وتلف فيه براحتك.">
+<article class="card" data-group="games" data-repo="alamna-virtual-world" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="عالمنا | عالم افتراضي اجتماعي alamna-virtual-world لعبة 3D عالم افتراضي اجتماعي أونلاين تقابل فيه ناس وتلف فيه براحتك.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عالمنا | عالم افتراضي اجتماعي</h3>
   <p class="cat">لعبة 3D</p>
@@ -480,7 +482,7 @@ footer{color:#444}
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/alamna-virtual-world/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
 
-<article class="card" data-group="games" data-repo="arena-online" data-cat="games" data-icon="icon.svg" data-search="ساحة الأبطال | لعبة أونلاين جماعية arena-online لعبة متصفح 2D / تفاعلية ساحة أبطال أونلاين جماعية تلعبها مع أصحابك من المتصفح.">
+<article class="card" data-group="games" data-repo="arena-online" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="ساحة الأبطال | لعبة أونلاين جماعية arena-online لعبة متصفح 2D / تفاعلية ساحة أبطال أونلاين جماعية تلعبها مع أصحابك من المتصفح.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ساحة الأبطال | لعبة أونلاين جماعية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -488,7 +490,7 @@ footer{color:#444}
   <p class="desc">ساحة أبطال أونلاين جماعية تلعبها مع أصحابك من المتصفح.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/arena-online/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="video-studio-ar" data-cat="prod" data-icon="icon.svg" data-search="استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك video-studio-ar استوديو / صانع محتوى مونتاج وترجمة تلقائية للفيديو على جهازك، من غير رفع ولا حساب.">
+<article class="card" data-group="apps" data-repo="video-studio-ar" data-glyph="video" data-cat="prod" data-icon="icon.svg" data-search="استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك video-studio-ar استوديو / صانع محتوى مونتاج وترجمة تلقائية للفيديو على جهازك، من غير رفع ولا حساب.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك</h3>
   <p class="cat">استوديو / صانع محتوى</p>
@@ -496,7 +498,7 @@ footer{color:#444}
   <p class="desc">مونتاج وترجمة تلقائية للفيديو على جهازك، من غير رفع ولا حساب.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/video-studio-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="game-maker-ar" data-cat="tools" data-icon="icon.svg" data-search="صانع الألعاب - اصنع لعبتك بالسحب والإفلات game-maker-ar لعبة 3D اعمل لعبتك بالسحب والإفلات، جرّبها وشاركها، ومحفوظة في ألعابي.">
+<article class="card" data-group="games" data-repo="game-maker-ar" data-glyph="tool" data-cat="tools" data-icon="icon.svg" data-search="صانع الألعاب - اصنع لعبتك بالسحب والإفلات game-maker-ar لعبة 3D اعمل لعبتك بالسحب والإفلات، جرّبها وشاركها، ومحفوظة في ألعابي.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>صانع الألعاب - اصنع لعبتك بالسحب والإفلات</h3>
   <p class="cat">لعبة 3D</p>
@@ -504,7 +506,7 @@ footer{color:#444}
   <p class="desc">اعمل لعبتك بالسحب والإفلات، جرّبها وشاركها، ومحفوظة في ألعابي.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/game-maker-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="game-engine-3d-ar" data-cat="tools" data-icon="icon.svg" data-search="محرك ألعاب 3D في المتصفح game-engine-3d-ar لعبة 3D محرر ألعاب 3D في المتصفح بقوالب وحفظ وتصدير JSON.">
+<article class="card" data-group="games" data-repo="game-engine-3d-ar" data-glyph="tool" data-cat="tools" data-icon="icon.svg" data-search="محرك ألعاب 3D في المتصفح game-engine-3d-ar لعبة 3D محرر ألعاب 3D في المتصفح بقوالب وحفظ وتصدير JSON.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>محرك ألعاب 3D في المتصفح</h3>
   <p class="cat">لعبة 3D</p>
@@ -512,7 +514,7 @@ footer{color:#444}
   <p class="desc">محرر ألعاب 3D في المتصفح بقوالب وحفظ وتصدير JSON.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/game-engine-3d-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="tools" data-repo="phone-organizer" data-cat="tools" data-search="phone-organizer phone-organizer أداة نظام / Termux رتّب ملفات موبايلك من Termux: معاينة قبل التنفيذ وتراجع، ومبيمسحش حاجة.">
+<article class="card" data-group="tools" data-repo="phone-organizer" data-glyph="tool" data-cat="tools" data-search="phone-organizer phone-organizer أداة نظام / Termux رتّب ملفات موبايلك من Termux: معاينة قبل التنفيذ وتراجع، ومبيمسحش حاجة.">
   <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>phone-organizer</h3>
   <p class="cat">أداة نظام / Termux</p>
@@ -520,7 +522,7 @@ footer{color:#444}
   <p class="desc">رتّب ملفات موبايلك من Termux: معاينة قبل التنفيذ وتراجع، ومبيمسحش حاجة.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/phone-organizer/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="taarafni" data-cat="fun" data-icon="icon.svg" data-search="تعرفني قد إيه؟ | اختبر أصحابك taarafni تعليم / كلمات / قصص اعمل اختبار 10 أسئلة عن نفسك، ابعته لأصحابك، وشوف مين يعرفك.">
+<article class="card" data-group="apps" data-repo="taarafni" data-glyph="quiz" data-cat="fun" data-icon="icon.svg" data-search="تعرفني قد إيه؟ | اختبر أصحابك taarafni تعليم / كلمات / قصص اعمل اختبار 10 أسئلة عن نفسك، ابعته لأصحابك، وشوف مين يعرفك.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تعرفني قد إيه؟ | اختبر أصحابك</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -528,7 +530,7 @@ footer{color:#444}
   <p class="desc">اعمل اختبار 10 أسئلة عن نفسك، ابعته لأصحابك، وشوف مين يعرفك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/taarafni/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="tools" data-repo="ai-image-bot" data-cat="ai" data-icon="icon.svg" data-search="بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي ai-image-bot ذكاء اصطناعي / بوت بوت صور بالذكاء الاصطناعي: اعمل أو عدّل صورة من المتصفح أو من تيليجرام.">
+<article class="card" data-group="tools" data-repo="ai-image-bot" data-glyph="image" data-cat="ai" data-icon="icon.svg" data-search="بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي ai-image-bot ذكاء اصطناعي / بوت بوت صور بالذكاء الاصطناعي: اعمل أو عدّل صورة من المتصفح أو من تيليجرام.">
   <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي</h3>
   <p class="cat">ذكاء اصطناعي / بوت</p>
@@ -536,7 +538,7 @@ footer{color:#444}
   <p class="desc">بوت صور بالذكاء الاصطناعي: اعمل أو عدّل صورة من المتصفح أو من تيليجرام.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/ai-image-bot/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="ghost-yourself-game" data-cat="games" data-icon="icon-512.png" data-search="شبح نفسك ghost-yourself-game لعبة متصفح 2D / تفاعلية كل جولة بتتحول لشبح بيطاردك في اللي بعدها.">
+<article class="card" data-group="games" data-repo="ghost-yourself-game" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-search="شبح نفسك ghost-yourself-game لعبة متصفح 2D / تفاعلية كل جولة بتتحول لشبح بيطاردك في اللي بعدها.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>شبح نفسك</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -544,7 +546,7 @@ footer{color:#444}
   <p class="desc">كل جولة بتتحول لشبح بيطاردك في اللي بعدها.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/ghost-yourself-game/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="speech-to-text" data-cat="ai" data-icon="icon-512.png" data-search="كلامي نص — تحويل الكلام والريكورد لكتابة speech-to-text أداة إنتاجية / خدمة عربية حوّل كلامك أو أي ريكورد لنص عربي، مجاني وسريع.">
+<article class="card" data-group="apps" data-repo="speech-to-text" data-glyph="audio" data-cat="ai" data-icon="icon-512.png" data-search="كلامي نص — تحويل الكلام والريكورد لكتابة speech-to-text أداة إنتاجية / خدمة عربية حوّل كلامك أو أي ريكورد لنص عربي، مجاني وسريع.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كلامي نص — تحويل الكلام والريكورد لكتابة</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -552,7 +554,7 @@ footer{color:#444}
   <p class="desc">حوّل كلامك أو أي ريكورد لنص عربي، مجاني وسريع.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/speech-to-text/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="shahada" data-cat="fun" data-icon="icon.svg" data-search="شهادة تقدير ظريفة | اعمل شهادة لصاحبك shahada أداة إنتاجية / خدمة عربية اعمل شهادة تقدير ظريفة باسم صاحبك وابعتها صورة على واتساب.">
+<article class="card" data-group="apps" data-repo="shahada" data-glyph="gift" data-cat="fun" data-icon="icon.svg" data-search="شهادة تقدير ظريفة | اعمل شهادة لصاحبك shahada أداة إنتاجية / خدمة عربية اعمل شهادة تقدير ظريفة باسم صاحبك وابعتها صورة على واتساب.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>شهادة تقدير ظريفة | اعمل شهادة لصاحبك</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -560,7 +562,7 @@ footer{color:#444}
   <p class="desc">اعمل شهادة تقدير ظريفة باسم صاحبك وابعتها صورة على واتساب.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/shahada/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="masrofy-app" data-cat="money" data-icon="icon-512.png" data-search="مصروفي - متتبع المصاريف masrofy-app أداة إنتاجية / خدمة عربية سجّل مصاريفك ودخلك وحدد أهداف توفير، مجاني وبدون نت. نسخة مدموجة في مصاريفي">
+<article class="card" data-group="apps" data-repo="masrofy-app" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-search="مصروفي - متتبع المصاريف masrofy-app أداة إنتاجية / خدمة عربية سجّل مصاريفك ودخلك وحدد أهداف توفير، مجاني وبدون نت. نسخة مدموجة في مصاريفي">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مصروفي - متتبع المصاريف</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -569,7 +571,7 @@ footer{color:#444}
   <p class="merged-note">نسخة مدموجة في مصاريفي</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/masareefy/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="pharaoh-world-3d" data-cat="games" data-icon="icon.svg" data-search="عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد pharaoh-world-3d لعبة 3D عالم مفتوح 3D بيتولد وانت ماشي: جبال ومدن وكهوف ومخلوقات.">
+<article class="card" data-group="games" data-repo="pharaoh-world-3d" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد pharaoh-world-3d لعبة 3D عالم مفتوح 3D بيتولد وانت ماشي: جبال ومدن وكهوف ومخلوقات.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد</h3>
   <p class="cat">لعبة 3D</p>
@@ -577,7 +579,7 @@ footer{color:#444}
   <p class="desc">عالم مفتوح 3D بيتولد وانت ماشي: جبال ومدن وكهوف ومخلوقات.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-world-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="bill-split-ar" data-cat="money" data-icon="icon-512.png" data-search="قسّم الحساب bill-split-ar أداة إنتاجية / خدمة عربية قسّم حساب الخروجة على الأصحاب مع الخدمة والضريبة. نسخة مدموجة في قسّمها">
+<article class="card" data-group="apps" data-repo="bill-split-ar" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-search="قسّم الحساب bill-split-ar أداة إنتاجية / خدمة عربية قسّم حساب الخروجة على الأصحاب مع الخدمة والضريبة. نسخة مدموجة في قسّمها">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قسّم الحساب</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -586,26 +588,26 @@ footer{color:#444}
   <p class="merged-note">نسخة مدموجة في قسّمها</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/qassemha-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="Survey" data-cat="prod" data-icon="icon.svg" data-search="أداة تقارير الجودة (مع تحليلات) Survey أداة إنتاجية / خدمة عربية نفس أداة التقارير بزيادة: تبويب تحليلات وإدارة مدخلات، وتشتغل من المتصفح على طول.">
+<article class="card" data-group="apps" data-repo="Survey" data-glyph="text" data-cat="prod" data-icon="icon.svg" data-search="أداة تقارير الجودة (مع تحليلات) Survey أداة إنتاجية / خدمة عربية نفس أداة التقارير بزيادة: تبويب تحليلات وإدارة مدخلات، وتشتغل من المتصفح على طول.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>أداة تقارير الجودة (مع تحليلات)</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
+  <h3>أداة تقارير الجودة (مع تحليلات)</h3>  <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">Survey</p>
   <p class="desc">نفس أداة التقارير بزيادة: تبويب تحليلات وإدارة مدخلات، وتشتغل من المتصفح على طول.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/Survey/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="whatsapp-chat-viewer" data-cat="tools" data-icon="icon.svg" data-search="عارض شات واتساب whatsapp-chat-viewer أداة إنتاجية / خدمة عربية ارفع تصدير المحادثة وشوفها بشكلها الأصلي، وفيه شات تجريبي تجرب عليه.">
+<article class="card" data-group="apps" data-repo="whatsapp-chat-viewer" data-glyph="chat" data-cat="tools" data-icon="icon.svg" data-search="عارض شات واتساب whatsapp-chat-viewer أداة إنتاجية / خدمة عربية ارفع تصدير المحادثة وشوفها بشكلها الأصلي، وفيه شات تجريبي تجرب عليه.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عارض شات واتساب</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
   <p class="repo" dir="ltr">whatsapp-chat-viewer</p>
   <p class="desc">ارفع تصدير المحادثة وشوفها بشكلها الأصلي، وفيه شات تجريبي تجرب عليه.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/whatsapp-chat-viewer/" target="_blank" rel="noopener">افتح الآن</a>
-</article><article class="card" data-group="games" data-repo="cinema-studio-3d" data-cat="fun" data-icon="icon.svg" data-search="استوديو السينما ٣D — اصنع فيلمك القصير cinema-studio-3d لعبة 3D اعمل فيلم قصير 3D في المتصفح بمشاهد جاهزة، وصدّره وشاركه.">  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>  <h3>استوديو السينما ٣D — اصنع فيلمك القصير</h3>  <p class="cat">لعبة 3D</p>
+</article><article class="card" data-group="games" data-repo="cinema-studio-3d" data-glyph="video" data-cat="fun" data-icon="icon.svg" data-search="استوديو السينما ٣D — اصنع فيلمك القصير cinema-studio-3d لعبة 3D اعمل فيلم قصير 3D في المتصفح بمشاهد جاهزة، وصدّره وشاركه.">  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>  <h3>استوديو السينما ٣D — اصنع فيلمك القصير</h3>
+  <p class="cat">لعبة 3D</p>
   <p class="repo" dir="ltr">cinema-studio-3d</p>  <p class="desc">اعمل فيلم قصير 3D في المتصفح بمشاهد جاهزة، وصدّره وشاركه.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/cinema-studio-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="nile-civilization-ar" data-cat="games" data-icon="icon.svg" data-search="حضارة النيل - من قرية إلى إمبراطورية nile-civilization-ar لعبة متصفح 2D / تفاعلية ابنِ حضارة من قرية لإمبراطورية، وتقدمك بيتحفظ تلقائياً.">
+<article class="card" data-group="games" data-repo="nile-civilization-ar" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="حضارة النيل - من قرية إلى إمبراطورية nile-civilization-ar لعبة متصفح 2D / تفاعلية ابنِ حضارة من قرية لإمبراطورية، وتقدمك بيتحفظ تلقائياً.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حضارة النيل - من قرية إلى إمبراطورية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -613,7 +615,7 @@ footer{color:#444}
   <p class="desc">ابنِ حضارة من قرية لإمبراطورية، وتقدمك بيتحفظ تلقائياً.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/nile-civilization-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="rule-flip-ar" data-cat="games" data-icon="icon.svg" data-search="القانون اتغير | لعبة البقاء rule-flip-ar لعبة متصفح 2D / تفاعلية لعبة بقاء، والقوانين بتتغير كل كام ثانية.">
+<article class="card" data-group="games" data-repo="rule-flip-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="القانون اتغير | لعبة البقاء rule-flip-ar لعبة متصفح 2D / تفاعلية لعبة بقاء، والقوانين بتتغير كل كام ثانية.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>القانون اتغير | لعبة البقاء</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -622,7 +624,7 @@ footer{color:#444}
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/rule-flip-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
 
-<article class="card" data-group="apps" data-repo="face-studio-ar" data-cat="ai" data-icon="icon.svg" data-search="استوديو الوجوه والفيديو face-studio-ar استوديو / صانع محتوى بدّل الوجوه واشتغل على الفيديو من موبايلك، والصور مش بتترفع لأي مكان.">
+<article class="card" data-group="apps" data-repo="face-studio-ar" data-glyph="image" data-cat="ai" data-icon="icon.svg" data-search="استوديو الوجوه والفيديو face-studio-ar استوديو / صانع محتوى بدّل الوجوه واشتغل على الفيديو من موبايلك، والصور مش بتترفع لأي مكان.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو الوجوه والفيديو</h3>
   <p class="cat">استوديو / صانع محتوى</p>
@@ -630,7 +632,7 @@ footer{color:#444}
   <p class="desc">بدّل الوجوه واشتغل على الفيديو من موبايلك، والصور مش بتترفع لأي مكان.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/face-studio-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="sand-sword-rpg" data-cat="games" data-icon="icon.svg" data-search="سيف الرمال | لعبة أدوار عربية sand-sword-rpg لعبة متصفح 2D / تفاعلية لعبة أدوار عربية: خريطة ومهام ومهارات وحقيبة، وتقدر تثبتها.">
+<article class="card" data-group="games" data-repo="sand-sword-rpg" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="سيف الرمال | لعبة أدوار عربية sand-sword-rpg لعبة متصفح 2D / تفاعلية لعبة أدوار عربية: خريطة ومهام ومهارات وحقيبة، وتقدر تثبتها.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>سيف الرمال | لعبة أدوار عربية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -638,7 +640,7 @@ footer{color:#444}
   <p class="desc">لعبة أدوار عربية: خريطة ومهام ومهارات وحقيبة، وتقدر تثبتها.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/sand-sword-rpg/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="Love-game" data-cat="fun" data-icon="icon.svg" data-search="لعبة الحب أونلاين 💞 Love-game لعبة متصفح 2D / تفاعلية لعبة لاتنين: غرفة خاصة بكود، أسئلة وتحديات، وكارت نتيجة تشاركوه.">
+<article class="card" data-group="games" data-repo="Love-game" data-glyph="cards" data-cat="fun" data-icon="icon.svg" data-search="لعبة الحب أونلاين 💞 Love-game لعبة متصفح 2D / تفاعلية لعبة لاتنين: غرفة خاصة بكود، أسئلة وتحديات، وكارت نتيجة تشاركوه.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>لعبة الحب أونلاين 💞</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -646,7 +648,7 @@ footer{color:#444}
   <p class="desc">لعبة لاتنين: غرفة خاصة بكود، أسئلة وتحديات، وكارت نتيجة تشاركوه.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/Love-game/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="echo-loop-ar" data-cat="games" data-icon="icon.svg" data-search="صدى الزمن | لغز الحلقة الزمنية echo-loop-ar لعبة متصفح 2D / تفاعلية لغز الحلقة الزمنية: كل محاولة بتفتح طريق جديد.">
+<article class="card" data-group="games" data-repo="echo-loop-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="صدى الزمن | لغز الحلقة الزمنية echo-loop-ar لعبة متصفح 2D / تفاعلية لغز الحلقة الزمنية: كل محاولة بتفتح طريق جديد.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>صدى الزمن | لغز الحلقة الزمنية</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -654,7 +656,7 @@ footer{color:#444}
   <p class="desc">لغز الحلقة الزمنية: كل محاولة بتفتح طريق جديد.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/echo-loop-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="typing-test-ar" data-cat="edu" data-icon="icon.svg" data-search="سرعتك بالعربي | اختبار سرعة الكتابة typing-test-ar تعليم / كلمات / قصص اختبر سرعتك في الكتابة بالعربي: كلمات في الدقيقة ودقة وخريطة أخطاء.">
+<article class="card" data-group="apps" data-repo="typing-test-ar" data-glyph="learn" data-cat="edu" data-icon="icon.svg" data-search="سرعتك بالعربي | اختبار سرعة الكتابة typing-test-ar تعليم / كلمات / قصص اختبر سرعتك في الكتابة بالعربي: كلمات في الدقيقة ودقة وخريطة أخطاء.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>سرعتك بالعربي | اختبار سرعة الكتابة</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -662,7 +664,7 @@ footer{color:#444}
   <p class="desc">اختبر سرعتك في الكتابة بالعربي: كلمات في الدقيقة ودقة وخريطة أخطاء.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/typing-test-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="pharaoh-curse-3d" data-cat="games" data-icon="icon.svg" data-search="لعنة الفرعون | Pharaoh&#x27;s Curse 3D pharaoh-curse-3d لعبة 3D ادخل المقبرة 3D واجمع الذهب واهرب من اللعنة لحد الفجر.">
+<article class="card" data-group="games" data-repo="pharaoh-curse-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="لعنة الفرعون | Pharaoh&#x27;s Curse 3D pharaoh-curse-3d لعبة 3D ادخل المقبرة 3D واجمع الذهب واهرب من اللعنة لحد الفجر.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>لعنة الفرعون | Pharaoh&#x27;s Curse 3D</h3>
   <p class="cat">لعبة 3D</p>
@@ -670,7 +672,7 @@ footer{color:#444}
   <p class="desc">ادخل المقبرة 3D واجمع الذهب واهرب من اللعنة لحد الفجر.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-curse-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="mind-arena-ar" data-cat="games" data-icon="icon.svg" data-search="ساحة العقل | لعبة استراتيجية بخصم بيتعلم mind-arena-ar لعبة متصفح 2D / تفاعلية لعبة استراتيجية ضد خصم بيتعلم أسلوبك، وتتحدى صاحبك برابط.">
+<article class="card" data-group="games" data-repo="mind-arena-ar" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="ساحة العقل | لعبة استراتيجية بخصم بيتعلم mind-arena-ar لعبة متصفح 2D / تفاعلية لعبة استراتيجية ضد خصم بيتعلم أسلوبك، وتتحدى صاحبك برابط.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ساحة العقل | لعبة استراتيجية بخصم بيتعلم</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -678,7 +680,7 @@ footer{color:#444}
   <p class="desc">لعبة استراتيجية ضد خصم بيتعلم أسلوبك، وتتحدى صاحبك برابط.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/mind-arena-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="neon-storm-3d" data-cat="games" data-icon="icon.svg" data-search="عاصفة النيون - Neon Storm 3D neon-storm-3d لعبة 3D لعبة فضاء 3D: سفينتك بتضرب أقرب عدو تلقائياً، وزعيم كل 5 مراحل.">
+<article class="card" data-group="games" data-repo="neon-storm-3d" data-glyph="racing" data-cat="games" data-icon="icon.svg" data-search="عاصفة النيون - Neon Storm 3D neon-storm-3d لعبة 3D لعبة فضاء 3D: سفينتك بتضرب أقرب عدو تلقائياً، وزعيم كل 5 مراحل.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عاصفة النيون - Neon Storm 3D</h3>
   <p class="cat">لعبة 3D</p>
@@ -686,7 +688,7 @@ footer{color:#444}
   <p class="desc">لعبة فضاء 3D: سفينتك بتضرب أقرب عدو تلقائياً، وزعيم كل 5 مراحل.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/neon-storm-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="meme-studio-ar" data-cat="fun" data-icon="icon-512.png" data-search="استوديو الميمز | ميمز وبوستات بالعربي meme-studio-ar استوديو / صانع محتوى اعمل ميمز وبوستات عربية: ارفع صورتك واكتب نصك وحمّل أو شارك.">
+<article class="card" data-group="apps" data-repo="meme-studio-ar" data-glyph="image" data-cat="fun" data-icon="icon-512.png" data-search="استوديو الميمز | ميمز وبوستات بالعربي meme-studio-ar استوديو / صانع محتوى اعمل ميمز وبوستات عربية: ارفع صورتك واكتب نصك وحمّل أو شارك.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>استوديو الميمز | ميمز وبوستات بالعربي</h3>
   <p class="cat">استوديو / صانع محتوى</p>
@@ -694,7 +696,7 @@ footer{color:#444}
   <p class="desc">اعمل ميمز وبوستات عربية: ارفع صورتك واكتب نصك وحمّل أو شارك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/meme-studio-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="gam3eya" data-cat="money" data-icon="icon-512.png" data-search="جمعيتي - دفتر الجمعية الذكي gam3eya أداة إنتاجية / خدمة عربية دفتر الجمعية: القرعة ودور كل واحد ومين دفع، وابعت الكشف على واتساب.">
+<article class="card" data-group="apps" data-repo="gam3eya" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-search="جمعيتي - دفتر الجمعية الذكي gam3eya أداة إنتاجية / خدمة عربية دفتر الجمعية: القرعة ودور كل واحد ومين دفع، وابعت الكشف على واتساب.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>جمعيتي - دفتر الجمعية الذكي</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -702,7 +704,7 @@ footer{color:#444}
   <p class="desc">دفتر الجمعية: القرعة ودور كل واحد ومين دفع، وابعت الكشف على واتساب.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/gam3eya/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="desert-deck-ar" data-cat="games" data-icon="icon.svg" data-search="كروت الصحرا | Desert Deck desert-deck-ar لعبة متصفح 2D / تفاعلية لعبة كروت روغ-لايك عربية: ابنِ مجموعتك وكمّل في الصحرا.">
+<article class="card" data-group="games" data-repo="desert-deck-ar" data-glyph="cards" data-cat="games" data-icon="icon.svg" data-search="كروت الصحرا | Desert Deck desert-deck-ar لعبة متصفح 2D / تفاعلية لعبة كروت روغ-لايك عربية: ابنِ مجموعتك وكمّل في الصحرا.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كروت الصحرا | Desert Deck</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -710,7 +712,7 @@ footer{color:#444}
   <p class="desc">لعبة كروت روغ-لايك عربية: ابنِ مجموعتك وكمّل في الصحرا.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/desert-deck-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="time-loop-ar" data-cat="games" data-icon="icon.svg" data-search="حلقة الزمن | Time Loop time-loop-ar لعبة متصفح 2D / تفاعلية لغز الحلقة الزمنية: رتّب خطواتك صح قبل ما الوقت يخلص.">
+<article class="card" data-group="games" data-repo="time-loop-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="حلقة الزمن | Time Loop time-loop-ar لعبة متصفح 2D / تفاعلية لغز الحلقة الزمنية: رتّب خطواتك صح قبل ما الوقت يخلص.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حلقة الزمن | Time Loop</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -718,7 +720,7 @@ footer{color:#444}
   <p class="desc">لغز الحلقة الزمنية: رتّب خطواتك صح قبل ما الوقت يخلص.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/time-loop-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="space-guard-3d" data-cat="games" data-icon="icons/icon-512.png" data-search="حارس الفضاء space-guard-3d لعبة 3D حارس الفضاء 3D: سفينتك بتضرب الأعداء تلقائياً، 10 موجات.">
+<article class="card" data-group="games" data-repo="space-guard-3d" data-glyph="action" data-cat="games" data-icon="icons/icon-512.png" data-search="حارس الفضاء space-guard-3d لعبة 3D حارس الفضاء 3D: سفينتك بتضرب الأعداء تلقائياً، 10 موجات.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حارس الفضاء</h3>
   <p class="cat">لعبة 3D</p>
@@ -726,7 +728,7 @@ footer{color:#444}
   <p class="desc">حارس الفضاء 3D: سفينتك بتضرب الأعداء تلقائياً، 10 موجات.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/space-guard-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="zombie-siege-3d" data-cat="games" data-icon="icon.svg" data-search="حصار الزومبي 3D - Zombie Siege zombie-siege-3d لعبة 3D لعبة زومبي 3D: جندي واحد ضد موجات الزومبي في المتصفح.">
+<article class="card" data-group="games" data-repo="zombie-siege-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="حصار الزومبي 3D - Zombie Siege zombie-siege-3d لعبة 3D لعبة زومبي 3D: جندي واحد ضد موجات الزومبي في المتصفح.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حصار الزومبي 3D - Zombie Siege</h3>
   <p class="cat">لعبة 3D</p>
@@ -734,7 +736,7 @@ footer{color:#444}
   <p class="desc">لعبة زومبي 3D: جندي واحد ضد موجات الزومبي في المتصفح.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/zombie-siege-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="countdown-ar" data-cat="prod" data-icon="icon.svg" data-search="فاضل إيه؟ | عدّاد المناسبات countdown-ar أداة إنتاجية / خدمة عربية عدّاد تنازلي لأي مناسبة (فرح، سفر، امتحان) مع لينك تشاركه.">
+<article class="card" data-group="apps" data-repo="countdown-ar" data-glyph="calendar" data-cat="prod" data-icon="icon.svg" data-search="فاضل إيه؟ | عدّاد المناسبات countdown-ar أداة إنتاجية / خدمة عربية عدّاد تنازلي لأي مناسبة (فرح، سفر، امتحان) مع لينك تشاركه.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>فاضل إيه؟ | عدّاد المناسبات</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -742,7 +744,7 @@ footer{color:#444}
   <p class="desc">عدّاد تنازلي لأي مناسبة (فرح، سفر، امتحان) مع لينك تشاركه.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/countdown-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="tank-war-3d" data-cat="games" data-icon="icons/icon-512.png" data-search="حرب الدبابات tank-war-3d لعبة 3D لعبة دبابات 3D: تحرك وصوّب بالعصا، موجات وألغاز.">
+<article class="card" data-group="games" data-repo="tank-war-3d" data-glyph="action" data-cat="games" data-icon="icons/icon-512.png" data-search="حرب الدبابات tank-war-3d لعبة 3D لعبة دبابات 3D: تحرك وصوّب بالعصا، موجات وألغاز.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>حرب الدبابات</h3>
   <p class="cat">لعبة 3D</p>
@@ -750,7 +752,7 @@ footer{color:#444}
   <p class="desc">لعبة دبابات 3D: تحرك وصوّب بالعصا، موجات وألغاز.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/tank-war-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="speed-reader-ar" data-cat="edu" data-icon="icons/icon-512.png" data-search="قارئ سريع | تدرب على القراءة السريعة بالعربي speed-reader-ar تعليم / كلمات / قصص تدرّب على القراءة السريعة بالعربي كلمة كلمة بسرعة تتحكم فيها.">
+<article class="card" data-group="apps" data-repo="speed-reader-ar" data-glyph="learn" data-cat="edu" data-icon="icons/icon-512.png" data-search="قارئ سريع | تدرب على القراءة السريعة بالعربي speed-reader-ar تعليم / كلمات / قصص تدرّب على القراءة السريعة بالعربي كلمة كلمة بسرعة تتحكم فيها.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قارئ سريع | تدرب على القراءة السريعة بالعربي</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -758,7 +760,7 @@ footer{color:#444}
   <p class="desc">تدرّب على القراءة السريعة بالعربي كلمة كلمة بسرعة تتحكم فيها.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/speed-reader-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="seefy-cv" data-cat="prod" data-icon="icon.svg" data-search="سيفي - اعمل سيرتك الذاتية في دقايق seefy-cv أداة إنتاجية / خدمة عربية اعمل سيرتك الذاتية بالعربي أو الإنجليزي في دقايق، 4 قوالب وPDF.">
+<article class="card" data-group="apps" data-repo="seefy-cv" data-glyph="cv" data-cat="prod" data-icon="icon.svg" data-search="سيفي - اعمل سيرتك الذاتية في دقايق seefy-cv أداة إنتاجية / خدمة عربية اعمل سيرتك الذاتية بالعربي أو الإنجليزي في دقايق، 4 قوالب وPDF.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>سيفي - اعمل سيرتك الذاتية في دقايق</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -766,7 +768,7 @@ footer{color:#444}
   <p class="desc">اعمل سيرتك الذاتية بالعربي أو الإنجليزي في دقايق، 4 قوالب وPDF.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/seefy-cv/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="orbit-hopper-ar" data-cat="games" data-icon="icon-512.png" data-search="قفّاز المدارات orbit-hopper-ar لعبة متصفح 2D / تفاعلية انطلق بين الكواكب والجاذبية بتمسكك، والفراغ الأحمر بيجري وراك.">
+<article class="card" data-group="games" data-repo="orbit-hopper-ar" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-search="قفّاز المدارات orbit-hopper-ar لعبة متصفح 2D / تفاعلية انطلق بين الكواكب والجاذبية بتمسكك، والفراغ الأحمر بيجري وراك.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قفّاز المدارات</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -774,7 +776,7 @@ footer{color:#444}
   <p class="desc">انطلق بين الكواكب والجاذبية بتمسكك، والفراغ الأحمر بيجري وراك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/orbit-hopper-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="weather-app-ar" data-cat="other" data-icon="icon.svg" data-search="طقسي - توقعات الطقس weather-app-ar أداة إنتاجية / خدمة عربية توقعات الطقس بالعربي: 7 أيام وحرارة ورطوبة ورياح وجودة هواء.">
+<article class="card" data-group="apps" data-repo="weather-app-ar" data-glyph="world" data-cat="other" data-icon="icon.svg" data-search="طقسي - توقعات الطقس weather-app-ar أداة إنتاجية / خدمة عربية توقعات الطقس بالعربي: 7 أيام وحرارة ورطوبة ورياح وجودة هواء.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>طقسي - توقعات الطقس</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -782,7 +784,7 @@ footer{color:#444}
   <p class="desc">توقعات الطقس بالعربي: 7 أيام وحرارة ورطوبة ورياح وجودة هواء.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/weather-app-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="habits-tracker-app" data-cat="prod" data-icon="icon.svg" data-search="عاداتي - متتبع العادات habits-tracker-app عادات / حياة يومية تتبّع العادات وسلاسل الأيام والإنجازات، مع نسخة احتياطية واسترجاع.">
+<article class="card" data-group="apps" data-repo="habits-tracker-app" data-glyph="habit" data-cat="prod" data-icon="icon.svg" data-search="عاداتي - متتبع العادات habits-tracker-app عادات / حياة يومية تتبّع العادات وسلاسل الأيام والإنجازات، مع نسخة احتياطية واسترجاع.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عاداتي - متتبع العادات</h3>
   <p class="cat">عادات / حياة يومية</p>
@@ -790,7 +792,7 @@ footer{color:#444}
   <p class="desc">تتبّع العادات وسلاسل الأيام والإنجازات، مع نسخة احتياطية واسترجاع.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/habits-tracker-app/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="focus-timer-app" data-cat="prod" data-icon="icon.svg" data-search="تركيز - مؤقت بومودورو focus-timer-app أداة إنتاجية / خدمة عربية مؤقت بومودورو بالعربي: جلسات تركيز واستراحة وهدف يومي وسلسلة أيام.">
+<article class="card" data-group="apps" data-repo="focus-timer-app" data-glyph="calendar" data-cat="prod" data-icon="icon.svg" data-search="تركيز - مؤقت بومودورو focus-timer-app أداة إنتاجية / خدمة عربية مؤقت بومودورو بالعربي: جلسات تركيز واستراحة وهدف يومي وسلسلة أيام.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تركيز - مؤقت بومودورو</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -798,7 +800,7 @@ footer{color:#444}
   <p class="desc">مؤقت بومودورو بالعربي: جلسات تركيز واستراحة وهدف يومي وسلسلة أيام.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/focus-timer-app/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="kartak-cards" data-cat="fun" data-icon="icon.svg" data-search="كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية kartak-cards أداة إنتاجية / خدمة عربية كارت دعوة أو تهنئة في دقايق، من عيد ميلاد لفرح لرمضان.">
+<article class="card" data-group="apps" data-repo="kartak-cards" data-glyph="gift" data-cat="fun" data-icon="icon.svg" data-search="كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية kartak-cards أداة إنتاجية / خدمة عربية كارت دعوة أو تهنئة في دقايق، من عيد ميلاد لفرح لرمضان.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -806,7 +808,7 @@ footer{color:#444}
   <p class="desc">كارت دعوة أو تهنئة في دقايق، من عيد ميلاد لفرح لرمضان.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/kartak-cards/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="knight-arena-3d" data-cat="games" data-icon="icon.svg" data-search="ساحة الفارس knight-arena-3d لعبة 3D لعبة فارس 3D: اقضي على الموجات، اهزم التنين، واختار تطويراتك.">
+<article class="card" data-group="games" data-repo="knight-arena-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="ساحة الفارس knight-arena-3d لعبة 3D لعبة فارس 3D: اقضي على الموجات، اهزم التنين، واختار تطويراتك.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ساحة الفارس</h3>
   <p class="cat">لعبة 3D</p>
@@ -814,7 +816,7 @@ footer{color:#444}
   <p class="desc">لعبة فارس 3D: اقضي على الموجات، اهزم التنين، واختار تطويراتك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/knight-arena-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="karti-card" data-cat="prod" data-icon="icon.svg" data-search="كارتي - كارت أعمالك الرقمي على واتساب karti-card أداة إنتاجية / خدمة عربية كارت أعمال رقمي بلينك واحد: واتساب واتصال وسوشيال وخدماتك.">
+<article class="card" data-group="apps" data-repo="karti-card" data-glyph="cv" data-cat="prod" data-icon="icon.svg" data-search="كارتي - كارت أعمالك الرقمي على واتساب karti-card أداة إنتاجية / خدمة عربية كارت أعمال رقمي بلينك واحد: واتساب واتصال وسوشيال وخدماتك.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كارتي - كارت أعمالك الرقمي على واتساب</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -822,7 +824,7 @@ footer{color:#444}
   <p class="desc">كارت أعمال رقمي بلينك واحد: واتساب واتصال وسوشيال وخدماتك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/karti-card/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="pirate-battle-3d" data-cat="games" data-icon="icon.svg" data-search="معركة القراصنة pirate-battle-3d لعبة 3D معركة سفن قراصنة 3D في المتصفح، والمدافع بتضرب تلقائياً.">
+<article class="card" data-group="games" data-repo="pirate-battle-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="معركة القراصنة pirate-battle-3d لعبة 3D معركة سفن قراصنة 3D في المتصفح، والمدافع بتضرب تلقائياً.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>معركة القراصنة</h3>
   <p class="cat">لعبة 3D</p>
@@ -830,7 +832,7 @@ footer{color:#444}
   <p class="desc">معركة سفن قراصنة 3D في المتصفح، والمدافع بتضرب تلقائياً.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pirate-battle-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="highway-chase-3d" data-cat="games" data-icon="icon.svg" data-search="مطاردة الطريق السريع highway-chase-3d لعبة 3D سباق 3D في المتصفح: اسحب للتوجيه، أطلق النار، وفعّل النيترو.">
+<article class="card" data-group="games" data-repo="highway-chase-3d" data-glyph="racing" data-cat="games" data-icon="icon.svg" data-search="مطاردة الطريق السريع highway-chase-3d لعبة 3D سباق 3D في المتصفح: اسحب للتوجيه، أطلق النار، وفعّل النيترو.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مطاردة الطريق السريع</h3>
   <p class="cat">لعبة 3D</p>
@@ -838,7 +840,7 @@ footer{color:#444}
   <p class="desc">سباق 3D في المتصفح: اسحب للتوجيه، أطلق النار، وفعّل النيترو.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/highway-chase-3d/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="shadow-dungeon-ar" data-cat="games" data-icon="icon.svg" data-search="زنزانة الظلال shadow-dungeon-ar لعبة متصفح 2D / تفاعلية انزل الزنزانة طابق طابق، ولو مت بتحتفظ بالذهب وتشتري قوة دايمة.">
+<article class="card" data-group="games" data-repo="shadow-dungeon-ar" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="زنزانة الظلال shadow-dungeon-ar لعبة متصفح 2D / تفاعلية انزل الزنزانة طابق طابق، ولو مت بتحتفظ بالذهب وتشتري قوة دايمة.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>زنزانة الظلال</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -846,7 +848,7 @@ footer{color:#444}
   <p class="desc">انزل الزنزانة طابق طابق، ولو مت بتحتفظ بالذهب وتشتري قوة دايمة.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/shadow-dungeon-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="watsdirect-ar" data-cat="tools" data-icon="icon.svg" data-search="واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه watsdirect-ar أداة إنتاجية / خدمة عربية ابعت واتساب لأي رقم من غير ما تحفظه، ومعاه لينك جاهز للشغل.">
+<article class="card" data-group="apps" data-repo="watsdirect-ar" data-glyph="chat" data-cat="tools" data-icon="icon.svg" data-search="واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه watsdirect-ar أداة إنتاجية / خدمة عربية ابعت واتساب لأي رقم من غير ما تحفظه، ومعاه لينك جاهز للشغل.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -854,7 +856,7 @@ footer{color:#444}
   <p class="desc">ابعت واتساب لأي رقم من غير ما تحفظه، ومعاه لينك جاهز للشغل.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/watsdirect-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="laser-mirrors-ar" data-cat="games" data-icon="icon.svg" data-search="ليزر المرايا laser-mirrors-ar لعبة متصفح 2D / تفاعلية لغز ليزر: وجّه الشعاع بالمرايا لحد ما تنوّر كل الأهداف.">
+<article class="card" data-group="games" data-repo="laser-mirrors-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="ليزر المرايا laser-mirrors-ar لعبة متصفح 2D / تفاعلية لغز ليزر: وجّه الشعاع بالمرايا لحد ما تنوّر كل الأهداف.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ليزر المرايا</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -862,7 +864,7 @@ footer{color:#444}
   <p class="desc">لغز ليزر: وجّه الشعاع بالمرايا لحد ما تنوّر كل الأهداف.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/laser-mirrors-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="dawwarha-wheel" data-cat="fun" data-icon="icon.svg" data-search="دوّرها - عجلة تختارلك وتحسم الخناقة dawwarha-wheel لعبة متصفح 2D / تفاعلية عجلة تحسم الخناقة: ناكل فين، نتفرج على إيه، مين يدفع.">
+<article class="card" data-group="games" data-repo="dawwarha-wheel" data-glyph="tool" data-cat="fun" data-icon="icon.svg" data-search="دوّرها - عجلة تختارلك وتحسم الخناقة dawwarha-wheel لعبة متصفح 2D / تفاعلية عجلة تحسم الخناقة: ناكل فين، نتفرج على إيه، مين يدفع.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>دوّرها - عجلة تختارلك وتحسم الخناقة</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -870,7 +872,7 @@ footer{color:#444}
   <p class="desc">عجلة تحسم الخناقة: ناكل فين، نتفرج على إيه، مين يدفع.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/dawwarha-wheel/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="js-flashcards-ar" data-cat="edu" data-icon="icon.svg" data-search="بطاقات جافاسكريبت js-flashcards-ar تعليم / كلمات / قصص بطاقات مراجعة للجافاسكريبت باختبار سريع وسلسلة أيام.">
+<article class="card" data-group="apps" data-repo="js-flashcards-ar" data-glyph="learn" data-cat="edu" data-icon="icon.svg" data-search="بطاقات جافاسكريبت js-flashcards-ar تعليم / كلمات / قصص بطاقات مراجعة للجافاسكريبت باختبار سريع وسلسلة أيام.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>بطاقات جافاسكريبت</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -878,7 +880,7 @@ footer{color:#444}
   <p class="desc">بطاقات مراجعة للجافاسكريبت باختبار سريع وسلسلة أيام.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/js-flashcards-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="fatoorty-ar" data-cat="money" data-icon="icon.svg" data-search="فاتورتي - اعمل فاتورة أو عرض سعر PDF بالعربي fatoorty-ar أداة إنتاجية / خدمة عربية اعمل فاتورة أو عرض سعر بالعربي كـPDF، والإجمالي بالأرقام وبالحروف.">
+<article class="card" data-group="apps" data-repo="fatoorty-ar" data-glyph="money" data-cat="money" data-icon="icon.svg" data-search="فاتورتي - اعمل فاتورة أو عرض سعر PDF بالعربي fatoorty-ar أداة إنتاجية / خدمة عربية اعمل فاتورة أو عرض سعر بالعربي كـPDF، والإجمالي بالأرقام وبالحروف.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>فاتورتي - اعمل فاتورة أو عرض سعر PDF بالعربي</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -886,7 +888,7 @@ footer{color:#444}
   <p class="desc">اعمل فاتورة أو عرض سعر بالعربي كـPDF، والإجمالي بالأرقام وبالحروف.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/fatoorty-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="notes-app-ar" data-cat="prod" data-icon="icon-512.png" data-search="مذكرتي notes-app-ar أداة إنتاجية / خدمة عربية ملاحظات عربية في المتصفح بقوائم وتثبيت وتصدير، وتثبتها كتطبيق.">
+<article class="card" data-group="apps" data-repo="notes-app-ar" data-glyph="text" data-cat="prod" data-icon="icon-512.png" data-search="مذكرتي notes-app-ar أداة إنتاجية / خدمة عربية ملاحظات عربية في المتصفح بقوائم وتثبيت وتصدير، وتثبتها كتطبيق.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مذكرتي</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -894,7 +896,7 @@ footer{color:#444}
   <p class="desc">ملاحظات عربية في المتصفح بقوائم وتثبيت وتصدير، وتثبتها كتطبيق.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/notes-app-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="planet-merge-ar" data-cat="games" data-icon="icon-512.png" data-search="دمج الكواكب planet-merge-ar لعبة متصفح 2D / تفاعلية دمج الكواكب: كوكبين زي بعض بيدمجوا في أكبر، وكل 1500 نقطة قنبلة.">
+<article class="card" data-group="games" data-repo="planet-merge-ar" data-glyph="puzzle" data-cat="games" data-icon="icon-512.png" data-search="دمج الكواكب planet-merge-ar لعبة متصفح 2D / تفاعلية دمج الكواكب: كوكبين زي بعض بيدمجوا في أكبر، وكل 1500 نقطة قنبلة.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>دمج الكواكب</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -902,7 +904,7 @@ footer{color:#444}
   <p class="desc">دمج الكواكب: كوكبين زي بعض بيدمجوا في أكبر، وكل 1500 نقطة قنبلة.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/planet-merge-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="aqsatha-ar" data-cat="money" data-icon="icon.svg" data-search="قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية aqsatha-ar أداة إنتاجية / خدمة عربية احسب الفايدة الحقيقية قبل ما تقسط: كاش ولا قسط، والقسط الشهري وجدول السداد.">
+<article class="card" data-group="apps" data-repo="aqsatha-ar" data-glyph="money" data-cat="money" data-icon="icon.svg" data-search="قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية aqsatha-ar أداة إنتاجية / خدمة عربية احسب الفايدة الحقيقية قبل ما تقسط: كاش ولا قسط، والقسط الشهري وجدول السداد.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -910,7 +912,7 @@ footer{color:#444}
   <p class="desc">احسب الفايدة الحقيقية قبل ما تقسط: كاش ولا قسط، والقسط الشهري وجدول السداد.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/aqsatha-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="tahnea-cards" data-cat="fun" data-icon="icons/icon-512.png" data-search="نسخة مدموجة في كارتك تهنئتي - كروت تهنئة باسم اللي بتحبه tahnea-cards أداة إنتاجية / خدمة عربية كارت تهنئة بالاسم في ثواني وابعته على واتساب.">
+<article class="card" data-group="apps" data-repo="tahnea-cards" data-glyph="gift" data-cat="fun" data-icon="icons/icon-512.png" data-search="نسخة مدموجة في كارتك تهنئتي - كروت تهنئة باسم اللي بتحبه tahnea-cards أداة إنتاجية / خدمة عربية كارت تهنئة بالاسم في ثواني وابعته على واتساب.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تهنئتي - كروت تهنئة باسم اللي بتحبه</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -919,7 +921,7 @@ footer{color:#444}
   <p class="merged-note">نسخة مدموجة في كارتك</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/kartak-cards/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="pdfy-ar" data-cat="tools" data-icon="icon-512.png" data-search="صور لـ PDF - حوّل صورك لملف PDF واحد pdfy-ar أداة إنتاجية / خدمة عربية حوّل صورك لملف PDF واحد على جهازك، من غير رفع لأي مكان.">
+<article class="card" data-group="apps" data-repo="pdfy-ar" data-glyph="text" data-cat="tools" data-icon="icon-512.png" data-search="صور لـ PDF - حوّل صورك لملف PDF واحد pdfy-ar أداة إنتاجية / خدمة عربية حوّل صورك لملف PDF واحد على جهازك، من غير رفع لأي مكان.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>صور لـ PDF - حوّل صورك لملف PDF واحد</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -927,7 +929,7 @@ footer{color:#444}
   <p class="desc">حوّل صورك لملف PDF واحد على جهازك، من غير رفع لأي مكان.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pdfy-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="zakhrafha-ar" data-cat="tools" data-icon="icon.svg" data-search="زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب zakhrafha-ar أداة إنتاجية / خدمة عربية زخرف اسمك أو نصك للبايو والواتساب وانسخه.">
+<article class="card" data-group="apps" data-repo="zakhrafha-ar" data-glyph="text" data-cat="tools" data-icon="icon.svg" data-search="زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب zakhrafha-ar أداة إنتاجية / خدمة عربية زخرف اسمك أو نصك للبايو والواتساب وانسخه.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -935,7 +937,7 @@ footer{color:#444}
   <p class="desc">زخرف اسمك أو نصك للبايو والواتساب وانسخه.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/zakhrafha-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="qassemha-ar" data-cat="money" data-icon="icon.svg" data-search="قسّمها - تقسيم حساب المطعم qassemha-ar أداة إنتاجية / خدمة عربية قسّم حساب المطعم أو الخروجة بالعدل، مع الخدمة والضريبة والخصم.">
+<article class="card" data-group="apps" data-repo="qassemha-ar" data-glyph="money" data-cat="money" data-icon="icon.svg" data-search="قسّمها - تقسيم حساب المطعم qassemha-ar أداة إنتاجية / خدمة عربية قسّم حساب المطعم أو الخروجة بالعدل، مع الخدمة والضريبة والخصم.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>قسّمها - تقسيم حساب المطعم</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -943,7 +945,7 @@ footer{color:#444}
   <p class="desc">قسّم حساب المطعم أو الخروجة بالعدل، مع الخدمة والضريبة والخصم.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/qassemha-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="dagt-ar" data-cat="tools" data-icon="icon.svg" data-search="ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (KB) dagt-ar أداة إنتاجية / خدمة عربية صغّر صورة لحجم تحدده بالكيلوبايت، مناسب لمواقع التقديم والحكومة.">
+<article class="card" data-group="apps" data-repo="dagt-ar" data-glyph="image" data-cat="tools" data-icon="icon.svg" data-search="ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (KB) dagt-ar أداة إنتاجية / خدمة عربية صغّر صورة لحجم تحدده بالكيلوبايت، مناسب لمواقع التقديم والحكومة.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (KB)</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -951,7 +953,7 @@ footer{color:#444}
   <p class="desc">صغّر صورة لحجم تحدده بالكيلوبايت، مناسب لمواقع التقديم والحكومة.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/dagt-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="feteer-factory-ar" data-cat="games" data-icon="icon.svg" data-search="مصنع الفطير feteer-factory-ar لعبة متصفح 2D / تفاعلية لعبة مصنع الفطير: اعمل فطائر وحسّن عدّاد الإنتاج.">
+<article class="card" data-group="games" data-repo="feteer-factory-ar" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="مصنع الفطير feteer-factory-ar لعبة متصفح 2D / تفاعلية لعبة مصنع الفطير: اعمل فطائر وحسّن عدّاد الإنتاج.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>مصنع الفطير</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -959,7 +961,7 @@ footer{color:#444}
   <p class="desc">لعبة مصنع الفطير: اعمل فطائر وحسّن عدّاد الإنتاج.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/feteer-factory-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="cairo-tower-ar" data-cat="games" data-icon="icon.svg" data-search="برج القاهرة cairo-tower-ar لعبة متصفح 2D / تفاعلية اطلع بالبرج لفوق ووقّف الدور في الوقت المظبوط.">
+<article class="card" data-group="games" data-repo="cairo-tower-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="برج القاهرة cairo-tower-ar لعبة متصفح 2D / تفاعلية اطلع بالبرج لفوق ووقّف الدور في الوقت المظبوط.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>برج القاهرة</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -967,7 +969,7 @@ footer{color:#444}
   <p class="desc">اطلع بالبرج لفوق ووقّف الدور في الوقت المظبوط.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/cairo-tower-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="desert-snake-ar" data-cat="games" data-icon="icon.svg" data-search="ثعبان الصحرا desert-snake-ar لعبة متصفح 2D / تفاعلية ثعبان عربي: كُل البلح وكبّر، وابعد عن العقارب والحجارة.">
+<article class="card" data-group="games" data-repo="desert-snake-ar" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="ثعبان الصحرا desert-snake-ar لعبة متصفح 2D / تفاعلية ثعبان عربي: كُل البلح وكبّر، وابعد عن العقارب والحجارة.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ثعبان الصحرا</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -975,7 +977,7 @@ footer{color:#444}
   <p class="desc">ثعبان عربي: كُل البلح وكبّر، وابعد عن العقارب والحجارة.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/desert-snake-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="mohafzat-quiz-ar" data-cat="edu" data-icon="icon-512.png" data-search="تحدي المحافظات المصرية mohafzat-quiz-ar تعليم / كلمات / قصص 10 أسئلة عن محافظات مصر وعواصمها، 12 ثانية للسؤال، وشارك نتيجتك.">
+<article class="card" data-group="apps" data-repo="mohafzat-quiz-ar" data-glyph="quiz" data-cat="edu" data-icon="icon-512.png" data-search="تحدي المحافظات المصرية mohafzat-quiz-ar تعليم / كلمات / قصص 10 أسئلة عن محافظات مصر وعواصمها، 12 ثانية للسؤال، وشارك نتيجتك.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>تحدي المحافظات المصرية</h3>
   <p class="cat">تعليم / كلمات / قصص</p>
@@ -983,7 +985,7 @@ footer{color:#444}
   <p class="desc">10 أسئلة عن محافظات مصر وعواصمها، 12 ثانية للسؤال، وشارك نتيجتك.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/mohafzat-quiz-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="night-word-ar" data-cat="games" data-icon="icon-512.png" data-search="كلمة الليلة night-word-ar لعبة متصفح 2D / تفاعلية خمّن كلمة من 4 حروف في 6 محاولات، وكلمة جديدة كل يوم.">
+<article class="card" data-group="games" data-repo="night-word-ar" data-glyph="quiz" data-cat="games" data-icon="icon-512.png" data-search="كلمة الليلة night-word-ar لعبة متصفح 2D / تفاعلية خمّن كلمة من 4 حروف في 6 محاولات، وكلمة جديدة كل يوم.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>كلمة الليلة</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -991,7 +993,7 @@ footer{color:#444}
   <p class="desc">خمّن كلمة من 4 حروف في 6 محاولات، وكلمة جديدة كل يوم.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/night-word-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="apps" data-repo="omrak-ar" data-cat="fun" data-icon="icon-512.png" data-search="عمرك بالتفصيل - عشت كام يوم؟ omrak-ar أداة إنتاجية / خدمة عربية اعرف عمرك بالأيام والساعات وعدد نبضات القلب ويوم ميلادك الجاي.">
+<article class="card" data-group="apps" data-repo="omrak-ar" data-glyph="calendar" data-cat="fun" data-icon="icon-512.png" data-search="عمرك بالتفصيل - عشت كام يوم؟ omrak-ar أداة إنتاجية / خدمة عربية اعرف عمرك بالأيام والساعات وعدد نبضات القلب ويوم ميلادك الجاي.">
   <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>عمرك بالتفصيل - عشت كام يوم؟</h3>
   <p class="cat">أداة إنتاجية / خدمة عربية</p>
@@ -999,7 +1001,7 @@ footer{color:#444}
   <p class="desc">اعرف عمرك بالأيام والساعات وعدد نبضات القلب ويوم ميلادك الجاي.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/omrak-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="rat-hunt-ar" data-cat="games" data-icon="icon-512.png" data-search="صيد الفئران rat-hunt-ar لعبة متصفح 2D / تفاعلية اضرب الفار قبل ما يختفي، والفار الذهبي بنقط ووقت زيادة.">
+<article class="card" data-group="games" data-repo="rat-hunt-ar" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-search="صيد الفئران rat-hunt-ar لعبة متصفح 2D / تفاعلية اضرب الفار قبل ما يختفي، والفار الذهبي بنقط ووقت زيادة.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>صيد الفئران</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -1007,7 +1009,7 @@ footer{color:#444}
   <p class="desc">اضرب الفار قبل ما يختفي، والفار الذهبي بنقط ووقت زيادة.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/rat-hunt-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="games" data-repo="pharaoh-memory-ar" data-cat="games" data-icon="icon-512.png" data-search="ذاكرة الفراعنة pharaoh-memory-ar لعبة متصفح 2D / تفاعلية لعبة ذاكرة: الكهنة بيضيّئوا الأزرار بترتيب، افتكر الترتيب وكرره.">
+<article class="card" data-group="games" data-repo="pharaoh-memory-ar" data-glyph="puzzle" data-cat="games" data-icon="icon-512.png" data-search="ذاكرة الفراعنة pharaoh-memory-ar لعبة متصفح 2D / تفاعلية لعبة ذاكرة: الكهنة بيضيّئوا الأزرار بترتيب، افتكر الترتيب وكرره.">
   <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>ذاكرة الفراعنة</h3>
   <p class="cat">لعبة متصفح 2D / تفاعلية</p>
@@ -1015,7 +1017,7 @@ footer{color:#444}
   <p class="desc">لعبة ذاكرة: الكهنة بيضيّئوا الأزرار بترتيب، افتكر الترتيب وكرره.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-memory-ar/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
-<article class="card" data-group="tools" data-repo="Mo" data-cat="tools" data-icon="icons/icon-512.png" data-search="محسّن الصور Mo تحسين صور / فلاتر حسّن صورك تلقائياً بفلاتر وتعديلات بسيطة من المتصفح.">
+<article class="card" data-group="tools" data-repo="Mo" data-glyph="image" data-cat="tools" data-icon="icons/icon-512.png" data-search="محسّن الصور Mo تحسين صور / فلاتر حسّن صورك تلقائياً بفلاتر وتعديلات بسيطة من المتصفح.">
   <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
   <h3>محسّن الصور</h3>
   <p class="cat">تحسين صور / فلاتر</p>
@@ -1079,7 +1081,13 @@ cardsEls.forEach(c=>{
   h3.parentNode.insertBefore(row, h3);
   const wrap = document.createElement("span"); wrap.className = "icon-wrap";
   const ip = c.dataset.icon;
-  if (ip) {
+  const gl = c.dataset.glyph;
+  if (gl && document.getElementById("gl-"+gl)) {
+    const sp = document.createElement("span");
+    sp.className = "card-icon glyph";
+    sp.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#gl-'+gl+'"/></svg>';
+    wrap.appendChild(sp);
+  } else if (ip) {
     const img = document.createElement("img");
     img.className = "card-icon"; img.loading = "lazy"; img.alt = "";
     img.onload = ()=>{ img.classList.add("loaded"); };
