@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{var t=localStorage.getItem("playhub_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
 <title>ملعب – منصة الألعاب والتطبيقات</title>
-<meta name="description" content="منصة موحدة تجمع كل ألعاب وتطبيقات وأدوات محمد السيد العربية في مكان واحد — 91 مشروعاً.">
+<meta name="description" content="منصة موحدة تجمع كل ألعاب وتطبيقات وأدوات محمد السيد العربية في مكان واحد.">
 <meta name="theme-color" content="#070c1d">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.json">
@@ -280,25 +280,26 @@ footer{color:#444}
 </header>
 <div class="controls">
 <div class="searchwrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><input id="search" type="search" placeholder="ابحث عن لعبة أو تطبيق…" aria-label="بحث" title="اضغط / للبحث السريع"></div>
+<!-- أعداد الفلاتر بتتحسب من الكروت نفسها في paintCounts/paintCatCounts. متكتبش أرقام ثابتة هنا — بتتقادم. -->
 <div class="chips" id="chips">
-<button type="button" data-filter="all" class="active">الكل (96)</button>
-<button type="button" data-filter="games">ألعاب (44)</button>
-<button type="button" data-filter="apps">تطبيقات (48)</button>
-<button type="button" data-filter="tools">أدوات (3)</button>
+<button type="button" data-filter="all" class="active">الكل</button>
+<button type="button" data-filter="games">ألعاب</button>
+<button type="button" data-filter="apps">تطبيقات</button>
+<button type="button" data-filter="tools">أدوات</button>
 <button type="button" data-filter="new">جديد</button>
 <button type="button" data-filter="favs">المفضلة ★</button>
 </div>
 <div class="chips catsrow" id="cats" role="group" aria-label="تصفية بالتصنيف">
-<button type="button" data-cat="all" class="active">كل التصنيفات (96)</button>
-<button type="button" data-cat="games">ألعاب (38)</button>
-<button type="button" data-cat="tools">أدوات ومحوّلات (12)</button>
-<button type="button" data-cat="edu">تعليم (8)</button>
-<button type="button" data-cat="deen">دين (2)</button>
-<button type="button" data-cat="money">مال (8)</button>
-<button type="button" data-cat="prod">إنتاجية (11)</button>
-<button type="button" data-cat="ai">ذكاء اصطناعي (3)</button>
-<button type="button" data-cat="fun">ترفيه (10)</button>
-<button type="button" data-cat="other">أخرى (4)</button>
+<button type="button" data-cat="all" class="active">كل التصنيفات</button>
+<button type="button" data-cat="games">ألعاب</button>
+<button type="button" data-cat="tools">أدوات ومحوّلات</button>
+<button type="button" data-cat="edu">تعليم</button>
+<button type="button" data-cat="deen">دين</button>
+<button type="button" data-cat="money">مال</button>
+<button type="button" data-cat="prod">إنتاجية</button>
+<button type="button" data-cat="ai">ذكاء اصطناعي</button>
+<button type="button" data-cat="fun">ترفيه</button>
+<button type="button" data-cat="other">أخرى</button>
 </div>
 <div class="sortrow"><label for="sortSel">ترتيب:</label><select id="sortSel" aria-label="ترتيب النتائج"><option value="default">الافتراضي</option><option value="name-asc">الاسم (أ-ي)</option><option value="name-desc">الاسم (ي-أ)</option><option value="most-opened">الأكثر فتحاً</option></select><button id="randBtn" class="randbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.6" fill="currentColor" stroke="none"/></svg> لعبة عشوائية</button></div>
 </div>
@@ -1034,6 +1035,30 @@ footer{color:#444}
   <p class="desc">حسّن صورك تلقائياً بفلاتر وتعديلات بسيطة من المتصفح.</p>
   <a class="open" href="https://mohamedelsayed16399-bit.github.io/Mo/" target="_blank" rel="noopener">افتح الآن</a>
 </article>
+<article class="card" data-group="apps" data-repo="arabic-text-fixer" data-glyph="text" data-cat="tools" data-search="مصلح النص العربي arabic-text-fixer أدوات / نصوص ينضّف النص المنسوخ من PDF وورد: حروف خفية وتطويل ومسافات وسطور مكسّرة — بلا حساب وبلا رفع.">
+  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
+  <h3>مصلح النص العربي</h3>
+  <p class="cat">أدوات / نصوص</p>
+  <p class="repo" dir="ltr">arabic-text-fixer</p>
+  <p class="desc">ينضّف النص المنسوخ من PDF وورد: حروف خفية وتطويل ومسافات وسطور مكسّرة — بلا حساب وبلا رفع.</p>
+  <a class="open" href="https://mohamedelsayed16399-bit.github.io/arabic-text-fixer/" target="_blank" rel="noopener">افتح الآن</a>
+</article>
+<article class="card" data-group="apps" data-repo="ektebha-sah" data-glyph="learn" data-cat="edu" data-search="اكتبها صح ektebha-sah تعليم / إملاء إملاء عربي يومي: اسمع الجملة، اكتبها، وشوف الغلط حرف بحرف مع القاعدة.">
+  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
+  <h3>اكتبها صح</h3>
+  <p class="cat">تعليم / إملاء</p>
+  <p class="repo" dir="ltr">ektebha-sah</p>
+  <p class="desc">إملاء عربي يومي: اسمع الجملة، اكتبها، وشوف الغلط حرف بحرف مع القاعدة.</p>
+  <a class="open" href="https://mohamedelsayed16399-bit.github.io/ektebha-sah/" target="_blank" rel="noopener">افتح الآن</a>
+</article>
+<article class="card" data-group="apps" data-repo="masr-el-naharda" data-glyph="calendar" data-cat="edu" data-search="النهارده في تاريخ مصر masr-el-naharda تعليم / تاريخ كارت يومي من تاريخ مصر جاهز للمشاركة على واتساب، وتقدر تدوّر على أي يوم تاني.">
+  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
+  <h3>النهارده في تاريخ مصر</h3>
+  <p class="cat">تعليم / تاريخ</p>
+  <p class="repo" dir="ltr">masr-el-naharda</p>
+  <p class="desc">كارت يومي من تاريخ مصر جاهز للمشاركة على واتساب، وتقدر تدوّر على أي يوم تاني.</p>
+  <a class="open" href="https://mohamedelsayed16399-bit.github.io/masr-el-naharda/" target="_blank" rel="noopener">افتح الآن</a>
+</article>
 </main>
 <p id="empty"><svg class="empty-art" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="38" r="24"/><path d="M68 56l20 20"/><path d="M42 38h16M50 30v16" stroke-width="2"/><path d="M96 14l1.8 4.6L102.5 20.4l-4.7 1.8L96 27l-1.8-4.8L89.5 20.4l4.7-1.8z" fill="currentColor" stroke="none"/><path d="M16 66l1.3 3.4 3.4 1.3-3.4 1.3L16 75.4l-1.3-3.4-3.4-1.3 3.4-1.3z" fill="currentColor" stroke="none"/><circle cx="104" cy="52" r="1.8" fill="currentColor" stroke="none"/></svg>لا نتائج مطابقة — جرّب كلمة أخرى.<button id="clearBtn" type="button">مسح البحث</button></p>
 <footer>
@@ -1378,7 +1403,6 @@ if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 <div id="toast" class="toast" hidden></div>
 </body>
   </html>
-
 
 
 
