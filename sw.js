@@ -1,4 +1,4 @@
-const CACHE = "playhub-ar-v14";
+const CACHE = "playhub-ar-v15";
 const PREFIX = 'playhub-ar-';
 const LEGACY = ['playhub-unified-v13'];
 function isOwnCache(k) { return (k.startsWith(PREFIX) || LEGACY.indexOf(k) !== -1) && k !== CACHE; }
