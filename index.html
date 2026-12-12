@@ -74,7 +74,7 @@ header p{color:var(--muted);margin:0}
 @supports (backdrop-filter:blur(6px)){.stat{background:var(--glass);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}}
 .stat b{color:var(--text)}
 .stat .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:6px;vertical-align:middle;box-shadow:0 0 8px currentColor}
-.marquee{overflow:hidden;margin:14px auto 0;max-width:900px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.marquee{overflow:hidden;margin:14px auto 0;max-width:900px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
 .marquee-track{display:inline-flex;white-space:nowrap;animation:mq 34s linear infinite;will-change:transform}
 .marquee-track span{padding:0 16px;color:var(--muted);font-size:.84rem;font-weight:600}
 .marquee-track b{color:var(--accent);font-weight:800}
@@ -131,7 +131,7 @@ header p{color:var(--muted);margin:0}
 #installBtn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none;border-radius:12px;padding:12px 22px;min-height:48px;font-weight:800;cursor:pointer;font-size:1rem;font-family:inherit;box-shadow:0 8px 20px var(--glow);transition:transform .15s,filter .2s}
 #installBtn:hover{filter:brightness(1.07)}
 #installBtn:active{transform:scale(.97)}
-#installWrap{display:none;align-items:center;gap:6px;justify-content:center;margin-top:14px}
+#installWrap{display:none;align-items:center;gap:8px;justify-content:center;margin-top:14px;width:fit-content;margin-inline:auto;padding:6px 8px;border:1px solid var(--border);border-radius:18px;background:var(--card)}
 #installClose{background:none;border:none;color:var(--muted);font-size:1rem;cursor:pointer;padding:4px;line-height:1;min-width:44px;min-height:44px;display:grid;place-items:center}
 #installBtn[hidden]{display:none}
 #empty{display:none;text-align:center;color:var(--muted);padding:28px 16px}
@@ -1286,7 +1286,7 @@ function paintCatCounts(){
   document.querySelectorAll("#cats button[data-cat]").forEach(b=>{
     const k = b.dataset.cat;
     const label = b.textContent.replace(/\s*\(\d+\)\s*$/,"").trim();
-    b.textContent = label + " (" + (k==="all" ? cardsEls.length : (by[k]||0)) + ")";
+    b.textContent = label;
     b.setAttribute("aria-pressed", k===catFilter);
     b.classList.toggle("active", k===catFilter);
   });
@@ -1401,9 +1401,8 @@ paintFavs(); paintCounts(); paintCatCounts(); renderRecent(); paintOpens(); pain
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
 <div id="toast" class="toast" hidden></div>
-<style>@media(max-width:640px){.chips,.catsrow{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%);padding-inline:12px}}</style></body>
+<style>@media(max-width:640px){.chips,.catsrow{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding-inline:16px;scroll-padding-inline:16px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%)}.chips::-webkit-scrollbar,.catsrow::-webkit-scrollbar{display:none}}</style></body>
   </html>
-
 
 
 
