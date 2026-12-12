@@ -1402,7 +1402,12 @@ paintFavs(); paintCounts(); paintCatCounts(); renderRecent(); paintOpens(); pain
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
 <div id="toast" class="toast" hidden></div>
-<style>@media(max-width:640px){.chips,.catsrow{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding-inline:16px;scroll-padding-inline:16px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%)}.chips::-webkit-scrollbar,.catsrow::-webkit-scrollbar{display:none}}</style></body>
+<style>@media(max-width:640px){.chips,.catsrow{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding-inline:16px;scroll-padding-inline:16px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%)}.chips::-webkit-scrollbar,.catsrow::-webkit-scrollbar{display:none}}</style><style id="native-dark">
+:root{color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
+select option{background:var(--card);color:var(--text)}
+</style>
+</body>
   </html>
 
 
