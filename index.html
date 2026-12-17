@@ -100,13 +100,13 @@ header p{color:var(--muted);margin:0}
 .chips button.active[data-filter="games"]{background:linear-gradient(135deg,var(--games),var(--games-d));color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--games) 45%,transparent)}
 .chips button.active[data-filter="apps"]{background:linear-gradient(135deg,var(--apps),var(--apps-d));color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--apps) 45%,transparent)}
 .chips button.active[data-filter="tools"]{background:linear-gradient(135deg,var(--tools),var(--tools-d));color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--tools) 45%,transparent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:16px 16px 36px;max-width:1280px;margin:0 auto;perspective:1200px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:16px 16px 36px;max-width:1280px;margin:0 auto;}
 .card{--cat:var(--games);--cat-d:var(--games-d);position:relative;overflow:hidden;background:linear-gradient(165deg,var(--card),var(--card2));border:1px solid var(--card-border);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 2px rgba(2,6,20,.25),0 10px 28px rgba(2,6,20,.35),inset 0 1px 0 rgba(255,255,255,.06);transition:transform .25s,box-shadow .25s,border-color .25s,background-color .3s;animation:cardIn .5s backwards;animation-delay:min(calc(var(--i,0)*16ms),560ms)}
 .card[data-group="apps"]{--cat:var(--apps);--cat-d:var(--apps-d)}
 .card[data-group="tools"]{--cat:var(--tools);--cat-d:var(--tools-d)}
 @supports (backdrop-filter:blur(6px)){.card{background:linear-gradient(165deg,color-mix(in srgb,var(--card) 76%,transparent),color-mix(in srgb,var(--card2) 82%,transparent));backdrop-filter:blur(10px) saturate(1.35);-webkit-backdrop-filter:blur(10px) saturate(1.35)}}
 .card::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:linear-gradient(90deg,var(--cat),transparent 75%);box-shadow:0 1px 10px var(--cat)}
-.card:hover{transform:translateY(-5px) rotateX(2.5deg) rotateY(-1.5deg);box-shadow:0 2px 4px rgba(2,6,20,.25),0 22px 44px rgba(2,6,20,.45),0 0 0 1px var(--cat),inset 0 1px 0 rgba(255,255,255,.08);border-color:var(--cat)}
+.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(2,6,20,.25),0 22px 44px rgba(2,6,20,.45),0 0 0 1px var(--cat),inset 0 1px 0 rgba(255,255,255,.08);border-color:var(--cat)}
 @keyframes cardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .card-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
 .chip{font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px;color:#fff;box-shadow:var(--shadow-sm)}
@@ -167,7 +167,7 @@ footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
 .icon-wrap .card-icon{display:block}
 .card-icon.loaded{animation:none;background-image:none}
 @keyframes shim{from{background-position:180% 0}to{background-position:-80% 0}}
-.card:hover .icon-wrap{transform:scale(1.07) rotate(-2deg)}
+.card:hover .icon-wrap{transform:scale(1.05)}
 .icon-fallback{display:grid;place-items:center;font-size:1.7rem;font-weight:800;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.35);background:radial-gradient(120% 120% at 30% 18%,rgba(255,255,255,.4),transparent 55%),linear-gradient(135deg,var(--cat),var(--cat-d))}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tag{background:var(--chip-bg);border:1px solid transparent;color:var(--muted);border-radius:999px;padding:8px 14px;min-height:44px;font-size:.78rem;cursor:pointer;font-family:inherit;transition:border-color .2s,color .2s,transform .15s}
@@ -1401,7 +1401,11 @@ if (window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches)
   });
 }
 paintFavs(); paintCounts(); paintCatCounts(); renderRecent(); paintOpens(); paintTheme(); apply();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+if ("serviceWorker" in navigator) {
+  let __reloaded=false;
+  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!__reloaded){__reloaded=true;location.reload();}});
+  navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{});
+}
 </script>
 <div id="toast" class="toast" hidden></div>
 <style>@media(max-width:640px){.chips,.catsrow{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding-inline:16px;scroll-padding-inline:16px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%)}.chips::-webkit-scrollbar,.catsrow::-webkit-scrollbar{display:none}}</style><style id="native-dark">
