@@ -1415,6 +1415,37 @@ if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 :root[data-theme="light"]{color-scheme:light}
 select option{background:var(--card);color:var(--text)}
 </style>
+<style id="game-detail-v2">
+/* صفحة تفاصيل اللعبة — هوية ملعب البنفسجي/السماوي */
+.gd-banner{position:relative;height:150px;border-radius:26px;overflow:hidden;background:linear-gradient(120deg,#2e1065,#7c3aed 55%,#0e7490);margin-top:6px}
+.gd-banner::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:22px 22px}
+.gd-banner .pix{position:absolute;font-size:15px;opacity:.9}
+.gd-banner .tag{position:absolute;bottom:14px;inset-inline-start:16px;background:#0d0a1fcc;color:#22d3ee;border:1px solid #22d3ee66;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:800}
+.gd-hero{display:flex;gap:15px;align-items:flex-end;margin:-42px 6px 0;position:relative;z-index:1}
+.gd-icon{width:96px;height:96px;flex:0 0 96px;border-radius:28px;border:3px solid var(--bg,#0d0a1f);background:linear-gradient(150deg,#134e4a,#2dd4bf);display:grid;place-items:center;font-size:52px;box-shadow:0 14px 34px #000a;transform:rotate(-3deg);background-size:cover;background-position:center}
+.gd-hero h2{margin:0!important;font-size:27px;font-weight:900}
+.gd-short{margin:5px 0 0;color:var(--muted);line-height:1.7;font-size:14px}
+.gd-chips{display:flex;gap:7px;margin:16px 2px 0;flex-wrap:wrap}
+.gd-chip{border:1px solid #2b2160;background:#7c3aed14;border-radius:999px;padding:5px 12px;font-size:12px;color:#cfc9ff}
+.gd-stats{display:flex;margin:20px 0 4px;background:var(--card,#171233);border:1px solid #2b2160;border-radius:20px;padding:16px 6px}
+.gd-stat{flex:1;text-align:center;min-width:0}
+.gd-stat+.gd-stat{border-inline-start:1px dashed #2b2160}
+.gd-stat b{display:block;font-size:16px}
+.gd-stat span{color:var(--muted);font-size:11px}
+.gd-play{display:block;width:100%;margin-top:18px;border:0;cursor:pointer;min-height:60px;background:linear-gradient(90deg,#7c3aed,#2563eb 60%,#22d3ee);color:#fff;font:inherit;font-weight:900;font-size:19px;border-radius:18px;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 18px) 100%,0 100%);box-shadow:0 12px 28px #7c3aed55}
+.gd-play:active{transform:scale(.99)}
+.gd-sub{display:flex;gap:10px;margin-top:12px}
+.gd-sub button{flex:1;min-height:48px;border-radius:14px;font:inherit;font-weight:800;cursor:pointer;background:transparent;border:1.5px solid #2b2160;color:inherit}
+.gd-shots{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
+.gd-shot{flex:0 0 62%;aspect-ratio:4/5;border-radius:22px;border:1px solid #2b2160;scroll-snap-align:start;display:grid;place-items:center;font-size:56px;background:linear-gradient(160deg,#1e1b4b,#0f766e);background-size:cover;background-position:center}
+.gd-shot:nth-child(2){background-image:linear-gradient(160deg,#4c1d95,#9d174d)}
+.gd-shot:nth-child(3){background-image:linear-gradient(160deg,#164e63,#365314)}
+.gd-rate{display:flex;gap:18px;align-items:center}
+.gd-rate .num{font-size:44px;font-weight:900;line-height:1;background:linear-gradient(180deg,#fff,#a5b4fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="light"] .gd-rate .num{background:linear-gradient(180deg,#2e1065,#0891b2);-webkit-background-clip:text;background-clip:text}
+.gd-cm{display:flex;gap:11px;padding:12px 2px;border-bottom:1px solid #7c3aed22}
+.gd-ava{width:40px;height:40px;flex:0 0 40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff;font-size:18px}
+</style>
 </body>
   </html>
 
