@@ -1179,7 +1179,7 @@ cardsEls.forEach(c=>{
   const base = c.querySelector(".open").href;
   const tries = [...new Set([ip,"icon-512.png","icons/icon-512.png","icon-192.png","icon.svg","favicon.svg","favicon.ico"].filter(Boolean))];
   const img = document.createElement("img");
-  img.className = "card-icon"; img.loading = "lazy"; img.alt = "";
+  img.className = "card-icon"; img.loading = "lazy"; img.alt = ""; img.width = 56; img.height = 56;
   let ti = 0;
   img.onload = ()=>{ img.classList.add("loaded"); c._iconSrc = img.src; };
   img.onerror = ()=>{ ti++; if (ti < tries.length) img.src = base + tries[ti]; else img.replaceWith(fallbackTile(c)); };
