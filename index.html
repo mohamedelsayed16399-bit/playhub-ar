@@ -1475,7 +1475,7 @@ select option{background:var(--card);color:var(--text)}
 .gd-play:active{transform:scale(.99)}
 .gd-sub{display:flex;gap:10px;margin-top:12px}
 .gd-sub button{flex:1;min-height:48px;border-radius:14px;font:inherit;font-weight:800;cursor:pointer;background:transparent;border:1.5px solid #2b2160;color:inherit}
-.gd-shots{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
+.gd-shots[hidden]{display:none}.gd-shots{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
 .gd-shot{flex:0 0 62%;aspect-ratio:4/5;border-radius:22px;border:1px solid #2b2160;scroll-snap-align:start;display:grid;place-items:center;font-size:56px;background:linear-gradient(160deg,#1e1b4b,#0f766e);background-size:cover;background-position:center}
 .gd-shot:nth-child(2){background-image:linear-gradient(160deg,#4c1d95,#9d174d)}
 .gd-shot:nth-child(3){background-image:linear-gradient(160deg,#164e63,#365314)}
@@ -1511,6 +1511,7 @@ function openDetail(c){
   <div class="gd-banner"><span class="pix" style="top:16px;inset-inline-start:22px">🟪</span><span class="pix" style="top:34px;inset-inline-end:30px">🟦</span><span class="tag">${esc(GL[c.dataset.group]||'')} · ملعب</span></div>
   <div class="gd-hero"><div class="gd-icon"><span class="gd-init">${esc(title.slice(0,2))}</span>${icon?`<img class="gd-img" src="${esc(icon)}" alt="" onerror="this.remove()">`:''}</div><div><h2>${esc(title)}</h2><p class="gd-short">${esc(desc)}</p></div></div>
   <div class="gd-chips">${tags.map(t=>`<span class="gd-chip">${esc(t)}</span>`).join('')}</div>
+  <div class="gd-shots" id="hdShots" hidden></div>
   <div class="gd-stats"><div class="gd-stat"><b>${esc(GL[c.dataset.group]||'')}</b><span>النوع</span></div><div class="gd-stat"><b>${rate?rate+' ★':'—'}</b><span>تقييمك</span></div><div class="gd-stat"><b>${comments.length}</b><span>تعليق</span></div></div>
   <a class="gd-play" style="display:grid;place-items:center;text-decoration:none" href="${esc(url)}" target="_blank" rel="noopener">${c.dataset.group==='games'?'▶ العب الآن':'▶ افتح الآن'}</a>
   <h2>الوصف</h2><div class="box"><p style="line-height:1.95;margin:0">${esc(desc)}</p></div>
@@ -1518,6 +1519,13 @@ function openDetail(c){
   <h2>التعليقات (${comments.length})</h2><div id="hdCms">${comments.map(m=>`<div class="gd-cm"><span class="gd-ava">🎮</span><p style="margin:0;line-height:1.8">${esc(m)}</p></div>`).join('')||'<p class="meta">لسه مفيش تعليقات — اكتب أول تعليق.</p>'}</div>
   <input id="hdComment" placeholder="اكتب تعليقك"><button class="gd-play" id="hdSend" style="min-height:50px;font-size:16px">انشر التعليق</button>`;
   ov.hidden=false;document.body.style.overflow='hidden';ov.scrollTop=0;
+  const sh=document.getElementById('hdShots');
+  if(sh){
+    const src=new URL('shot-1.png',url).href, im=new Image();
+    im.onload=()=>{sh.innerHTML=`<div class="gd-shot" style="aspect-ratio:16/9;overflow:hidden;background:#000"><img src="${src}" alt="" style="width:100%;height:100%;object-fit:contain"></div>`;sh.hidden=false;};
+    im.onerror=()=>{sh.hidden=true;sh.remove();};
+    im.src=src;
+  }
   document.getElementById('hdBack').onclick=close;
   box.querySelectorAll('[data-star]').forEach(b=>b.onclick=()=>{localStorage.setItem('playhub_rate_'+repo,b.dataset.star);openDetail(c);});
   document.getElementById('hdSend').onclick=()=>{const v=document.getElementById('hdComment').value.trim();if(!v)return;comments.push(v);localStorage.setItem('playhub_cm_'+repo,JSON.stringify(comments));openDetail(c);};
