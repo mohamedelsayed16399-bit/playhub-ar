@@ -1458,8 +1458,9 @@ select option{background:var(--card);color:var(--text)}
 .gd-banner{position:relative;height:150px;border-radius:26px;overflow:hidden;background:linear-gradient(120deg,#2e1065,#7c3aed 55%,#0e7490);margin-top:6px}
 .gd-banner::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:22px 22px}
 .gd-banner .pix{position:absolute;font-size:15px;opacity:.9}
-.gd-banner .tag{position:absolute;bottom:14px;inset-inline-start:16px;background:#0d0a1fcc;color:#22d3ee;border:1px solid #22d3ee66;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:800}
+.gd-banner .tag{position:absolute;bottom:14px;inset-inline-end:16px;inset-inline-start:auto;background:#0d0a1fcc;color:#22d3ee;border:1px solid #22d3ee66;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:800}
 .gd-hero{display:flex;gap:15px;align-items:flex-end;margin:-42px 6px 0;position:relative;z-index:1}
+.gd-icon{position:relative;overflow:hidden}.gd-icon .gd-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}.gd-icon .gd-init{opacity:.9}
 .gd-icon{width:96px;height:96px;flex:0 0 96px;border-radius:28px;border:3px solid var(--bg,#0d0a1f);background:linear-gradient(150deg,#134e4a,#2dd4bf);display:grid;place-items:center;font-size:52px;box-shadow:0 14px 34px #000a;transform:rotate(-3deg);background-size:cover;background-position:center}
 .gd-hero h2{margin:0!important;font-size:27px;font-weight:900}
 .gd-short{margin:5px 0 0;color:var(--muted);line-height:1.7;font-size:14px}
@@ -1502,13 +1503,13 @@ const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const GL={games:'ألعاب',apps:'تطبيقات',tools:'أدوات'};
 function openDetail(c){
   const title=c.querySelector('h3').textContent.trim(),desc=(c.querySelector('.desc')||{}).textContent||'';
-  const url=c.querySelector('.open').href,repo=c.dataset.repo,icon=c._iconSrc||'';
+  const url=c.querySelector('.open').href,repo=c.dataset.repo,icon=c._iconSrc||(c.dataset.icon?new URL(c.dataset.icon,url).href:'');
   const tags=[...c.querySelectorAll('.tag')].map(t=>t.textContent);
   const rate=+(localStorage.getItem('playhub_rate_'+repo)||0);
   const comments=JSON.parse(localStorage.getItem('playhub_cm_'+repo)||'[]');
   box.innerHTML=`<button class="hd-back" id="hdBack">‹ رجوع للمنصة</button>
   <div class="gd-banner"><span class="pix" style="top:16px;inset-inline-start:22px">🟪</span><span class="pix" style="top:34px;inset-inline-end:30px">🟦</span><span class="tag">${esc(GL[c.dataset.group]||'')} · ملعب</span></div>
-  <div class="gd-hero"><div class="gd-icon" ${icon?`style="background-image:url('${esc(icon)}')"`:''}>${icon?'':esc(title.slice(0,2))}</div><div><h2>${esc(title)}</h2><p class="gd-short">${esc(desc)}</p></div></div>
+  <div class="gd-hero"><div class="gd-icon"><span class="gd-init">${esc(title.slice(0,2))}</span>${icon?`<img class="gd-img" src="${esc(icon)}" alt="" onerror="this.remove()">`:''}</div><div><h2>${esc(title)}</h2><p class="gd-short">${esc(desc)}</p></div></div>
   <div class="gd-chips">${tags.map(t=>`<span class="gd-chip">${esc(t)}</span>`).join('')}</div>
   <div class="gd-stats"><div class="gd-stat"><b>${esc(GL[c.dataset.group]||'')}</b><span>النوع</span></div><div class="gd-stat"><b>${rate?rate+' ★':'—'}</b><span>تقييمك</span></div><div class="gd-stat"><b>${comments.length}</b><span>تعليق</span></div></div>
   <a class="gd-play" style="display:grid;place-items:center;text-decoration:none" href="${esc(url)}" target="_blank" rel="noopener">${c.dataset.group==='games'?'▶ العب الآن':'▶ افتح الآن'}</a>
