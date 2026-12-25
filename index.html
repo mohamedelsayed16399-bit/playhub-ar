@@ -2,1546 +2,170 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<script>try{var t=localStorage.getItem("playhub_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
-<title>ملعب – منصة الألعاب والتطبيقات</title>
-<meta name="description" content="منصة موحدة تجمع كل ألعاب وتطبيقات وأدوات محمد السيد العربية في مكان واحد.">
-<meta name="theme-color" content="#070c1d">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ملعب – متجر الألعاب والتطبيقات العربية</title>
+<meta name="description" content="ملعب: متجر عربي يجمع ألعاب وتطبيقات وأدوات محمد السيد في مكان واحد، بحث وتصنيفات وتفاصيل وتثبيت.">
+<meta name="theme-color" content="#0b1026">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.json">
 <style>
-:root{
---bg:#070c1d;--bg2:#0c1330;--card:#161f42;--card2:#0f1734;
---text:#eef1ff;--muted:#a9b7dc;--repo:#7e8db8;
---accent:#f7c948;--accent2:#f59e2e;--on-accent:#1c1602;
---games:#9d7bff;--apps:#1fd8bd;--tools:#ff8f6b;
---games-d:#7447f5;--apps-d:#00a189;--tools-d:#e04a26;
---border:#2c3760;--card-border:#2a3560;--icon-bg:#232d4d;
---chip-bg:#1b2447;--toast-bg:#1d2a52;--toast-text:#eef1ff;
---opens-text:#ffb84d;--opens-bg:rgba(245,158,46,.13);--opens-border:rgba(245,158,46,.4);
---shadow:0 18px 40px rgba(2,6,20,.55);--shadow-sm:0 6px 18px rgba(2,6,20,.38);
---glow:rgba(247,201,72,.38);
---glass:rgba(22,31,66,.72);
---vig:rgba(2,4,12,.55);
---orb1:rgba(124,92,255,.38);--orb2:rgba(247,201,72,.22);--orb3:rgba(0,200,178,.20);
---pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M36 8 L41.5 30.5 L64 36 L41.5 41.5 L36 64 L30.5 41.5 L8 36 L30.5 30.5 Z' fill='none' stroke='%238ea2d8' stroke-width='1'/%3E%3Ccircle cx='36' cy='36' r='2' fill='%238ea2d8'/%3E%3C/svg%3E");
---pattern2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='168' height='168' viewBox='0 0 168 168'%3E%3Cpath d='M84 18 L97 71 L150 84 L97 97 L84 150 L71 97 L18 84 L71 71 Z' fill='none' stroke='%238ea2d8' stroke-width='1.2'/%3E%3Ccircle cx='84' cy='84' r='3' fill='%238ea2d8'/%3E%3C/svg%3E");
---pattern-op:.06;
-}
-html[data-theme="light"]{
---bg:#e9eefb;--bg2:#dbe6fb;--card:#ffffff;--card2:#f2f6ff;
---text:#141d38;--muted:#4d5d86;--repo:#6b7ca6;
---games:#7a55f0;--apps:#00a98f;--tools:#f0603a;
---games-d:#5b34d6;--apps-d:#007a66;--tools-d:#c23c1c;
---border:#c3d0ec;--card-border:#d8e1f4;--icon-bg:#e6ecf9;
---chip-bg:#e9eef9;--toast-bg:#141d38;--toast-text:#ffffff;
---opens-text:#9a4a06;--opens-bg:rgba(245,158,46,.16);--opens-border:rgba(180,83,9,.35);
---shadow:0 18px 36px rgba(30,50,110,.18);--shadow-sm:0 6px 18px rgba(30,50,110,.12);
---glow:rgba(245,158,46,.42);
---glass:rgba(255,255,255,.74);
---vig:rgba(90,110,180,.20);
---orb1:rgba(124,92,255,.27);--orb2:rgba(247,201,72,.32);--orb3:rgba(0,180,162,.23);
---pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M36 8 L41.5 30.5 L64 36 L41.5 41.5 L36 64 L30.5 41.5 L8 36 L30.5 30.5 Z' fill='none' stroke='%234d5d86' stroke-width='1'/%3E%3Ccircle cx='36' cy='36' r='2' fill='%234d5d86'/%3E%3C/svg%3E");
---pattern2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='168' height='168' viewBox='0 0 168 168'%3E%3Cpath d='M84 18 L97 71 L150 84 L97 97 L84 150 L71 97 L18 84 L71 71 Z' fill='none' stroke='%234d5d86' stroke-width='1.2'/%3E%3Ccircle cx='84' cy='84' r='3' fill='%234d5d86'/%3E%3C/svg%3E");
---pattern-op:.09;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;line-height:1.6;color:var(--text);background:linear-gradient(180deg,var(--bg2),var(--bg) 520px);min-height:100vh;transition:background-color .3s,color .3s}
-body::before{content:"";position:fixed;inset:0;z-index:-3;pointer-events:none;background:radial-gradient(120% 90% at 50% 38%,transparent 55%,var(--vig) 100%),radial-gradient(560px 380px at 10% -6%,var(--orb1),transparent 60%),radial-gradient(640px 420px at 94% 2%,var(--orb2),transparent 60%),radial-gradient(560px 560px at 50% 110%,var(--orb3),transparent 60%)}
-body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background-image:var(--pattern),var(--pattern2);background-size:72px 72px,168px 168px;background-position:0 0,36px 36px;opacity:var(--pattern-op)}
-.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.aurora i{position:absolute;border-radius:50%;will-change:transform,opacity}
-.aurora i:nth-child(1){width:62vmax;height:62vmax;top:-28vmax;inset-inline-start:-18vmax;background:radial-gradient(circle at 40% 40%,var(--orb1),transparent 65%);animation:drift1 34s ease-in-out infinite alternate}
-.aurora i:nth-child(2){width:54vmax;height:54vmax;top:-20vmax;inset-inline-end:-16vmax;background:radial-gradient(circle at 60% 40%,var(--orb2),transparent 65%);animation:drift2 42s ease-in-out infinite alternate}
-.aurora i:nth-child(3){width:58vmax;height:58vmax;bottom:-30vmax;inset-inline-start:22vmax;background:radial-gradient(circle at 50% 50%,var(--orb3),transparent 65%);animation:drift3 38s ease-in-out infinite alternate}
-@keyframes drift1{from{transform:translate(0,0) scale(1);opacity:.75}to{transform:translate(9vmax,6vmax) scale(1.14);opacity:1}}
-@keyframes drift2{from{transform:translate(0,0) scale(1.1);opacity:.9}to{transform:translate(-8vmax,9vmax) scale(.94);opacity:.65}}
-@keyframes drift3{from{transform:translate(0,0) scale(.96);opacity:.7}to{transform:translate(-6vmax,-7vmax) scale(1.12);opacity:1}}
-::selection{background:var(--accent);color:var(--on-accent)}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:var(--border);border-radius:8px}::-webkit-scrollbar-track{background:transparent}
-header{padding:36px 16px 12px;text-align:center}
-.logo{position:relative;width:76px;height:76px;margin:0 auto 14px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 14px 34px var(--glow),0 0 48px var(--glow)}
-.logo::after{content:"";position:absolute;inset:-8px;border-radius:28px;border:1.5px solid var(--accent);opacity:.45;animation:ringPulse 3.4s ease-in-out infinite}
-@keyframes ringPulse{0%,100%{opacity:.18;transform:scale(1)}50%{opacity:.55;transform:scale(1.045)}}
-.logo svg{width:44px;height:44px}
-h1{margin:0 0 6px;font-size:1.95rem;line-height:1.35;font-weight:800;color:var(--text)}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){h1{background:linear-gradient(90deg,var(--accent),var(--accent2) 35%,var(--games) 70%,var(--accent));background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradShift 9s linear infinite alternate}}
-@keyframes gradShift{from{background-position:0% 50%}to{background-position:100% 50%}}
-header p{color:var(--muted);margin:0}
-.stats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.stat{background:var(--chip-bg);border:1px solid var(--border);border-radius:999px;padding:6px 16px;font-size:.9rem;font-weight:700;color:var(--muted);box-shadow:var(--shadow-sm)}
-@supports (backdrop-filter:blur(6px)){.stat{background:var(--glass);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}}
-.stat b{color:var(--text)}
-@media(max-width:520px){.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;min-height:37px}.stats .stat{justify-content:center;display:flex;align-items:center;gap:5px}}
-.stat .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:6px;vertical-align:middle;box-shadow:0 0 8px currentColor}
-.marquee{overflow:hidden;margin:14px auto 0;max-width:900px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
-.marquee-track{display:inline-flex;white-space:nowrap;animation:mq 34s linear infinite;will-change:transform}
-.marquee-track span{padding:0 16px;color:var(--muted);font-size:.84rem;font-weight:600}
-.marquee-track b{color:var(--accent);font-weight:800}
-@keyframes mq{to{transform:translateX(50%)}}
-.controls{position:sticky;top:0;background:var(--bg);padding:12px 16px;z-index:5;border-bottom:1px solid var(--border);box-shadow:0 8px 20px rgba(2,6,20,.16)}
-@supports (backdrop-filter:blur(8px)){.controls{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px) saturate(1.3);-webkit-backdrop-filter:blur(12px) saturate(1.3)}}
-.searchwrap{position:relative;max-width:1280px;margin:0 auto}
-.searchwrap>svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--muted);pointer-events:none}
-#search{width:100%;padding:12px 14px;padding-inline-start:44px;min-height:48px;border-radius:14px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:1rem;font-family:inherit;box-shadow:var(--shadow-sm);transition:border-color .2s,box-shadow .2s}
-#search:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--glow)}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px auto 0;max-width:1280px}
-.chips button{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:9px 18px;min-height:44px;cursor:pointer;font-size:.95rem;font-family:inherit;transition:border-color .2s,transform .15s,box-shadow .2s}
-.chips button::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:7px;vertical-align:middle;background:var(--muted)}
-.chips button[data-filter="games"]::before{background:var(--games);box-shadow:0 0 7px var(--games)}
-.chips button[data-filter="apps"]::before{background:var(--apps);box-shadow:0 0 7px var(--apps)}
-.chips button[data-filter="tools"]::before{background:var(--tools);box-shadow:0 0 7px var(--tools)}
-.chips button[data-filter="all"]::before{background:var(--accent);box-shadow:0 0 7px var(--accent)}
-.chips button:hover{border-color:var(--accent)}
-.chips button:active{transform:scale(.96)}
-.chips button.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border-color:transparent;font-weight:800;box-shadow:0 6px 16px var(--glow)}
-.chips button.active::before{background:currentColor;box-shadow:none}
-.chips button.active[data-filter="games"]{background:linear-gradient(135deg,var(--games),var(--games-d));color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--games) 45%,transparent)}
-.chips button.active[data-filter="apps"]{background:linear-gradient(135deg,var(--apps),var(--apps-d));color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--apps) 45%,transparent)}
-.chips button.active[data-filter="tools"]{background:linear-gradient(135deg,var(--tools),var(--tools-d));color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--tools) 45%,transparent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:16px 16px 36px;max-width:1280px;margin:0 auto;}
-.card{--cat:var(--games);--cat-d:var(--games-d);position:relative;overflow:hidden;background:linear-gradient(165deg,var(--card),var(--card2));border:1px solid var(--card-border);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 2px rgba(2,6,20,.25),0 10px 28px rgba(2,6,20,.35),inset 0 1px 0 rgba(255,255,255,.06);transition:transform .25s,box-shadow .25s,border-color .25s,background-color .3s;animation:cardIn .5s backwards;animation-delay:min(calc(var(--i,0)*16ms),560ms)}
-.card[data-group="apps"]{--cat:var(--apps);--cat-d:var(--apps-d)}
-.card[data-group="tools"]{--cat:var(--tools);--cat-d:var(--tools-d)}
-@supports (backdrop-filter:blur(6px)){.card{background:linear-gradient(165deg,color-mix(in srgb,var(--card) 76%,transparent),color-mix(in srgb,var(--card2) 82%,transparent));backdrop-filter:blur(10px) saturate(1.35);-webkit-backdrop-filter:blur(10px) saturate(1.35)}}
-.card::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:linear-gradient(90deg,var(--cat),transparent 75%);box-shadow:0 1px 10px var(--cat)}
-.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(2,6,20,.25),0 22px 44px rgba(2,6,20,.45),0 0 0 1px var(--cat),inset 0 1px 0 rgba(255,255,255,.08);border-color:var(--cat)}
-@keyframes cardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.card-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
-.chip{font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px;color:#fff;box-shadow:var(--shadow-sm)}
-.chip.games{background:linear-gradient(135deg,var(--games),var(--games-d))}
-.chip.apps{background:linear-gradient(135deg,var(--apps),var(--apps-d))}
-.chip.tools{background:linear-gradient(135deg,var(--tools),var(--tools-d))}
-.merged-note{margin:0;font-size:.72rem;font-weight:700;color:#8fb0d0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.fav,.share{background:none;border:none;cursor:pointer;line-height:1;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;transition:background-color .2s,transform .15s}
-.fav{color:var(--accent);font-size:1.35rem}
-.share{color:var(--muted)}
-.share svg{width:20px;height:20px}
-.fav:hover,.share:hover{background:var(--chip-bg)}
-.fav:active,.share:active{transform:scale(.9)}
-.share:hover{color:var(--text)}
-.card h3{margin:0;font-size:1.08rem;line-height:1.45;font-weight:700}
-.cat{color:var(--muted);margin:0;font-size:.85rem}
-.repo{color:var(--repo);margin:0;font-size:.75rem;text-align:left}
-.open{position:relative;overflow:hidden;margin-top:auto;text-align:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);text-decoration:none;font-weight:800;border-radius:12px;padding:11px;min-height:46px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px var(--glow);transition:filter .2s,transform .15s,box-shadow .2s}
-.open::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);transition:transform .65s ease;pointer-events:none}
-.open:hover{filter:brightness(1.07);box-shadow:0 10px 24px var(--glow)}
-.open:hover::after,.open:focus-visible::after{transform:skewX(-18deg) translateX(380%)}
-.open:active{transform:scale(.97)}
-#installBtn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none;border-radius:12px;padding:12px 22px;min-height:48px;font-weight:800;cursor:pointer;font-size:1rem;font-family:inherit;box-shadow:0 8px 20px var(--glow);transition:transform .15s,filter .2s}
-#installBtn:hover{filter:brightness(1.07)}
-#installBtn:active{transform:scale(.97)}
-#installWrap{display:none;position:fixed;bottom:14px;inset-inline:0;z-index:60;margin-top:0;align-items:center;gap:8px;justify-content:center;width:fit-content;margin-inline:auto;padding:6px 8px;border:1px solid var(--border);border-radius:18px;background:var(--card)}
-#installClose{background:none;border:none;color:var(--muted);font-size:1rem;cursor:pointer;padding:4px;line-height:1;min-width:44px;min-height:44px;display:grid;place-items:center}
-#installBtn[hidden]{display:none}
-#empty{display:none;text-align:center;color:var(--muted);padding:28px 16px}
-footer{text-align:center;color:var(--muted);padding:16px;font-size:.85rem}
-.new-badge{background:linear-gradient(135deg,#34d399,#10b981);color:#052e21;font-size:.72rem;font-weight:800;border-radius:999px;padding:3px 10px;box-shadow:0 4px 10px rgba(16,185,129,.35)}
-.new-badge::before{content:"✦ "}
-.acts{display:inline-flex;gap:2px;align-items:center}
-.sortrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px auto 0;max-width:1280px;color:var(--muted);font-size:.9rem;font-weight:700}
-.sortrow select{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:8px 10px;min-height:44px;font-family:inherit;font-size:.92rem}
-#resCount{color:var(--muted);font-size:.85rem;padding:10px 16px 0;margin:0 auto;max-width:1280px;min-height:32px}
-#recentBox{padding:12px 16px 0;max-width:1280px;margin:0 auto}
-#recentBox h2{font-size:1rem;margin:0 0 8px;border-inline-start:3px solid var(--accent);padding-inline-start:9px}
-#recentBox h2 svg{width:18px;height:18px;vertical-align:-3px;color:var(--accent)}
-#recentRow{display:flex;gap:8px;flex-wrap:wrap}
-.recent-chip{background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:8px 16px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-size:.88rem;box-shadow:var(--shadow-sm);transition:border-color .2s,transform .15s}
-.recent-chip:hover{border-color:var(--accent);transform:translateY(-1px)}
-#empty button{margin-inline-start:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none;border-radius:10px;padding:9px 18px;min-height:44px;font-weight:800;cursor:pointer;font-family:inherit}
-.toast{position:fixed;bottom:18px;right:50%;transform:translateX(50%);background:var(--toast-bg);color:var(--toast-text);border:1px solid var(--border);padding:11px 20px;border-radius:12px;z-index:50;font-weight:700;max-width:90vw;text-align:center;box-shadow:var(--shadow)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.title-row{display:flex;align-items:center;gap:12px}
-.title-row{align-items:flex-start!important;gap:10px}
-.title-row h3{flex:1 1 auto;min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.35}
-.card .cover{display:none!important}
-.card .repo{display:none!important}
-.card .desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-@media(max-width:430px){.title-row{gap:8px}.card-icon{width:40px!important;height:40px!important;border-radius:12px}.icon-wrap{border-radius:12px}.title-row h3{font-size:.94rem}}
-.card-icon.glyph{display:flex;align-items:center;justify-content:center;color:var(--accent,#7dd3fc);background-color:color-mix(in srgb,var(--cat, #2a3560) 22%,var(--icon-bg));background-image:none}
-.card-icon.glyph svg{width:62%;height:62%;display:block}
-.card-icon{width:56px;height:56px;border-radius:16px;object-fit:cover;background-color:color-mix(in srgb,var(--cat) 20%,var(--icon-bg));background-image:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.16) 50%,transparent 70%);background-size:220% 100%;animation:shim 1.5s linear infinite;flex:none}
-.icon-wrap{position:relative;flex:none;border-radius:16px;line-height:0;box-shadow:0 0 0 2px color-mix(in srgb,var(--cat) 55%,transparent),0 0 0 4px color-mix(in srgb,var(--cat-d) 38%,transparent),0 6px 14px rgba(2,6,20,.3);transition:transform .25s}
-.icon-wrap::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,rgba(255,255,255,.42),rgba(255,255,255,.06) 42%,transparent 62%);pointer-events:none}
-.icon-wrap .card-icon{display:block}
-.card-icon.loaded{animation:none;background-image:none}
-@keyframes shim{from{background-position:180% 0}to{background-position:-80% 0}}
-.card:hover .icon-wrap{transform:scale(1.05)}
-.icon-fallback{display:grid;place-items:center;font-size:1.7rem;font-weight:800;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.35);background:radial-gradient(120% 120% at 30% 18%,rgba(255,255,255,.4),transparent 55%),linear-gradient(135deg,var(--cat),var(--cat-d))}
-.tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{background:var(--chip-bg);border:1px solid transparent;color:var(--muted);border-radius:999px;padding:8px 14px;min-height:44px;font-size:.78rem;cursor:pointer;font-family:inherit;transition:border-color .2s,color .2s,transform .15s}
-.tag:hover{border-color:var(--cat);color:var(--text)}
-.tag:active{transform:scale(.95)}
-.tag.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);font-weight:700}
-.opens{align-self:flex-start;background:var(--opens-bg);color:var(--opens-text);border:1px solid var(--opens-border);border-radius:999px;padding:2px 10px;margin:0;font-size:.75rem;font-weight:700}
-.card.picked{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 5px var(--glow),var(--shadow)}
-.header-btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
-.hbtn{display:inline-flex;align-items:center;gap:7px;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;cursor:pointer;font-size:.95rem;font-family:inherit;box-shadow:var(--shadow-sm);transition:border-color .2s,transform .15s}
-.hbtn svg{width:18px;height:18px}
-.hbtn:hover{border-color:var(--accent)}
-.hbtn:active{transform:scale(.96)}
-.randbtn{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none;border-radius:10px;padding:8px 14px;min-height:44px;font-weight:800;cursor:pointer;font-family:inherit;font-size:.92rem;box-shadow:0 6px 16px var(--glow);transition:transform .15s,filter .2s}
-.randbtn svg{width:18px;height:18px}
-.randbtn:hover{filter:brightness(1.07)}
-.randbtn:active{transform:scale(.96)}
-#tagBar{display:none;align-items:center;gap:8px;padding:10px 16px 0;margin:0 auto;max-width:1280px;color:var(--muted);font-size:.88rem;font-weight:700}
-#tagBar button{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none;border-radius:999px;padding:8px 16px;min-height:44px;font-weight:800;cursor:pointer;font-family:inherit}
-#progressBar{position:fixed;top:0;inset-inline-start:0;height:3px;width:100%;z-index:60;background:linear-gradient(90deg,var(--games),var(--accent),var(--apps));transform:scaleX(0);transform-origin:right center;pointer-events:none}
-.controls.scrolled{box-shadow:0 14px 30px rgba(2,6,20,.30)}
-.cover{position:relative;height:54px;margin:-16px -16px 2px;border-radius:18px 18px 0 0;background:linear-gradient(120deg,var(--cat),var(--cat-d));overflow:hidden;flex:none}
-.cover::before{content:"";position:absolute;inset:0;background-image:var(--pattern);background-size:72px 72px;opacity:.18}
-.cover::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 170% at 85% -25%,rgba(255,255,255,.38),transparent 55%),linear-gradient(0deg,rgba(0,0,0,.14),transparent 45%)}
-.cover svg{position:absolute;inset-inline-end:10px;top:50%;transform:translateY(-50%) rotate(-8deg);width:66px;height:66px;color:#fff;opacity:.42}
-.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--cat) 22%,transparent),transparent 70%)}
-@media (hover:hover) and (pointer:fine){.card:hover::after{opacity:1}}
-#toTop{position:fixed;bottom:18px;inset-inline-end:18px;z-index:55;width:48px;height:48px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s}
-@supports (backdrop-filter:blur(6px)){#toTop{background:var(--glass);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}}
-#toTop.show{opacity:1;pointer-events:auto;transform:none}
-#toTop:active{transform:scale(.94)}
-#toTop svg{width:22px;height:22px}
-.foot-stats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:4px 0 10px}
-.foot-stats span{background:var(--chip-bg);border:1px solid var(--border);border-radius:999px;padding:4px 14px;font-size:.82rem;font-weight:700;color:var(--muted)}
-.foot-stats b{color:var(--text)}
-footer p{margin:4px 0}
-footer .credit{font-weight:700;color:var(--muted)}
-footer .credit b{color:var(--accent)}
-.empty-art{width:110px;height:82px;color:var(--muted);opacity:.85;margin:0 auto 4px;display:block}
-@media (max-width:560px){
-.grid{grid-template-columns:repeat(2,1fr);gap:10px;padding:12px 12px 32px}
-.card{padding:12px;border-radius:16px}
-.cover{height:46px;margin:-12px -12px 2px;border-radius:16px 16px 0 0}
-.cover svg{width:54px;height:54px}
-.card h3{font-size:.98rem}
-.card-icon{width:48px;height:48px;border-radius:14px}
-.icon-wrap{border-radius:14px}
-.icon-fallback{font-size:1.45rem}
-h1{font-size:1.55rem}
-.logo{width:62px;height:62px;border-radius:18px}
-.logo svg{width:36px;height:36px}
-.marquee-track span{font-size:.78rem;padding:0 12px}
-.controls{padding:10px 12px}
-#recentBox,#resCount,#tagBar{padding-inline:12px}
-}
-@media (prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}
-.card{animation:none;transition:none}
-body,.card-icon,.icon-wrap,.open,.chips button,.hbtn,.recent-chip,.tag,.randbtn,#installBtn,#toTop,.card::after{transition:none}
-.card:hover{transform:none}
-.card:hover .icon-wrap{transform:none}
-.aurora i,.marquee-track,.logo::after,h1,.card-icon{animation:none}
-.open::after{transition:none}
-}
-@media print{
-body{background:#fff;color:#000}
-body::before,body::after,.aurora,.marquee{display:none}
-.controls,#recentBox,#installWrap,.header-btns,.stats,.acts,#resCount,#tagBar,.toast,.tags,.cover,#progressBar,#toTop,.empty-art{display:none!important}
-.grid{display:block;padding:0}
-.card{border:1px solid #bbb;background:#fff;color:#000;break-inside:avoid;margin:0 0 10px;animation:none}
-.card::before{display:none}
-.card-icon{display:none}
-.cat,.repo,.opens{color:#444}
-.open{background:none;color:#000;text-align:right;padding:0;font-weight:400;box-shadow:none}
-.open::after{position:static;background:none;transform:none;content:" — " attr(href);font-size:.8rem;color:#555}
-footer{color:#444}
-}
-
-.chips.catsrow{margin-top:8px;padding-top:8px;border-top:1px dashed var(--border);flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none}
-.chips.catsrow::-webkit-scrollbar{display:none}
-@media (max-width:560px){
-.chips{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:2px}
-.chips::-webkit-scrollbar{display:none}
-.chips button{flex:0 0 auto}
-.chips.catsrow{margin-top:6px;padding-top:6px}
-#search{font-size:.95rem}
-}
-.chips.catsrow button{font-size:.86rem;padding:7px 14px;min-height:38px;border-radius:12px;flex:0 0 auto}
-.chips.catsrow button::before{display:none}
-.desc{color:var(--muted);margin:0;font-size:.84rem;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card[data-cat="games"]{--cat:var(--games);--cat-d:var(--games-d)}
-.chips{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%)}
-@media (max-width:399px){.grid{grid-template-columns:1fr!important;gap:12px!important}}
-@media (min-width:400px) and (max-width:700px){.grid{grid-template-columns:repeat(2,1fr)!important;gap:12px!important}}
-@media (min-width:701px){.grid{grid-template-columns:repeat(3,1fr)!important;gap:16px!important}}</style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:#0b1026;color:#eef1ff;padding-bottom:76px}
+a{color:inherit}button{font:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(11,16,38,.94);backdrop-filter:blur(10px);border-bottom:1px solid #26315e;padding:10px 14px calc(8px + env(safe-area-inset-top))}
+.top{display:flex;align-items:center;gap:10px;max-width:1100px;margin:auto}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#f7c948,#f59e2e);display:grid;place-items:center;font-size:22px;color:#1c1602;font-weight:900;flex:none}
+h1{font-size:21px;margin:0}.sub{font-size:12px;color:#a9b7dc;margin-top:1px}
+.search{max-width:1100px;margin:10px auto 4px;display:flex;gap:8px}
+.search input{flex:1;min-height:48px;border-radius:24px;border:1px solid #33427c;background:#141d42;color:#fff;padding:0 18px;font-size:16px;outline:none}
+.search input:focus{border-color:#f7c948}
+.tabs{max-width:1100px;margin:8px auto 0;display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;border-radius:22px;border:1px solid #33427c;background:#141d42;color:#dbe4ff;padding:0 18px;font-weight:700}
+.tab.on{background:#f7c948;color:#1c1602;border-color:#f7c948}
+main{max-width:1100px;margin:auto;padding:14px}
+.hero{background:linear-gradient(135deg,#1d2a63,#3b2a72 60%,#6b3a12);border:1px solid #3a4a8a;border-radius:22px;padding:20px}
+.hero h2{margin:0 0 6px;font-size:24px}.hero p{margin:0;color:#cfd9ff;line-height:1.7}
+.stats{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:8px 14px;font-size:13px}
+.stat b{font-size:18px;color:#f7c948}
+section{margin-top:26px}.sec-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sec-head h2{font-size:19px;margin:0}.sec-head button{background:none;border:0;color:#f7c948;font-weight:700;min-height:44px}
+.row{display:flex;gap:12px;overflow-x:auto;padding:12px 2px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.card{flex:0 0 148px;scroll-snap-align:start;background:#141d42;border:1px solid #26315e;border-radius:18px;padding:12px;text-align:right;color:#eef1ff}
+.card .ic,.dicon{width:64px;height:64px;border-radius:16px;object-fit:cover;background:#232d4d;display:block}
+.tile{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:28px;font-weight:900;color:#fff}
+.card h3{font-size:14px;margin:10px 0 3px;line-height:1.45;min-height:40px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font-size:11px;color:#a9b7dc;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{display:inline-block;background:#123d33;color:#3ee6b8;border-radius:8px;padding:1px 7px;font-size:11px;font-weight:700;margin-top:6px}
+.install{display:block;width:100%;margin-top:10px;min-height:44px;border:0;border-radius:12px;background:#f7c948;color:#1c1602;font-weight:900;text-align:center;line-height:44px;text-decoration:none;font-size:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.filters select{min-height:44px;border-radius:12px;background:#141d42;color:#fff;border:1px solid #33427c;padding:0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px}
+.grid .card{flex:none}
+#empty{text-align:center;padding:44px 16px;color:#a9b7dc}
+#empty button{min-height:44px;border-radius:12px;border:0;background:#f7c948;color:#1c1602;font-weight:900;padding:0 22px}
+nav.bottom{position:fixed;bottom:0;right:0;left:0;z-index:30;background:rgba(11,16,38,.97);border-top:1px solid #26315e;display:flex;padding-bottom:env(safe-area-inset-bottom)}
+nav.bottom button{flex:1;background:none;border:0;color:#a9b7dc;min-height:60px;font-size:12px;font-weight:700}
+nav.bottom button.on{color:#f7c948}
+#detail{position:fixed;inset:0;z-index:50;background:#0b1026;overflow-y:auto;display:none}
+#detail.open{display:block}
+.dwrap{max-width:760px;margin:auto;padding:14px 14px 60px}
+.back{min-height:48px;background:#141d42;border:1px solid #33427c;color:#fff;border-radius:14px;padding:0 18px;font-weight:800}
+.dhead{display:flex;gap:16px;margin-top:18px;align-items:center}
+.dicon{width:96px;height:96px;border-radius:24px}
+.dhead h2{margin:0;font-size:23px;line-height:1.4}
+.preview{margin-top:18px;border-radius:20px;border:1px solid #33427c;min-height:170px;display:grid;place-items:center;text-align:center;padding:24px;background:linear-gradient(135deg,#1d2a63,#3b2a72)}
+.preview .big{font-size:52px}.preview p{color:#cfd9ff;line-height:1.8;margin:8px 0 0}
+.actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.actions a,.actions button{flex:1;min-width:130px;min-height:52px;border-radius:14px;font-weight:900;text-align:center;line-height:52px;text-decoration:none;border:0}
+.open-btn{background:#f7c948;color:#1c1602}.inst-btn{background:#1fd8bd;color:#04231c}.share-btn{background:#141d42;color:#fff;border:1px solid #33427c!important}
+.info{margin-top:20px;background:#111939;border:1px solid #26315e;border-radius:18px;padding:16px;line-height:1.9}
+.info dt{color:#a9b7dc;font-size:13px}.info dd{margin:0 0 10px;font-weight:700}
+.desc-full{line-height:1.9;color:#dbe4ff}
+#toast{position:fixed;bottom:84px;right:50%;transform:translateX(50%);background:#1d2a52;border:1px solid #33427c;border-radius:14px;padding:12px 18px;z-index:60;display:none;max-width:90vw;text-align:center}
+@media(max-width:420px){.grid{grid-template-columns:repeat(2,1fr)}.card{flex-basis:142px}}
+</style>
 </head>
-<body><svg id="glyph-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="gl-action" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></symbol><symbol id="gl-racing" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7"/><path d="M12 13l4-4"/><path d="M5 6h4M15 6h4"/></symbol><symbol id="gl-puzzle" viewBox="0 0 24 24"><path d="M9 3h4a2 2 0 0 1 0 4v2h2a2 2 0 0 1 4 0v4h-2a2 2 0 0 0 0 4h2v4H9v-2a2 2 0 0 0-4 0v2H3v-6h2a2 2 0 0 0 0-4H3V5h6V3z"/></symbol><symbol id="gl-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="9" height="13" rx="2"/><path d="M15 8h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-4"/><path d="M7 10v5"/></symbol><symbol id="gl-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol><symbol id="gl-learn" viewBox="0 0 24 24"><path d="M2 8l10-4 10 4-10 4-10-4z"/><path d="M6 10v5c0 2 12 2 12 0v-5"/></symbol><symbol id="gl-tool" viewBox="0 0 24 24"><path d="M14 3a5 5 0 0 0-4 8l-7 7 3 3 7-7a5 5 0 0 0 8-4l-3 3-3-1-1-3 3-3a5 5 0 0 0-3-3z"/></symbol><symbol id="gl-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol><symbol id="gl-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3V9z"/></symbol><symbol id="gl-text" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol><symbol id="gl-money" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10h5M9.5 14h5"/></symbol><symbol id="gl-habit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol><symbol id="gl-cv" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="9" r="2"/><path d="M8 16c0-2 8-2 8 0"/></symbol><symbol id="gl-gift" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="11" rx="1"/><path d="M3 13h18M12 9v11"/><path d="M12 9C9 9 7 7 8 5s4 0 4 4c0-4 3-6 4-4s-1 4-4 4z"/></symbol><symbol id="gl-map" viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol><symbol id="gl-audio" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></symbol><symbol id="gl-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 10h8"/></symbol><symbol id="gl-quiz" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7"/><circle cx="12" cy="17" r=".6" fill="currentColor" stroke="none"/></symbol><symbol id="gl-sport" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.5 5.5c4 3 9 3 13 0M5.5 18.5c4-3 9-3 13 0"/></symbol><symbol id="gl-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol></svg>
-<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-<div id="progressBar" aria-hidden="true"></div>
+<body>
 <header>
-<div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#1c1602" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h4M8 7v4M15 10h.01M18 8h.01M17.3 5H6.7a4.7 4.7 0 0 0-4.6 5.6l.9 4.6A3 3 0 0 0 8 17.6c.8 0 1.6-.4 2.1-1L11 15h2l.9 1.6c.5.6 1.3 1 2.1 1a3 3 0 0 0 3-2.4l.9-4.6A4.7 4.7 0 0 0 17.3 5z"/></svg></div>
-<h1>ملعب – منصة الألعاب والتطبيقات</h1>
-<p id="heroSub">كل الألعاب والتطبيقات والأدوات العربية في مكان واحد — 95 مشروعاً</p>
-<div class="stats" aria-hidden="true"><span class="stat"><b id="statTotal">95</b> مشروعاً</span><span class="stat"><span class="dot" style="background:var(--games)"></span><b id="statGames">46</b> لعبة</span><span class="stat"><span class="dot" style="background:var(--apps)"></span><b id="statApps">41</b> تطبيقاً</span><span class="stat"><span class="dot" style="background:var(--tools)"></span><b id="statTools">8</b> أدوات</span></div>
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>ألعاب ثلاثية الأبعاد</span><b>✦</b><span>ألعاب متصفح</span><b>✦</b><span>تطبيقات إنتاجية</span><b>✦</b><span>تعليم وكلمات</span><b>✦</b><span>استوديوهات وصناعة محتوى</span><b>✦</b><span>عادات وحياة يومية</span><b>✦</b><span>ذكاء اصطناعي</span><b>✦</b><span>أدوات نظام</span><b>✦</b><span>ألعاب ثلاثية الأبعاد</span><b>✦</b><span>ألعاب متصفح</span><b>✦</b><span>تطبيقات إنتاجية</span><b>✦</b><span>تعليم وكلمات</span><b>✦</b><span>استوديوهات وصناعة محتوى</span><b>✦</b><span>عادات وحياة يومية</span><b>✦</b><span>ذكاء اصطناعي</span><b>✦</b><span>أدوات نظام</span><b>✦</b></div></div>
-<div class="header-btns">
-<button id="themeBtn" class="hbtn" type="button" aria-label="تبديل المظهر">المظهر الفاتح</button>
-<button id="shareHubBtn" class="hbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> شارك المنصة</button>
-</div>
-<button id="installBtn" type="button" hidden>تثبيت المنصة على الجهاز</button>
+ <div class="top"><div class="logo">▶</div><div><h1>ملعب</h1><div class="sub">متجر الألعاب والتطبيقات العربية</div></div></div>
+ <div class="search"><input id="q" type="search" placeholder="ابحث عن لعبة أو تطبيق أو أداة…" aria-label="بحث"></div>
+ <div class="tabs" id="tabs" role="tablist"></div>
 </header>
-<div class="controls">
-<div class="searchwrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><input id="search" type="search" placeholder="ابحث عن لعبة أو تطبيق…" aria-label="بحث" title="اضغط / للبحث السريع"></div>
-<!-- أعداد الفلاتر بتتحسب من الكروت نفسها في paintCounts/paintCatCounts. متكتبش أرقام ثابتة هنا — بتتقادم. -->
-<div class="chips" id="chips">
-<button type="button" data-filter="all" class="active">الكل</button>
-<button type="button" data-filter="games">ألعاب</button>
-<button type="button" data-filter="apps">تطبيقات</button>
-<button type="button" data-filter="tools">أدوات</button>
-<button type="button" data-filter="new">جديد</button>
-<button type="button" data-filter="favs">المفضلة ★</button>
-</div>
-<div class="chips catsrow" id="cats" role="group" aria-label="تصفية بالتصنيف">
-<button type="button" data-cat="all" class="active">كل التصنيفات</button>
-<button type="button" data-cat="games">ألعاب</button>
-<button type="button" data-cat="tools">أدوات ومحوّلات</button>
-<button type="button" data-cat="edu">تعليم</button>
-<button type="button" data-cat="deen">دين</button>
-<button type="button" data-cat="money">مال</button>
-<button type="button" data-cat="prod">إنتاجية</button>
-<button type="button" data-cat="ai">ذكاء اصطناعي</button>
-<button type="button" data-cat="fun">ترفيه</button>
-<button type="button" data-cat="other">أخرى</button>
-</div>
-<div class="sortrow"><label for="sortSel">ترتيب:</label><select id="sortSel" aria-label="ترتيب النتائج"><option value="default">الافتراضي</option><option value="name-asc">الاسم (أ-ي)</option><option value="name-desc">الاسم (ي-أ)</option><option value="most-opened">الأكثر فتحاً</option></select><button id="randBtn" class="randbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.6" fill="currentColor" stroke="none"/></svg> لعبة عشوائية</button></div>
-</div>
-<div id="tagBar"><span id="tagBarText"></span><button id="tagClear" type="button">✕ إلغاء</button></div>
-<section id="recentBox" hidden><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> فتحتها قريباً</h2><div id="recentRow"></div></section>
-<p id="resCount" aria-live="polite"></p>
-<main class="grid" id="grid">
-<article class="card" data-group="apps" data-repo="daily-muslim-app" data-glyph="habit" data-cat="deen" data-icon="icons/icon-512.png" data-new="1" data-search="يومي المسلم daily-muslim-app عادات / حياة يومية مسبحة وأذكار الصباح والمساء ومواعيد الصلاة، ويشتغل بدون نت.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>يومي المسلم</h3>
-  <p class="cat">عادات / حياة يومية</p>
-  <p class="repo" dir="ltr">daily-muslim-app</p>
-  <p class="desc">مسبحة وأذكار الصباح والمساء ومواعيد الصلاة، ويشتغل بدون نت.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/daily-muslim-app/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="hikayat-series" data-glyph="learn" data-cat="edu" data-icon="favicon.svg" data-new="1" data-search="حكايات من الأرشيف — حكايات حقيقية من تاريخ مصر hikayat-series تاريخ / قصص حكايات حقيقية من تاريخ مصر بالمصري، حلقة جديدة كل يوم ٩ مساءً.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حكايات من الأرشيف — حكايات حقيقية من تاريخ مصر</h3>
-  <p class="cat">تاريخ / قصص</p>
-  <p class="repo" dir="ltr">hikayat-series</p>
-  <p class="desc">حكايات حقيقية من تاريخ مصر بالمصري، حلقة جديدة كل يوم ٩ مساءً.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/hikayat-series/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="arabic-explainer-studio" data-glyph="learn" data-cat="prod" data-icon="icon-512.png" data-new="1" data-search="استوديو الشرح بالعربي arabic-explainer-studio استوديو / صانع محتوى حوّل أي موضوع لسيناريو مشاهد شرح بمعاينة وتعليق صوتي عربي.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>استوديو الشرح بالعربي</h3>
-  <p class="cat">استوديو / صانع محتوى</p>
-  <p class="repo" dir="ltr">arabic-explainer-studio</p>
-  <p class="desc">حوّل أي موضوع لسيناريو مشاهد شرح بمعاينة وتعليق صوتي عربي.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/arabic-explainer-studio/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="arena-online-v2" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-new="1" data-search="ساحة الأبطال v2 arena-online-v2 لعبة متصفح 2D / تفاعلية نسخة تانية من ساحة الأبطال: معارك أونلاين جماعية بالعربي.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ساحة الأبطال v2</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">arena-online-v2</p>
-  <p class="desc">نسخة تانية من ساحة الأبطال: معارك أونلاين جماعية بالعربي.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/arena-online-v2/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="tools" data-repo="shop-toolkit-ar" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-new="1" data-search="أداة المحل shop-toolkit-ar أداة إنتاجية / خدمة عربية طلبات واتساب وكتالوج منتجات وتقارير مبيعات للمحل الصغير.">
-  <div class="card-top"><span class="chip tools">أدوات</span><span class="new-badge">جديد</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>أداة المحل</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">shop-toolkit-ar</p>
-  <p class="desc">طلبات واتساب وكتالوج منتجات وتقارير مبيعات للمحل الصغير.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/shop-toolkit-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="aadati-pro" data-glyph="habit" data-cat="prod" data-icon="icons/icon-512.png" data-search="عاداتي — عاداتك، مستوياتك، وأوسمتك aadati-pro عادات / حياة يومية تتبّع عاداتك اليومية: مستويات وأوسمة وسلاسل أيام وتحديات مع أصحابك.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>عاداتي — عاداتك، مستوياتك، وأوسمتك</h3>
-  <p class="cat">عادات / حياة يومية</p>
-  <p class="repo" dir="ltr">aadati-pro</p>
-  <p class="desc">تتبّع عاداتك اليومية: مستويات وأوسمة وسلاسل أيام وتحديات مع أصحابك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/aadati-pro/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="arabic-snake-game" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="لعبة الثعبان arabic-snake-game لعبة متصفح 2D / تفاعلية لعبة الثعبان الكلاسيكية بالعربي، تتحكم بالسحب أو الأسهم والسرعة بتزيد.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>لعبة الثعبان</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">arabic-snake-game</p>
-  <p class="desc">لعبة الثعبان الكلاسيكية بالعربي، تتحكم بالسحب أو الأسهم والسرعة بتزيد.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/arabic-snake-game/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="masareefy" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-search="مصاريفي — متتبع المصاريف والميزانية masareefy أداة إنتاجية / خدمة عربية متتبع مصاريف وميزانية بالجنيه المصري، ويشتغل بدون إنترنت.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>مصاريفي — متتبع المصاريف والميزانية</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">masareefy</p>
-  <p class="desc">متتبع مصاريف وميزانية بالجنيه المصري، ويشتغل بدون إنترنت.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/masareefy/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="harb-el-cards" data-glyph="cards" data-cat="games" data-icon="icon-512.png" data-search="حرب البطاقات — لعبة بطاقات روغ‑لايك عربية harb-el-cards لعبة متصفح 2D / تفاعلية لعبة بطاقات روغ-لايك عربية: مجموعات قابلة للبناء وآثار وأعداء وزعماء.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حرب البطاقات — لعبة بطاقات روغ‑لايك عربية</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">harb-el-cards</p>
-  <p class="desc">لعبة بطاقات روغ-لايك عربية: مجموعات قابلة للبناء وآثار وأعداء وزعماء.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/harb-el-cards/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="hafez-cards" data-glyph="learn" data-cat="edu" data-icon="icon-512.png" data-search="حافظ — احفظ الإنجليزي كل يوم hafez-cards تعليم / كلمات / قصص بطاقات عربي وإنجليزي بمراجعة متباعدة وألعاب وإحصائيات، وبدون نت.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حافظ — احفظ الإنجليزي كل يوم</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">hafez-cards</p>
-  <p class="desc">بطاقات عربي وإنجليزي بمراجعة متباعدة وألعاب وإحصائيات، وبدون نت.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/hafez-cards/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="ikhtar-moghamartak-ar" data-glyph="quiz" data-cat="fun" data-icon="icon-512.png" data-search="اختار مغامرتك | قصص تفاعلية عربية ikhtar-moghamartak-ar تعليم / كلمات / قصص قصص تفاعلية بالفصحى بنهايات متشعبة، وتقدر تكتب قصتك وتشاركها.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>اختار مغامرتك | قصص تفاعلية عربية</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">ikhtar-moghamartak-ar</p>
-  <p class="desc">قصص تفاعلية بالفصحى بنهايات متشعبة، وتقدر تكتب قصتك وتشاركها.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/ikhtar-moghamartak-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="iqaa-game" data-glyph="audio" data-cat="games" data-icon="icons/icon-512.png" data-search="إيقاع | لعبة الإيقاع العربية iqaa-game لعبة متصفح 2D / تفاعلية لعبة إيقاع عربية: اضغط على النغمات في وقتها واصنع إيقاعك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>إيقاع | لعبة الإيقاع العربية</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">iqaa-game</p>
-  <p class="desc">لعبة إيقاع عربية: اضغط على النغمات في وقتها واصنع إيقاعك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/iqaa-game/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="marsama-ar" data-glyph="image" data-cat="tools" data-icon="icons/icon-512.png" data-search="مرسمة — استوديو رسم البكسل marsama-ar استوديو / صانع محتوى استوديو رسم بكسل آرت في المتصفح: طبقات وفريمات وتصدير GIF.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>مرسمة — استوديو رسم البكسل</h3>
-  <p class="cat">استوديو / صانع محتوى</p>
-  <p class="repo" dir="ltr">marsama-ar</p>
-  <p class="desc">استوديو رسم بكسل آرت في المتصفح: طبقات وفريمات وتصدير GIF.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/marsama-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="kalemat-alyoum-ar" data-glyph="learn" data-cat="edu" data-icon="icon-512.png" data-search="كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم kalemat-alyoum-ar تعليم / كلمات / قصص ألعاب كلمات عربية جديدة كل يوم مع سلسلة أيام وأرشيف.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">kalemat-alyoum-ar</p>
-  <p class="desc">ألعاب كلمات عربية جديدة كل يوم مع سلسلة أيام وأرشيف.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/kalemat-alyoum-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="tahaddi-almalumat" data-glyph="quiz" data-cat="edu" data-icon="icon-512.png" data-search="تحدي المعلومات tahaddi-almalumat تعليم / كلمات / قصص أسئلة وأجوبة عربية: تحدي يومي وماراثون وتحدي أصحاب برابط.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>تحدي المعلومات</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">tahaddi-almalumat</p>
-  <p class="desc">أسئلة وأجوبة عربية: تحدي يومي وماراثون وتحدي أصحاب برابط.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/tahaddi-almalumat/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="typing-race-ar" data-glyph="learn" data-cat="edu" data-icon="icon-512.png" data-search="سباق الكتابة — تعلّم الطباعة العربية بالسرعة typing-race-ar تعليم / كلمات / قصص تعلّم الطباعة العربية: دروس متدرجة وتحدٍ يومي وأشباح تتسابق معك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>سباق الكتابة — تعلّم الطباعة العربية بالسرعة</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">typing-race-ar</p>
-  <p class="desc">تعلّم الطباعة العربية: دروس متدرجة وتحدٍ يومي وأشباح تتسابق معك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/typing-race-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="tools" data-repo="js-playground-ar" data-glyph="tool" data-cat="tools" data-icon="icon.svg" data-search="ملعب الجافاسكربت js-playground-ar لعبة 3D اكتب كود جافاسكريبت وشغّله في المتصفح، بأمثلة جاهزة ومشاركة.">
-  <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ملعب الجافاسكربت</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">js-playground-ar</p>
-  <p class="desc">اكتب كود جافاسكريبت وشغّله في المتصفح، بأمثلة جاهزة ومشاركة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/js-playground-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="living-city-3d" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="المدينة الحية — مدينة 3D تنبض بالحياة living-city-3d لعبة 3D مدينة 3D بتبنيها بنفسك: بيوت ومحلات وأبراج ومدارس ومستشفيات.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>المدينة الحية — مدينة 3D تنبض بالحياة</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">living-city-3d</p>
-  <p class="desc">مدينة 3D بتبنيها بنفسك: بيوت ومحلات وأبراج ومدارس ومستشفيات.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/living-city-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="castle-guard-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="حارس القلعة 3D — النسخة الأسطورية castle-guard-3d لعبة 3D دافع عن القلعة 3D: 8 مراحل و9 أبراج وبطل فارس.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حارس القلعة 3D — النسخة الأسطورية</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">castle-guard-3d</p>
-  <p class="desc">دافع عن القلعة 3D: 8 مراحل و9 أبراج وبطل فارس.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/castle-guard-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="tasbeeh-app-ar" data-glyph="habit" data-cat="deen" data-icon="icon-512.png" data-search="المسبحة tasbeeh-app-ar عادات / حياة يومية مسبحة إلكترونية تحفظ العدّ، مع أذكار ومواعيد صلاة وأذان.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>المسبحة</h3>
-  <p class="cat">عادات / حياة يومية</p>
-  <p class="repo" dir="ltr">tasbeeh-app-ar</p>
-  <p class="desc">مسبحة إلكترونية تحفظ العدّ، مع أذكار ومواعيد صلاة وأذان.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/tasbeeh-app-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="skeleton-battle-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="معركة الهياكل - الملحمة skeleton-battle-3d لعبة 3D معركة هياكل 3D: اقضي على موجات الأعداء وزعماء الملحمة.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>معركة الهياكل - الملحمة</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">skeleton-battle-3d</p>
-  <p class="desc">معركة هياكل 3D: اقضي على موجات الأعداء وزعماء الملحمة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/skeleton-battle-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="galaxy-runner-3d" data-glyph="racing" data-cat="games" data-icon="icon.svg" data-search="عدّاء المجرة: حرب الخلية 2 galaxy-runner-3d لعبة 3D لعبة فضاء 3D: اعبر 5 عوالم واهزم حارس كل عالم وطوّر سفينتك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>عدّاء المجرة: حرب الخلية 2</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">galaxy-runner-3d</p>
-  <p class="desc">لعبة فضاء 3D: اعبر 5 عوالم واهزم حارس كل عالم وطوّر سفينتك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/galaxy-runner-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="econ-world-sim" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="اقتصاد حي | محاكي عالم الأسواق econ-world-sim لعبة متصفح 2D / تفاعلية محاكي اقتصاد في المتصفح: محفظة وسوق وشركة وبنك وأخبار.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>اقتصاد حي | محاكي عالم الأسواق</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">econ-world-sim</p>
-  <p class="desc">محاكي اقتصاد في المتصفح: محفظة وسوق وشركة وبنك وأخبار.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/econ-world-sim/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="sotouh-game" data-glyph="racing" data-cat="games" data-icon="icon-512.png" data-search="سطوح — جري على أسطح القاهرة sotouh-game لعبة 3D اجري على أسطح القاهرة واجمع الذهب وابعد عن الفجوات.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>سطوح — جري على أسطح القاهرة</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">sotouh-game</p>
-  <p class="desc">اجري على أسطح القاهرة، اجمع الذهب، وابعد عن الفجوات. كل جولة بتحاول تكسر رقمك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/sotouh-game/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="foul-man-ar" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-search="فول مان foul-man-ar لعبة متصفح 2D خناقات شوارع مصرية مراحل وجويستيك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>فول مان · خناقات شوارع مصرية</h3>
-  <p class="cat">لعبة متصفح 2D</p>
-  <p class="repo" dir="ltr">foul-man-ar</p>
-  <p class="desc">اضرب في الشارع المصري، اتنقل بين المراحل، والعب بجويستيك على الموبايل.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/foul-man-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="balcony-war-ar" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-search="حرب البلكونات BALCONY WAR balcony-war-ar لعبة متصفح 2D دافع عن بلكونك بالطماطم والبيض.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حرب البلكونات — BALCONY WAR</h3>
-  <p class="cat">لعبة متصفح 2D</p>
-  <p class="repo" dir="ltr">balcony-war-ar</p>
-  <p class="desc">دافع عن بلكونك: اسحب وصوّب وارمِ الطماطم والبيض على اللي قصادك في البلكون التاني.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/balcony-war-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="crazy-cairo-3d" data-glyph="racing" data-cat="games" data-icon="icon-512.png" data-search="كريزي كايرو crazy-cairo-3d لعبة 3D تاكسي وسط البلد توصيل ركاب.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>كريزي كايرو — تاكسي وسط البلد</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">crazy-cairo-3d</p>
-  <p class="desc">سوق تاكسي في شوارع القاهرة، وصّل الركاب في الوقت، واجمع الفلوس.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/crazy-cairo-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="king-of-the-river-3d" data-glyph="racing" data-cat="games" data-icon="icon-512.png" data-search="ملك النهر king-of-the-river-3d لعبة 3D طيران فوق النيل موجات وتطوير سلاح.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ملك النهر — طيران فوق النيل</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">king-of-the-river-3d</p>
-  <p class="desc">طير فوق النيل، اجمع النقاط، وطوّر سلاحك بين الموجات.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/king-of-the-river-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="alamna-virtual-world" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="عالمنا | عالم افتراضي اجتماعي alamna-virtual-world لعبة 3D عالم افتراضي اجتماعي أونلاين تقابل فيه ناس وتلف فيه براحتك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>عالمنا | عالم افتراضي اجتماعي</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">alamna-virtual-world</p>
-  <p class="desc">عالم افتراضي اجتماعي أونلاين تقابل فيه ناس وتلف فيه براحتك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/alamna-virtual-world/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-
-<article class="card" data-group="games" data-repo="arena-online" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="ساحة الأبطال | لعبة أونلاين جماعية arena-online لعبة متصفح 2D / تفاعلية ساحة أبطال أونلاين جماعية تلعبها مع أصحابك من المتصفح.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ساحة الأبطال | لعبة أونلاين جماعية</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">arena-online</p>
-  <p class="desc">ساحة أبطال أونلاين جماعية تلعبها مع أصحابك من المتصفح.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/arena-online/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="video-studio-ar" data-glyph="video" data-cat="prod" data-icon="icon.svg" data-search="استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك video-studio-ar استوديو / صانع محتوى مونتاج وترجمة تلقائية للفيديو على جهازك، من غير رفع ولا حساب.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك</h3>
-  <p class="cat">استوديو / صانع محتوى</p>
-  <p class="repo" dir="ltr">video-studio-ar</p>
-  <p class="desc">مونتاج وترجمة تلقائية للفيديو على جهازك، من غير رفع ولا حساب.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/video-studio-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="tools" data-repo="game-maker-ar" data-glyph="tool" data-cat="tools" data-icon="icon.svg" data-search="صانع الألعاب - اصنع لعبتك بالسحب والإفلات game-maker-ar لعبة 3D اعمل لعبتك بالسحب والإفلات، جرّبها وشاركها، ومحفوظة في ألعابي.">
-  <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>صانع الألعاب - اصنع لعبتك بالسحب والإفلات</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">game-maker-ar</p>
-  <p class="desc">اعمل لعبتك بالسحب والإفلات، جرّبها وشاركها، ومحفوظة في ألعابي.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/game-maker-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="tools" data-repo="game-engine-3d-ar" data-glyph="tool" data-cat="tools" data-icon="icon.svg" data-search="محرك ألعاب 3D في المتصفح game-engine-3d-ar لعبة 3D محرر ألعاب 3D في المتصفح بقوالب وحفظ وتصدير JSON.">
-  <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>محرك ألعاب 3D في المتصفح</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">game-engine-3d-ar</p>
-  <p class="desc">محرر ألعاب 3D في المتصفح بقوالب وحفظ وتصدير JSON.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/game-engine-3d-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="tools" data-repo="phone-organizer" data-glyph="tool" data-cat="tools" data-search="phone-organizer phone-organizer أداة نظام / Termux رتّب ملفات موبايلك من Termux: معاينة قبل التنفيذ وتراجع، ومبيمسحش حاجة.">
-  <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>phone-organizer</h3>
-  <p class="cat">أداة نظام / Termux</p>
-  <p class="repo" dir="ltr">phone-organizer</p>
-  <p class="desc">رتّب ملفات موبايلك من Termux: معاينة قبل التنفيذ وتراجع، ومبيمسحش حاجة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/phone-organizer/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="taarafni" data-glyph="quiz" data-cat="fun" data-icon="icon.svg" data-search="تعرفني قد إيه؟ | اختبر أصحابك taarafni تعليم / كلمات / قصص اعمل اختبار 10 أسئلة عن نفسك، ابعته لأصحابك، وشوف مين يعرفك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>تعرفني قد إيه؟ | اختبر أصحابك</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">taarafni</p>
-  <p class="desc">اعمل اختبار 10 أسئلة عن نفسك، ابعته لأصحابك، وشوف مين يعرفك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/taarafni/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="tools" data-repo="ai-image-bot" data-glyph="image" data-cat="ai" data-icon="icon.svg" data-search="بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي ai-image-bot ذكاء اصطناعي / بوت بوت صور بالذكاء الاصطناعي: اعمل أو عدّل صورة من المتصفح أو من تيليجرام.">
-  <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي</h3>
-  <p class="cat">ذكاء اصطناعي / بوت</p>
-  <p class="repo" dir="ltr">ai-image-bot</p>
-  <p class="desc">بوت صور بالذكاء الاصطناعي: اعمل أو عدّل صورة من المتصفح أو من تيليجرام.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/ai-image-bot/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="ghost-yourself-game" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-search="شبح نفسك ghost-yourself-game لعبة متصفح 2D / تفاعلية كل جولة بتتحول لشبح بيطاردك في اللي بعدها.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>شبح نفسك</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">ghost-yourself-game</p>
-  <p class="desc">كل جولة بتتحول لشبح بيطاردك في اللي بعدها.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/ghost-yourself-game/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="speech-to-text" data-glyph="audio" data-cat="ai" data-icon="icon-512.png" data-search="كلامي نص — تحويل الكلام والريكورد لكتابة speech-to-text أداة إنتاجية / خدمة عربية حوّل كلامك أو أي ريكورد لنص عربي، مجاني وسريع.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>كلامي نص — تحويل الكلام والريكورد لكتابة</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">speech-to-text</p>
-  <p class="desc">حوّل كلامك أو أي ريكورد لنص عربي، مجاني وسريع.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/speech-to-text/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="shahada" data-glyph="gift" data-cat="fun" data-icon="icon.svg" data-search="شهادة تقدير ظريفة | اعمل شهادة لصاحبك shahada أداة إنتاجية / خدمة عربية اعمل شهادة تقدير ظريفة باسم صاحبك وابعتها صورة على واتساب.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>شهادة تقدير ظريفة | اعمل شهادة لصاحبك</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">shahada</p>
-  <p class="desc">اعمل شهادة تقدير ظريفة باسم صاحبك وابعتها صورة على واتساب.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/shahada/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="masrofy-app" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-search="مصروفي - متتبع المصاريف masrofy-app أداة إنتاجية / خدمة عربية سجّل مصاريفك ودخلك وحدد أهداف توفير، مجاني وبدون نت. نسخة مدموجة في مصاريفي">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>مصروفي - متتبع المصاريف</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">masrofy-app</p>
-  <p class="desc">سجّل مصاريفك ودخلك وحدد أهداف توفير، مجاني وبدون نت.</p>
-  <p class="merged-note">نسخة مدموجة في مصاريفي</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/masrofy-app/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="pharaoh-world-3d" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد pharaoh-world-3d لعبة 3D عالم مفتوح 3D بيتولد وانت ماشي: جبال ومدن وكهوف ومخلوقات.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">pharaoh-world-3d</p>
-  <p class="desc">عالم مفتوح 3D بيتولد وانت ماشي: جبال ومدن وكهوف ومخلوقات.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-world-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="bill-split-ar" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-search="قسّم الحساب bill-split-ar أداة إنتاجية / خدمة عربية قسّم حساب الخروجة على الأصحاب مع الخدمة والضريبة. نسخة مدموجة في قسّمها">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>قسّم الحساب</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">bill-split-ar</p>
-  <p class="desc">قسّم حساب الخروجة على الأصحاب مع الخدمة والضريبة.</p>
-  <p class="merged-note">نسخة مدموجة في قسّمها</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/bill-split-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="tools" data-repo="Survey" data-glyph="text" data-cat="prod" data-icon="icon.svg" data-search="أداة تقارير الجودة (مع تحليلات) Survey أداة إنتاجية / خدمة عربية نفس أداة التقارير بزيادة: تبويب تحليلات وإدارة مدخلات، وتشتغل من المتصفح على طول.">
-  <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>  <h3>أداة تقارير الجودة (مع تحليلات)</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">Survey</p>
-  <p class="desc">نفس أداة التقارير بزيادة: تبويب تحليلات وإدارة مدخلات، وتشتغل من المتصفح على طول.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/Survey/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="whatsapp-chat-viewer" data-glyph="chat" data-cat="tools" data-icon="icon.svg" data-search="عارض شات واتساب whatsapp-chat-viewer أداة إنتاجية / خدمة عربية ارفع تصدير المحادثة وشوفها بشكلها الأصلي، وفيه شات تجريبي تجرب عليه.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>عارض شات واتساب</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">whatsapp-chat-viewer</p>
-  <p class="desc">ارفع تصدير المحادثة وشوفها بشكلها الأصلي، وفيه شات تجريبي تجرب عليه.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/whatsapp-chat-viewer/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article><article class="card" data-group="games" data-repo="cinema-studio-3d" data-glyph="video" data-cat="fun" data-icon="icon.svg" data-search="استوديو السينما ٣D — اصنع فيلمك القصير cinema-studio-3d لعبة 3D اعمل فيلم قصير 3D في المتصفح بمشاهد جاهزة، وصدّره وشاركه.">  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>  <h3>استوديو السينما ٣D — اصنع فيلمك القصير</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">cinema-studio-3d</p>  <p class="desc">اعمل فيلم قصير 3D في المتصفح بمشاهد جاهزة، وصدّره وشاركه.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/cinema-studio-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="nile-civilization-ar" data-glyph="world" data-cat="games" data-icon="icon.svg" data-search="حضارة النيل - من قرية إلى إمبراطورية nile-civilization-ar لعبة متصفح 2D / تفاعلية ابنِ حضارة من قرية لإمبراطورية، وتقدمك بيتحفظ تلقائياً.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حضارة النيل - من قرية إلى إمبراطورية</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">nile-civilization-ar</p>
-  <p class="desc">ابنِ حضارة من قرية لإمبراطورية، وتقدمك بيتحفظ تلقائياً.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/nile-civilization-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="rule-flip-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="القانون اتغير | لعبة البقاء rule-flip-ar لعبة متصفح 2D / تفاعلية لعبة بقاء، والقوانين بتتغير كل كام ثانية.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>القانون اتغير | لعبة البقاء</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">rule-flip-ar</p>
-  <p class="desc">لعبة بقاء، والقوانين بتتغير كل كام ثانية.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/rule-flip-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-
-<article class="card" data-group="apps" data-repo="face-studio-ar" data-glyph="image" data-cat="ai" data-icon="icon.svg" data-search="استوديو الوجوه والفيديو face-studio-ar استوديو / صانع محتوى بدّل الوجوه واشتغل على الفيديو من موبايلك، والصور مش بتترفع لأي مكان.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>استوديو الوجوه والفيديو</h3>
-  <p class="cat">استوديو / صانع محتوى</p>
-  <p class="repo" dir="ltr">face-studio-ar</p>
-  <p class="desc">بدّل الوجوه واشتغل على الفيديو من موبايلك، والصور مش بتترفع لأي مكان.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/face-studio-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="sand-sword-rpg" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="سيف الرمال | لعبة أدوار عربية sand-sword-rpg لعبة متصفح 2D / تفاعلية لعبة أدوار عربية: خريطة ومهام ومهارات وحقيبة، وتقدر تثبتها.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>سيف الرمال | لعبة أدوار عربية</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">sand-sword-rpg</p>
-  <p class="desc">لعبة أدوار عربية: خريطة ومهام ومهارات وحقيبة، وتقدر تثبتها.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/sand-sword-rpg/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="Love-game" data-glyph="cards" data-cat="fun" data-icon="icon.svg" data-search="لعبة الحب أونلاين 💞 Love-game لعبة متصفح 2D / تفاعلية لعبة لاتنين: غرفة خاصة بكود، أسئلة وتحديات، وكارت نتيجة تشاركوه.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>لعبة الحب أونلاين 💞</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">Love-game</p>
-  <p class="desc">لعبة لاتنين: غرفة خاصة بكود، أسئلة وتحديات، وكارت نتيجة تشاركوه.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/Love-game/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="echo-loop-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="صدى الزمن | لغز الحلقة الزمنية echo-loop-ar لعبة متصفح 2D / تفاعلية لغز الحلقة الزمنية: كل محاولة بتفتح طريق جديد.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>صدى الزمن | لغز الحلقة الزمنية</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">echo-loop-ar</p>
-  <p class="desc">لغز الحلقة الزمنية: كل محاولة بتفتح طريق جديد.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/echo-loop-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="typing-test-ar" data-glyph="learn" data-cat="edu" data-icon="icon.svg" data-search="سرعتك بالعربي | اختبار سرعة الكتابة typing-test-ar تعليم / كلمات / قصص اختبر سرعتك في الكتابة بالعربي: كلمات في الدقيقة ودقة وخريطة أخطاء.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>سرعتك بالعربي | اختبار سرعة الكتابة</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">typing-test-ar</p>
-  <p class="desc">اختبر سرعتك في الكتابة بالعربي: كلمات في الدقيقة ودقة وخريطة أخطاء.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/typing-test-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="pharaoh-curse-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="لعنة الفرعون | Pharaoh&#x27;s Curse 3D pharaoh-curse-3d لعبة 3D ادخل المقبرة 3D واجمع الذهب واهرب من اللعنة لحد الفجر.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>لعنة الفرعون | Pharaoh&#x27;s Curse 3D</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">pharaoh-curse-3d</p>
-  <p class="desc">ادخل المقبرة 3D واجمع الذهب واهرب من اللعنة لحد الفجر.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-curse-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="mind-arena-ar" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="ساحة العقل | لعبة استراتيجية بخصم بيتعلم mind-arena-ar لعبة متصفح 2D / تفاعلية لعبة استراتيجية ضد خصم بيتعلم أسلوبك، وتتحدى صاحبك برابط.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ساحة العقل | لعبة استراتيجية بخصم بيتعلم</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">mind-arena-ar</p>
-  <p class="desc">لعبة استراتيجية ضد خصم بيتعلم أسلوبك، وتتحدى صاحبك برابط.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/mind-arena-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="neon-storm-3d" data-glyph="racing" data-cat="games" data-icon="icon.svg" data-search="عاصفة النيون - Neon Storm 3D neon-storm-3d لعبة 3D لعبة فضاء 3D: سفينتك بتضرب أقرب عدو تلقائياً، وزعيم كل 5 مراحل.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>عاصفة النيون - Neon Storm 3D</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">neon-storm-3d</p>
-  <p class="desc">لعبة فضاء 3D: سفينتك بتضرب أقرب عدو تلقائياً، وزعيم كل 5 مراحل.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/neon-storm-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="meme-studio-ar" data-glyph="image" data-cat="fun" data-icon="icon-512.png" data-search="استوديو الميمز | ميمز وبوستات بالعربي meme-studio-ar استوديو / صانع محتوى اعمل ميمز وبوستات عربية: ارفع صورتك واكتب نصك وحمّل أو شارك.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>استوديو الميمز | ميمز وبوستات بالعربي</h3>
-  <p class="cat">استوديو / صانع محتوى</p>
-  <p class="repo" dir="ltr">meme-studio-ar</p>
-  <p class="desc">اعمل ميمز وبوستات عربية: ارفع صورتك واكتب نصك وحمّل أو شارك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/meme-studio-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="gam3eya" data-glyph="money" data-cat="money" data-icon="icon-512.png" data-search="جمعيتي - دفتر الجمعية الذكي gam3eya أداة إنتاجية / خدمة عربية دفتر الجمعية: القرعة ودور كل واحد ومين دفع، وابعت الكشف على واتساب.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>جمعيتي - دفتر الجمعية الذكي</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">gam3eya</p>
-  <p class="desc">دفتر الجمعية: القرعة ودور كل واحد ومين دفع، وابعت الكشف على واتساب.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/gam3eya/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="desert-deck-ar" data-glyph="cards" data-cat="games" data-icon="icon.svg" data-search="كروت الصحرا | Desert Deck desert-deck-ar لعبة متصفح 2D / تفاعلية لعبة كروت روغ-لايك عربية: ابنِ مجموعتك وكمّل في الصحرا.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>كروت الصحرا | Desert Deck</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">desert-deck-ar</p>
-  <p class="desc">لعبة كروت روغ-لايك عربية: ابنِ مجموعتك وكمّل في الصحرا.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/desert-deck-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="time-loop-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="حلقة الزمن | Time Loop time-loop-ar لعبة متصفح 2D / تفاعلية لغز الحلقة الزمنية: رتّب خطواتك صح قبل ما الوقت يخلص.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حلقة الزمن | Time Loop</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">time-loop-ar</p>
-  <p class="desc">لغز الحلقة الزمنية: رتّب خطواتك صح قبل ما الوقت يخلص.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/time-loop-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="space-guard-3d" data-glyph="action" data-cat="games" data-icon="icons/icon-512.png" data-search="حارس الفضاء space-guard-3d لعبة 3D حارس الفضاء 3D: سفينتك بتضرب الأعداء تلقائياً، 10 موجات.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حارس الفضاء</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">space-guard-3d</p>
-  <p class="desc">حارس الفضاء 3D: سفينتك بتضرب الأعداء تلقائياً، 10 موجات.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/space-guard-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="zombie-siege-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="حصار الزومبي 3D - Zombie Siege zombie-siege-3d لعبة 3D لعبة زومبي 3D: جندي واحد ضد موجات الزومبي في المتصفح.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حصار الزومبي 3D - Zombie Siege</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">zombie-siege-3d</p>
-  <p class="desc">لعبة زومبي 3D: جندي واحد ضد موجات الزومبي في المتصفح.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/zombie-siege-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="countdown-ar" data-glyph="calendar" data-cat="prod" data-icon="icon.svg" data-search="فاضل إيه؟ | عدّاد المناسبات countdown-ar أداة إنتاجية / خدمة عربية عدّاد تنازلي لأي مناسبة (فرح، سفر، امتحان) مع لينك تشاركه.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>فاضل إيه؟ | عدّاد المناسبات</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">countdown-ar</p>
-  <p class="desc">عدّاد تنازلي لأي مناسبة (فرح، سفر، امتحان) مع لينك تشاركه.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/countdown-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="tank-war-3d" data-glyph="action" data-cat="games" data-icon="icons/icon-512.png" data-search="حرب الدبابات tank-war-3d لعبة 3D لعبة دبابات 3D: تحرك وصوّب بالعصا، موجات وألغاز.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>حرب الدبابات</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">tank-war-3d</p>
-  <p class="desc">لعبة دبابات 3D: تحرك وصوّب بالعصا، موجات وألغاز.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/tank-war-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="speed-reader-ar" data-glyph="learn" data-cat="edu" data-icon="icons/icon-512.png" data-search="قارئ سريع | تدرب على القراءة السريعة بالعربي speed-reader-ar تعليم / كلمات / قصص تدرّب على القراءة السريعة بالعربي كلمة كلمة بسرعة تتحكم فيها.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>قارئ سريع | تدرب على القراءة السريعة بالعربي</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">speed-reader-ar</p>
-  <p class="desc">تدرّب على القراءة السريعة بالعربي كلمة كلمة بسرعة تتحكم فيها.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/speed-reader-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="seefy-cv" data-glyph="cv" data-cat="prod" data-icon="icon.svg" data-search="سيفي - اعمل سيرتك الذاتية في دقايق seefy-cv أداة إنتاجية / خدمة عربية اعمل سيرتك الذاتية بالعربي أو الإنجليزي في دقايق، 4 قوالب وPDF.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>سيفي - اعمل سيرتك الذاتية في دقايق</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">seefy-cv</p>
-  <p class="desc">اعمل سيرتك الذاتية بالعربي أو الإنجليزي في دقايق، 4 قوالب وPDF.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/seefy-cv/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="orbit-hopper-ar" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-search="قفّاز المدارات orbit-hopper-ar لعبة متصفح 2D / تفاعلية انطلق بين الكواكب والجاذبية بتمسكك، والفراغ الأحمر بيجري وراك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>قفّاز المدارات</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">orbit-hopper-ar</p>
-  <p class="desc">انطلق بين الكواكب والجاذبية بتمسكك، والفراغ الأحمر بيجري وراك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/orbit-hopper-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="weather-app-ar" data-glyph="world" data-cat="other" data-icon="icon.svg" data-search="طقسي - توقعات الطقس weather-app-ar أداة إنتاجية / خدمة عربية توقعات الطقس بالعربي: 7 أيام وحرارة ورطوبة ورياح وجودة هواء.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>طقسي - توقعات الطقس</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">weather-app-ar</p>
-  <p class="desc">توقعات الطقس بالعربي: 7 أيام وحرارة ورطوبة ورياح وجودة هواء.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/weather-app-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="habits-tracker-app" data-glyph="habit" data-cat="prod" data-icon="icon.svg" data-search="عاداتي - متتبع العادات habits-tracker-app عادات / حياة يومية تتبّع العادات وسلاسل الأيام والإنجازات، مع نسخة احتياطية واسترجاع.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>عاداتي - متتبع العادات</h3>
-  <p class="cat">عادات / حياة يومية</p>
-  <p class="repo" dir="ltr">habits-tracker-app</p>
-  <p class="desc">تتبّع العادات وسلاسل الأيام والإنجازات، مع نسخة احتياطية واسترجاع.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/habits-tracker-app/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="focus-timer-app" data-glyph="calendar" data-cat="prod" data-icon="icon.svg" data-search="تركيز - مؤقت بومودورو focus-timer-app أداة إنتاجية / خدمة عربية مؤقت بومودورو بالعربي: جلسات تركيز واستراحة وهدف يومي وسلسلة أيام.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>تركيز - مؤقت بومودورو</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">focus-timer-app</p>
-  <p class="desc">مؤقت بومودورو بالعربي: جلسات تركيز واستراحة وهدف يومي وسلسلة أيام.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/focus-timer-app/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="kartak-cards" data-glyph="gift" data-cat="fun" data-icon="icon.svg" data-search="كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية kartak-cards أداة إنتاجية / خدمة عربية كارت دعوة أو تهنئة في دقايق، من عيد ميلاد لفرح لرمضان.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">kartak-cards</p>
-  <p class="desc">كارت دعوة أو تهنئة في دقايق، من عيد ميلاد لفرح لرمضان.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/kartak-cards/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="knight-arena-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="ساحة الفارس knight-arena-3d لعبة 3D لعبة فارس 3D: اقضي على الموجات، اهزم التنين، واختار تطويراتك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ساحة الفارس</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">knight-arena-3d</p>
-  <p class="desc">لعبة فارس 3D: اقضي على الموجات، اهزم التنين، واختار تطويراتك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/knight-arena-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="karti-card" data-glyph="cv" data-cat="prod" data-icon="icon.svg" data-search="كارتي - كارت أعمالك الرقمي على واتساب karti-card أداة إنتاجية / خدمة عربية كارت أعمال رقمي بلينك واحد: واتساب واتصال وسوشيال وخدماتك.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>كارتي - كارت أعمالك الرقمي على واتساب</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">karti-card</p>
-  <p class="desc">كارت أعمال رقمي بلينك واحد: واتساب واتصال وسوشيال وخدماتك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/karti-card/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="pirate-battle-3d" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="معركة القراصنة pirate-battle-3d لعبة 3D معركة سفن قراصنة 3D في المتصفح، والمدافع بتضرب تلقائياً.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>معركة القراصنة</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">pirate-battle-3d</p>
-  <p class="desc">معركة سفن قراصنة 3D في المتصفح، والمدافع بتضرب تلقائياً.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/pirate-battle-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="highway-chase-3d" data-glyph="racing" data-cat="games" data-icon="icon.svg" data-search="مطاردة الطريق السريع highway-chase-3d لعبة 3D سباق 3D في المتصفح: اسحب للتوجيه، أطلق النار، وفعّل النيترو.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>مطاردة الطريق السريع</h3>
-  <p class="cat">لعبة 3D</p>
-  <p class="repo" dir="ltr">highway-chase-3d</p>
-  <p class="desc">سباق 3D في المتصفح: اسحب للتوجيه، أطلق النار، وفعّل النيترو.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/highway-chase-3d/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="shadow-dungeon-ar" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="زنزانة الظلال shadow-dungeon-ar لعبة متصفح 2D / تفاعلية انزل الزنزانة طابق طابق، ولو مت بتحتفظ بالذهب وتشتري قوة دايمة.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>زنزانة الظلال</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">shadow-dungeon-ar</p>
-  <p class="desc">انزل الزنزانة طابق طابق، ولو مت بتحتفظ بالذهب وتشتري قوة دايمة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/shadow-dungeon-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="watsdirect-ar" data-glyph="chat" data-cat="tools" data-icon="icon.svg" data-search="واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه watsdirect-ar أداة إنتاجية / خدمة عربية ابعت واتساب لأي رقم من غير ما تحفظه، ومعاه لينك جاهز للشغل.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">watsdirect-ar</p>
-  <p class="desc">ابعت واتساب لأي رقم من غير ما تحفظه، ومعاه لينك جاهز للشغل.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/watsdirect-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="laser-mirrors-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="ليزر المرايا laser-mirrors-ar لعبة متصفح 2D / تفاعلية لغز ليزر: وجّه الشعاع بالمرايا لحد ما تنوّر كل الأهداف.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ليزر المرايا</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">laser-mirrors-ar</p>
-  <p class="desc">لغز ليزر: وجّه الشعاع بالمرايا لحد ما تنوّر كل الأهداف.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/laser-mirrors-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="dawwarha-wheel" data-glyph="tool" data-cat="fun" data-icon="icon.svg" data-search="دوّرها - عجلة تختارلك وتحسم الخناقة dawwarha-wheel لعبة متصفح 2D / تفاعلية عجلة تحسم الخناقة: ناكل فين، نتفرج على إيه، مين يدفع.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>دوّرها - عجلة تختارلك وتحسم الخناقة</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">dawwarha-wheel</p>
-  <p class="desc">عجلة تحسم الخناقة: ناكل فين، نتفرج على إيه، مين يدفع.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/dawwarha-wheel/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="js-flashcards-ar" data-glyph="learn" data-cat="edu" data-icon="icon.svg" data-search="بطاقات جافاسكريبت js-flashcards-ar تعليم / كلمات / قصص بطاقات مراجعة للجافاسكريبت باختبار سريع وسلسلة أيام.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>بطاقات جافاسكريبت</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">js-flashcards-ar</p>
-  <p class="desc">بطاقات مراجعة للجافاسكريبت باختبار سريع وسلسلة أيام.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/js-flashcards-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="fatoorty-ar" data-glyph="money" data-cat="money" data-icon="icon.svg" data-search="فاتورتي - اعمل فاتورة أو عرض سعر PDF بالعربي fatoorty-ar أداة إنتاجية / خدمة عربية اعمل فاتورة أو عرض سعر بالعربي كـPDF، والإجمالي بالأرقام وبالحروف.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>فاتورتي - اعمل فاتورة أو عرض سعر PDF بالعربي</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">fatoorty-ar</p>
-  <p class="desc">اعمل فاتورة أو عرض سعر بالعربي كـPDF، والإجمالي بالأرقام وبالحروف.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/fatoorty-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="notes-app-ar" data-glyph="text" data-cat="prod" data-icon="icon-512.png" data-search="مذكرتي notes-app-ar أداة إنتاجية / خدمة عربية ملاحظات عربية في المتصفح بقوائم وتثبيت وتصدير، وتثبتها كتطبيق.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>مذكرتي</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">notes-app-ar</p>
-  <p class="desc">ملاحظات عربية في المتصفح بقوائم وتثبيت وتصدير، وتثبتها كتطبيق.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/notes-app-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="planet-merge-ar" data-glyph="puzzle" data-cat="games" data-icon="icon-512.png" data-search="دمج الكواكب planet-merge-ar لعبة متصفح 2D / تفاعلية دمج الكواكب: كوكبين زي بعض بيدمجوا في أكبر، وكل 1500 نقطة قنبلة.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>دمج الكواكب</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">planet-merge-ar</p>
-  <p class="desc">دمج الكواكب: كوكبين زي بعض بيدمجوا في أكبر، وكل 1500 نقطة قنبلة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/planet-merge-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="aqsatha-ar" data-glyph="money" data-cat="money" data-icon="icon.svg" data-search="قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية aqsatha-ar أداة إنتاجية / خدمة عربية احسب الفايدة الحقيقية قبل ما تقسط: كاش ولا قسط، والقسط الشهري وجدول السداد.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">aqsatha-ar</p>
-  <p class="desc">احسب الفايدة الحقيقية قبل ما تقسط: كاش ولا قسط، والقسط الشهري وجدول السداد.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/aqsatha-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="tahnea-cards" data-glyph="gift" data-cat="fun" data-icon="icons/icon-512.png" data-search="نسخة مدموجة في كارتك تهنئتي - كروت تهنئة باسم اللي بتحبه tahnea-cards أداة إنتاجية / خدمة عربية كارت تهنئة بالاسم في ثواني وابعته على واتساب.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>تهنئتي - كروت تهنئة باسم اللي بتحبه</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">tahnea-cards</p>
-  <p class="desc">كارت تهنئة بالاسم في ثواني وابعته على واتساب.</p>
-  <p class="merged-note">نسخة مدموجة في كارتك</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/tahnea-cards/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="pdfy-ar" data-glyph="text" data-cat="tools" data-icon="icon-512.png" data-search="صور لـ PDF - حوّل صورك لملف PDF واحد pdfy-ar أداة إنتاجية / خدمة عربية حوّل صورك لملف PDF واحد على جهازك، من غير رفع لأي مكان.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>صور لـ PDF - حوّل صورك لملف PDF واحد</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">pdfy-ar</p>
-  <p class="desc">حوّل صورك لملف PDF واحد على جهازك، من غير رفع لأي مكان.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/pdfy-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="zakhrafha-ar" data-glyph="text" data-cat="tools" data-icon="icon.svg" data-search="زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب zakhrafha-ar أداة إنتاجية / خدمة عربية زخرف اسمك أو نصك للبايو والواتساب وانسخه.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">zakhrafha-ar</p>
-  <p class="desc">زخرف اسمك أو نصك للبايو والواتساب وانسخه.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/zakhrafha-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="qassemha-ar" data-glyph="money" data-cat="money" data-icon="icon.svg" data-search="قسّمها - تقسيم حساب المطعم qassemha-ar أداة إنتاجية / خدمة عربية قسّم حساب المطعم أو الخروجة بالعدل، مع الخدمة والضريبة والخصم.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>قسّمها - تقسيم حساب المطعم</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">qassemha-ar</p>
-  <p class="desc">قسّم حساب المطعم أو الخروجة بالعدل، مع الخدمة والضريبة والخصم.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/qassemha-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="dagt-ar" data-glyph="image" data-cat="tools" data-icon="icon.svg" data-search="ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (KB) dagt-ar أداة إنتاجية / خدمة عربية صغّر صورة لحجم تحدده بالكيلوبايت، مناسب لمواقع التقديم والحكومة.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (KB)</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">dagt-ar</p>
-  <p class="desc">صغّر صورة لحجم تحدده بالكيلوبايت، مناسب لمواقع التقديم والحكومة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/dagt-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="feteer-factory-ar" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="مصنع الفطير feteer-factory-ar لعبة متصفح 2D / تفاعلية لعبة مصنع الفطير: اعمل فطائر وحسّن عدّاد الإنتاج.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>مصنع الفطير</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">feteer-factory-ar</p>
-  <p class="desc">لعبة مصنع الفطير: اعمل فطائر وحسّن عدّاد الإنتاج.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/feteer-factory-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="cairo-tower-ar" data-glyph="puzzle" data-cat="games" data-icon="icon.svg" data-search="برج القاهرة cairo-tower-ar لعبة متصفح 2D / تفاعلية اطلع بالبرج لفوق ووقّف الدور في الوقت المظبوط.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>برج القاهرة</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">cairo-tower-ar</p>
-  <p class="desc">اطلع بالبرج لفوق ووقّف الدور في الوقت المظبوط.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/cairo-tower-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="desert-snake-ar" data-glyph="action" data-cat="games" data-icon="icon.svg" data-search="ثعبان الصحرا desert-snake-ar لعبة متصفح 2D / تفاعلية ثعبان عربي: كُل البلح وكبّر، وابعد عن العقارب والحجارة.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ثعبان الصحرا</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">desert-snake-ar</p>
-  <p class="desc">ثعبان عربي: كُل البلح وكبّر، وابعد عن العقارب والحجارة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/desert-snake-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="mohafzat-quiz-ar" data-glyph="quiz" data-cat="edu" data-icon="icon-512.png" data-search="تحدي المحافظات المصرية mohafzat-quiz-ar تعليم / كلمات / قصص 10 أسئلة عن محافظات مصر وعواصمها، 12 ثانية للسؤال، وشارك نتيجتك.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>تحدي المحافظات المصرية</h3>
-  <p class="cat">تعليم / كلمات / قصص</p>
-  <p class="repo" dir="ltr">mohafzat-quiz-ar</p>
-  <p class="desc">10 أسئلة عن محافظات مصر وعواصمها، 12 ثانية للسؤال، وشارك نتيجتك.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/mohafzat-quiz-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="night-word-ar" data-glyph="quiz" data-cat="games" data-icon="icon-512.png" data-search="كلمة الليلة night-word-ar لعبة متصفح 2D / تفاعلية خمّن كلمة من 4 حروف في 6 محاولات، وكلمة جديدة كل يوم.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>كلمة الليلة</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">night-word-ar</p>
-  <p class="desc">خمّن كلمة من 4 حروف في 6 محاولات، وكلمة جديدة كل يوم.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/night-word-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="omrak-ar" data-glyph="calendar" data-cat="fun" data-icon="icon-512.png" data-search="عمرك بالتفصيل - عشت كام يوم؟ omrak-ar أداة إنتاجية / خدمة عربية اعرف عمرك بالأيام والساعات وعدد نبضات القلب ويوم ميلادك الجاي.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>عمرك بالتفصيل - عشت كام يوم؟</h3>
-  <p class="cat">أداة إنتاجية / خدمة عربية</p>
-  <p class="repo" dir="ltr">omrak-ar</p>
-  <p class="desc">اعرف عمرك بالأيام والساعات وعدد نبضات القلب ويوم ميلادك الجاي.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/omrak-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="rat-hunt-ar" data-glyph="action" data-cat="games" data-icon="icon-512.png" data-search="صيد الفئران rat-hunt-ar لعبة متصفح 2D / تفاعلية اضرب الفار قبل ما يختفي، والفار الذهبي بنقط ووقت زيادة.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>صيد الفئران</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">rat-hunt-ar</p>
-  <p class="desc">اضرب الفار قبل ما يختفي، والفار الذهبي بنقط ووقت زيادة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/rat-hunt-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="games" data-repo="pharaoh-memory-ar" data-glyph="puzzle" data-cat="games" data-icon="icon-512.png" data-search="ذاكرة الفراعنة pharaoh-memory-ar لعبة متصفح 2D / تفاعلية لعبة ذاكرة: الكهنة بيضيّئوا الأزرار بترتيب، افتكر الترتيب وكرره.">
-  <div class="card-top"><span class="chip games">ألعاب</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>ذاكرة الفراعنة</h3>
-  <p class="cat">لعبة متصفح 2D / تفاعلية</p>
-  <p class="repo" dir="ltr">pharaoh-memory-ar</p>
-  <p class="desc">لعبة ذاكرة: الكهنة بيضيّئوا الأزرار بترتيب، افتكر الترتيب وكرره.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/pharaoh-memory-ar/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="tools" data-repo="Mo" data-glyph="image" data-cat="tools" data-icon="icons/icon-512.png" data-search="محسّن الصور Mo تحسين صور / فلاتر حسّن صورك تلقائياً بفلاتر وتعديلات بسيطة من المتصفح.">
-  <div class="card-top"><span class="chip tools">أدوات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>محسّن الصور</h3>
-  <p class="cat">تحسين صور / فلاتر</p>
-  <p class="repo" dir="ltr">Mo</p>
-  <p class="desc">حسّن صورك تلقائياً بفلاتر وتعديلات بسيطة من المتصفح.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/Mo/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="arabic-text-fixer" data-glyph="text" data-cat="tools" data-search="مصلح النص العربي arabic-text-fixer أدوات / نصوص ينضّف النص المنسوخ من PDF وورد: حروف خفية وتطويل ومسافات وسطور مكسّرة — بلا حساب وبلا رفع.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>مصلح النص العربي</h3>
-  <p class="cat">أدوات / نصوص</p>
-  <p class="repo" dir="ltr">arabic-text-fixer</p>
-  <p class="desc">ينضّف النص المنسوخ من PDF وورد: حروف خفية وتطويل ومسافات وسطور مكسّرة — بلا حساب وبلا رفع.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/arabic-text-fixer/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="ektebha-sah" data-glyph="learn" data-cat="edu" data-search="اكتبها صح ektebha-sah تعليم / إملاء إملاء عربي يومي: اسمع الجملة، اكتبها، وشوف الغلط حرف بحرف مع القاعدة.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>اكتبها صح</h3>
-  <p class="cat">تعليم / إملاء</p>
-  <p class="repo" dir="ltr">ektebha-sah</p>
-  <p class="desc">إملاء عربي يومي: اسمع الجملة، اكتبها، وشوف الغلط حرف بحرف مع القاعدة.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/ektebha-sah/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
-<article class="card" data-group="apps" data-repo="masr-el-naharda" data-glyph="calendar" data-cat="edu" data-search="النهارده في تاريخ مصر masr-el-naharda تعليم / تاريخ كارت يومي من تاريخ مصر جاهز للمشاركة على واتساب، وتقدر تدوّر على أي يوم تاني.">
-  <div class="card-top"><span class="chip apps">تطبيقات</span><span class="acts"><button class="fav" type="button" aria-label="مفضلة">☆</button><button class="share" type="button" aria-label="مشاركة">🔗</button></span></div>
-  <h3>النهارده في تاريخ مصر</h3>
-  <p class="cat">تعليم / تاريخ</p>
-  <p class="repo" dir="ltr">masr-el-naharda</p>
-  <p class="desc">كارت يومي من تاريخ مصر جاهز للمشاركة على واتساب، وتقدر تدوّر على أي يوم تاني.</p>
-  <a class="open" href="https://mohamedelsayed16399-bit.github.io/masr-el-naharda/" target="_blank" rel="noopener">عرض التفاصيل</a>
-</article>
+<main id="home">
+ <div class="hero"><h2>كل ألعابك وتطبيقاتك في مكان واحد</h2><p>ابحث، تصفّح التصنيفات، افتح تفاصيل أي مشروع، وثبّته على موبايلك.</p><div class="stats" id="stats"></div></div>
+ <div id="sections"></div>
+ <section id="allSec"><div class="sec-head"><h2 id="allTitle">كل المشاريع</h2></div>
+  <div class="filters"><select id="catSel" aria-label="تصنيف فرعي"></select>
+  <select id="sortSel" aria-label="ترتيب"><option value="new">الأحدث أولًا</option><option value="az">أبجدي</option><option value="complete">الأكثر اكتمالًا</option></select></div>
+  <p id="resCount" aria-live="polite"></p><div class="grid" id="grid"></div>
+  <div id="empty" hidden><h3>لا توجد نتائج</h3><p id="emptyText"></p><button id="clearBtn" type="button">مسح البحث والفلاتر</button></div>
+ </section>
 </main>
-<p id="empty"><svg class="empty-art" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="38" r="24"/><path d="M68 56l20 20"/><path d="M42 38h16M50 30v16" stroke-width="2"/><path d="M96 14l1.8 4.6L102.5 20.4l-4.7 1.8L96 27l-1.8-4.8L89.5 20.4l4.7-1.8z" fill="currentColor" stroke="none"/><path d="M16 66l1.3 3.4 3.4 1.3-3.4 1.3L16 75.4l-1.3-3.4-3.4-1.3 3.4-1.3z" fill="currentColor" stroke="none"/><circle cx="104" cy="52" r="1.8" fill="currentColor" stroke="none"/></svg>لا نتائج مطابقة — جرّب كلمة أخرى.<button id="clearBtn" type="button">مسح البحث</button></p>
-<footer>
-<div class="foot-stats"><span><b class="fstat-total">91</b> مشروعاً</span><span><b class="fstat-games">44</b> لعبة</span><span><b class="fstat-apps">44</b> تطبيقاً</span><span><b class="fstat-tools">3</b> أدوات</span></div>
-<p>منصة موحدة للمشاريع العامة على GitHub Pages · تُفتح كل بطاقة في موقعها المباشر</p>
-<p class="credit">✦ <b>ملعب</b> — صُنع بواسطة محمد السيد</p>
-</footer>
-<button id="toTop" type="button" aria-label="العودة إلى الأعلى"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<div id="detail" role="dialog" aria-modal="true"><div class="dwrap" id="dwrap"></div></div>
+<nav class="bottom" id="bottomNav"></nav>
+<div id="toast"></div>
+<button id="installBtn" type="button" hidden>تثبيت المنصة على الجهاز</button>
+<script>window.CATALOG=[{"group": "apps", "repo": "daily-muslim-app", "glyph": "habit", "cat": "deen", "icon": "icons/icon-512.png", "new": true, "name": "يومي المسلم", "catLabel": "عادات / حياة يومية", "desc": "مسبحة وأذكار الصباح والمساء ومواعيد الصلاة، ويشتغل بدون نت.", "url": "https://mohamedelsayed16399-bit.github.io/daily-muslim-app/"}, {"group": "apps", "repo": "hikayat-series", "glyph": "learn", "cat": "edu", "icon": "favicon.svg", "new": true, "name": "حكايات من الأرشيف — حكايات حقيقية من تاريخ مصر", "catLabel": "تاريخ / قصص", "desc": "حكايات حقيقية من تاريخ مصر بالمصري، حلقة جديدة كل يوم ٩ مساءً.", "url": "https://mohamedelsayed16399-bit.github.io/hikayat-series/"}, {"group": "apps", "repo": "arabic-explainer-studio", "glyph": "learn", "cat": "prod", "icon": "icon-512.png", "new": true, "name": "استوديو الشرح بالعربي", "catLabel": "استوديو / صانع محتوى", "desc": "حوّل أي موضوع لسيناريو مشاهد شرح بمعاينة وتعليق صوتي عربي.", "url": "https://mohamedelsayed16399-bit.github.io/arabic-explainer-studio/"}, {"group": "games", "repo": "arena-online-v2", "glyph": "action", "cat": "games", "icon": "icon-512.png", "new": true, "name": "ساحة الأبطال v2", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "نسخة تانية من ساحة الأبطال: معارك أونلاين جماعية بالعربي.", "url": "https://mohamedelsayed16399-bit.github.io/arena-online-v2/"}, {"group": "tools", "repo": "shop-toolkit-ar", "glyph": "money", "cat": "money", "icon": "icon-512.png", "new": true, "name": "أداة المحل", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "طلبات واتساب وكتالوج منتجات وتقارير مبيعات للمحل الصغير.", "url": "https://mohamedelsayed16399-bit.github.io/shop-toolkit-ar/"}, {"group": "apps", "repo": "aadati-pro", "glyph": "habit", "cat": "prod", "icon": "icons/icon-512.png", "new": false, "name": "عاداتي — عاداتك، مستوياتك، وأوسمتك", "catLabel": "عادات / حياة يومية", "desc": "تتبّع عاداتك اليومية: مستويات وأوسمة وسلاسل أيام وتحديات مع أصحابك.", "url": "https://mohamedelsayed16399-bit.github.io/aadati-pro/"}, {"group": "games", "repo": "arabic-snake-game", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "لعبة الثعبان", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة الثعبان الكلاسيكية بالعربي، تتحكم بالسحب أو الأسهم والسرعة بتزيد.", "url": "https://mohamedelsayed16399-bit.github.io/arabic-snake-game/"}, {"group": "apps", "repo": "masareefy", "glyph": "money", "cat": "money", "icon": "icon-512.png", "new": false, "name": "مصاريفي — متتبع المصاريف والميزانية", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "متتبع مصاريف وميزانية بالجنيه المصري، ويشتغل بدون إنترنت.", "url": "https://mohamedelsayed16399-bit.github.io/masareefy/"}, {"group": "games", "repo": "harb-el-cards", "glyph": "cards", "cat": "games", "icon": "icon-512.png", "new": false, "name": "حرب البطاقات — لعبة بطاقات روغ‑لايك عربية", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة بطاقات روغ-لايك عربية: مجموعات قابلة للبناء وآثار وأعداء وزعماء.", "url": "https://mohamedelsayed16399-bit.github.io/harb-el-cards/"}, {"group": "apps", "repo": "hafez-cards", "glyph": "learn", "cat": "edu", "icon": "icon-512.png", "new": false, "name": "حافظ — احفظ الإنجليزي كل يوم", "catLabel": "تعليم / كلمات / قصص", "desc": "بطاقات عربي وإنجليزي بمراجعة متباعدة وألعاب وإحصائيات، وبدون نت.", "url": "https://mohamedelsayed16399-bit.github.io/hafez-cards/"}, {"group": "apps", "repo": "ikhtar-moghamartak-ar", "glyph": "quiz", "cat": "fun", "icon": "icon-512.png", "new": false, "name": "اختار مغامرتك | قصص تفاعلية عربية", "catLabel": "تعليم / كلمات / قصص", "desc": "قصص تفاعلية بالفصحى بنهايات متشعبة، وتقدر تكتب قصتك وتشاركها.", "url": "https://mohamedelsayed16399-bit.github.io/ikhtar-moghamartak-ar/"}, {"group": "games", "repo": "iqaa-game", "glyph": "audio", "cat": "games", "icon": "icons/icon-512.png", "new": false, "name": "إيقاع | لعبة الإيقاع العربية", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة إيقاع عربية: اضغط على النغمات في وقتها واصنع إيقاعك.", "url": "https://mohamedelsayed16399-bit.github.io/iqaa-game/"}, {"group": "apps", "repo": "marsama-ar", "glyph": "image", "cat": "tools", "icon": "icons/icon-512.png", "new": false, "name": "مرسمة — استوديو رسم البكسل", "catLabel": "استوديو / صانع محتوى", "desc": "استوديو رسم بكسل آرت في المتصفح: طبقات وفريمات وتصدير GIF.", "url": "https://mohamedelsayed16399-bit.github.io/marsama-ar/"}, {"group": "games", "repo": "kalemat-alyoum-ar", "glyph": "learn", "cat": "edu", "icon": "icon-512.png", "new": false, "name": "كلمات اليوم | ٥ ألعاب كلمات عربية جديدة كل يوم", "catLabel": "تعليم / كلمات / قصص", "desc": "ألعاب كلمات عربية جديدة كل يوم مع سلسلة أيام وأرشيف.", "url": "https://mohamedelsayed16399-bit.github.io/kalemat-alyoum-ar/"}, {"group": "games", "repo": "tahaddi-almalumat", "glyph": "quiz", "cat": "edu", "icon": "icon-512.png", "new": false, "name": "تحدي المعلومات", "catLabel": "تعليم / كلمات / قصص", "desc": "أسئلة وأجوبة عربية: تحدي يومي وماراثون وتحدي أصحاب برابط.", "url": "https://mohamedelsayed16399-bit.github.io/tahaddi-almalumat/"}, {"group": "games", "repo": "typing-race-ar", "glyph": "learn", "cat": "edu", "icon": "icon-512.png", "new": false, "name": "سباق الكتابة — تعلّم الطباعة العربية بالسرعة", "catLabel": "تعليم / كلمات / قصص", "desc": "تعلّم الطباعة العربية: دروس متدرجة وتحدٍ يومي وأشباح تتسابق معك.", "url": "https://mohamedelsayed16399-bit.github.io/typing-race-ar/"}, {"group": "tools", "repo": "js-playground-ar", "glyph": "tool", "cat": "tools", "icon": "icon.svg", "new": false, "name": "ملعب الجافاسكربت", "catLabel": "لعبة 3D", "desc": "اكتب كود جافاسكريبت وشغّله في المتصفح، بأمثلة جاهزة ومشاركة.", "url": "https://mohamedelsayed16399-bit.github.io/js-playground-ar/"}, {"group": "games", "repo": "living-city-3d", "glyph": "world", "cat": "games", "icon": "icon.svg", "new": false, "name": "المدينة الحية — مدينة 3D تنبض بالحياة", "catLabel": "لعبة 3D", "desc": "مدينة 3D بتبنيها بنفسك: بيوت ومحلات وأبراج ومدارس ومستشفيات.", "url": "https://mohamedelsayed16399-bit.github.io/living-city-3d/"}, {"group": "games", "repo": "castle-guard-3d", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "حارس القلعة 3D — النسخة الأسطورية", "catLabel": "لعبة 3D", "desc": "دافع عن القلعة 3D: 8 مراحل و9 أبراج وبطل فارس.", "url": "https://mohamedelsayed16399-bit.github.io/castle-guard-3d/"}, {"group": "apps", "repo": "tasbeeh-app-ar", "glyph": "habit", "cat": "deen", "icon": "icon-512.png", "new": false, "name": "المسبحة", "catLabel": "عادات / حياة يومية", "desc": "مسبحة إلكترونية تحفظ العدّ، مع أذكار ومواعيد صلاة وأذان.", "url": "https://mohamedelsayed16399-bit.github.io/tasbeeh-app-ar/"}, {"group": "games", "repo": "skeleton-battle-3d", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "معركة الهياكل - الملحمة", "catLabel": "لعبة 3D", "desc": "معركة هياكل 3D: اقضي على موجات الأعداء وزعماء الملحمة.", "url": "https://mohamedelsayed16399-bit.github.io/skeleton-battle-3d/"}, {"group": "games", "repo": "galaxy-runner-3d", "glyph": "racing", "cat": "games", "icon": "icon.svg", "new": false, "name": "عدّاء المجرة: حرب الخلية 2", "catLabel": "لعبة 3D", "desc": "لعبة فضاء 3D: اعبر 5 عوالم واهزم حارس كل عالم وطوّر سفينتك.", "url": "https://mohamedelsayed16399-bit.github.io/galaxy-runner-3d/"}, {"group": "games", "repo": "econ-world-sim", "glyph": "world", "cat": "games", "icon": "icon.svg", "new": false, "name": "اقتصاد حي | محاكي عالم الأسواق", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "محاكي اقتصاد في المتصفح: محفظة وسوق وشركة وبنك وأخبار.", "url": "https://mohamedelsayed16399-bit.github.io/econ-world-sim/"}, {"group": "games", "repo": "sotouh-game", "glyph": "racing", "cat": "games", "icon": "icon-512.png", "new": false, "name": "سطوح — جري على أسطح القاهرة", "catLabel": "لعبة 3D", "desc": "اجري على أسطح القاهرة، اجمع الذهب، وابعد عن الفجوات. كل جولة بتحاول تكسر رقمك.", "url": "https://mohamedelsayed16399-bit.github.io/sotouh-game/"}, {"group": "games", "repo": "foul-man-ar", "glyph": "action", "cat": "games", "icon": "icon-512.png", "new": false, "name": "فول مان · خناقات شوارع مصرية", "catLabel": "لعبة متصفح 2D", "desc": "اضرب في الشارع المصري، اتنقل بين المراحل، والعب بجويستيك على الموبايل.", "url": "https://mohamedelsayed16399-bit.github.io/foul-man-ar/"}, {"group": "games", "repo": "balcony-war-ar", "glyph": "action", "cat": "games", "icon": "icon-512.png", "new": false, "name": "حرب البلكونات — BALCONY WAR", "catLabel": "لعبة متصفح 2D", "desc": "دافع عن بلكونك: اسحب وصوّب وارمِ الطماطم والبيض على اللي قصادك في البلكون التاني.", "url": "https://mohamedelsayed16399-bit.github.io/balcony-war-ar/"}, {"group": "games", "repo": "crazy-cairo-3d", "glyph": "racing", "cat": "games", "icon": "icon-512.png", "new": false, "name": "كريزي كايرو — تاكسي وسط البلد", "catLabel": "لعبة 3D", "desc": "سوق تاكسي في شوارع القاهرة، وصّل الركاب في الوقت، واجمع الفلوس.", "url": "https://mohamedelsayed16399-bit.github.io/crazy-cairo-3d/"}, {"group": "games", "repo": "king-of-the-river-3d", "glyph": "racing", "cat": "games", "icon": "icon-512.png", "new": false, "name": "ملك النهر — طيران فوق النيل", "catLabel": "لعبة 3D", "desc": "طير فوق النيل، اجمع النقاط، وطوّر سلاحك بين الموجات.", "url": "https://mohamedelsayed16399-bit.github.io/king-of-the-river-3d/"}, {"group": "games", "repo": "alamna-virtual-world", "glyph": "world", "cat": "games", "icon": "icon.svg", "new": false, "name": "عالمنا | عالم افتراضي اجتماعي", "catLabel": "لعبة 3D", "desc": "عالم افتراضي اجتماعي أونلاين تقابل فيه ناس وتلف فيه براحتك.", "url": "https://mohamedelsayed16399-bit.github.io/alamna-virtual-world/"}, {"group": "games", "repo": "arena-online", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "ساحة الأبطال | لعبة أونلاين جماعية", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "ساحة أبطال أونلاين جماعية تلعبها مع أصحابك من المتصفح.", "url": "https://mohamedelsayed16399-bit.github.io/arena-online/"}, {"group": "apps", "repo": "video-studio-ar", "glyph": "video", "cat": "prod", "icon": "icon.svg", "new": false, "name": "استوديو الفيديو | مونتاج وترجمة تلقائية على جهازك", "catLabel": "استوديو / صانع محتوى", "desc": "مونتاج وترجمة تلقائية للفيديو على جهازك، من غير رفع ولا حساب.", "url": "https://mohamedelsayed16399-bit.github.io/video-studio-ar/"}, {"group": "tools", "repo": "game-maker-ar", "glyph": "tool", "cat": "tools", "icon": "icon.svg", "new": false, "name": "صانع الألعاب - اصنع لعبتك بالسحب والإفلات", "catLabel": "لعبة 3D", "desc": "اعمل لعبتك بالسحب والإفلات، جرّبها وشاركها، ومحفوظة في ألعابي.", "url": "https://mohamedelsayed16399-bit.github.io/game-maker-ar/"}, {"group": "tools", "repo": "game-engine-3d-ar", "glyph": "tool", "cat": "tools", "icon": "icon.svg", "new": false, "name": "محرك ألعاب 3D في المتصفح", "catLabel": "لعبة 3D", "desc": "محرر ألعاب 3D في المتصفح بقوالب وحفظ وتصدير JSON.", "url": "https://mohamedelsayed16399-bit.github.io/game-engine-3d-ar/"}, {"group": "tools", "repo": "phone-organizer", "glyph": "tool", "cat": "tools", "icon": null, "new": false, "name": "phone-organizer", "catLabel": "أداة نظام / Termux", "desc": "رتّب ملفات موبايلك من Termux: معاينة قبل التنفيذ وتراجع، ومبيمسحش حاجة.", "url": "https://mohamedelsayed16399-bit.github.io/phone-organizer/"}, {"group": "games", "repo": "taarafni", "glyph": "quiz", "cat": "fun", "icon": "icon.svg", "new": false, "name": "تعرفني قد إيه؟ | اختبر أصحابك", "catLabel": "تعليم / كلمات / قصص", "desc": "اعمل اختبار 10 أسئلة عن نفسك، ابعته لأصحابك، وشوف مين يعرفك.", "url": "https://mohamedelsayed16399-bit.github.io/taarafni/"}, {"group": "tools", "repo": "ai-image-bot", "glyph": "image", "cat": "ai", "icon": "icon.svg", "new": false, "name": "بوت الصور - إنشاء وتعديل بالذكاء الاصطناعي", "catLabel": "ذكاء اصطناعي / بوت", "desc": "بوت صور بالذكاء الاصطناعي: اعمل أو عدّل صورة من المتصفح أو من تيليجرام.", "url": "https://mohamedelsayed16399-bit.github.io/ai-image-bot/"}, {"group": "games", "repo": "ghost-yourself-game", "glyph": "action", "cat": "games", "icon": "icon-512.png", "new": false, "name": "شبح نفسك", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "كل جولة بتتحول لشبح بيطاردك في اللي بعدها.", "url": "https://mohamedelsayed16399-bit.github.io/ghost-yourself-game/"}, {"group": "apps", "repo": "speech-to-text", "glyph": "audio", "cat": "ai", "icon": "icon-512.png", "new": false, "name": "كلامي نص — تحويل الكلام والريكورد لكتابة", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "حوّل كلامك أو أي ريكورد لنص عربي، مجاني وسريع.", "url": "https://mohamedelsayed16399-bit.github.io/speech-to-text/"}, {"group": "apps", "repo": "shahada", "glyph": "gift", "cat": "fun", "icon": "icon.svg", "new": false, "name": "شهادة تقدير ظريفة | اعمل شهادة لصاحبك", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "اعمل شهادة تقدير ظريفة باسم صاحبك وابعتها صورة على واتساب.", "url": "https://mohamedelsayed16399-bit.github.io/shahada/"}, {"group": "apps", "repo": "masrofy-app", "glyph": "money", "cat": "money", "icon": "icon-512.png", "new": false, "name": "مصروفي - متتبع المصاريف", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "سجّل مصاريفك ودخلك وحدد أهداف توفير، مجاني وبدون نت.", "url": "https://mohamedelsayed16399-bit.github.io/masrofy-app/"}, {"group": "games", "repo": "pharaoh-world-3d", "glyph": "world", "cat": "games", "icon": "icon.svg", "new": false, "name": "عالم الفراعنة — عالم مفتوح ثلاثي الأبعاد", "catLabel": "لعبة 3D", "desc": "عالم مفتوح 3D بيتولد وانت ماشي: جبال ومدن وكهوف ومخلوقات.", "url": "https://mohamedelsayed16399-bit.github.io/pharaoh-world-3d/"}, {"group": "apps", "repo": "bill-split-ar", "glyph": "money", "cat": "money", "icon": "icon-512.png", "new": false, "name": "قسّم الحساب", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "قسّم حساب الخروجة على الأصحاب مع الخدمة والضريبة.", "url": "https://mohamedelsayed16399-bit.github.io/bill-split-ar/"}, {"group": "tools", "repo": "Survey", "glyph": "text", "cat": "prod", "icon": "icon.svg", "new": false, "name": "أداة تقارير الجودة (مع تحليلات)", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "نفس أداة التقارير بزيادة: تبويب تحليلات وإدارة مدخلات، وتشتغل من المتصفح على طول.", "url": "https://mohamedelsayed16399-bit.github.io/Survey/"}, {"group": "apps", "repo": "whatsapp-chat-viewer", "glyph": "chat", "cat": "tools", "icon": "icon.svg", "new": false, "name": "عارض شات واتساب", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "ارفع تصدير المحادثة وشوفها بشكلها الأصلي، وفيه شات تجريبي تجرب عليه.", "url": "https://mohamedelsayed16399-bit.github.io/whatsapp-chat-viewer/"}, {"group": "games", "repo": "cinema-studio-3d", "glyph": "video", "cat": "fun", "icon": "icon.svg", "new": false, "name": "استوديو السينما ٣D — اصنع فيلمك القصير", "catLabel": "لعبة 3D", "desc": "اعمل فيلم قصير 3D في المتصفح بمشاهد جاهزة، وصدّره وشاركه.", "url": "https://mohamedelsayed16399-bit.github.io/cinema-studio-3d/"}, {"group": "games", "repo": "nile-civilization-ar", "glyph": "world", "cat": "games", "icon": "icon.svg", "new": false, "name": "حضارة النيل - من قرية إلى إمبراطورية", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "ابنِ حضارة من قرية لإمبراطورية، وتقدمك بيتحفظ تلقائياً.", "url": "https://mohamedelsayed16399-bit.github.io/nile-civilization-ar/"}, {"group": "games", "repo": "rule-flip-ar", "glyph": "puzzle", "cat": "games", "icon": "icon.svg", "new": false, "name": "القانون اتغير | لعبة البقاء", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة بقاء، والقوانين بتتغير كل كام ثانية.", "url": "https://mohamedelsayed16399-bit.github.io/rule-flip-ar/"}, {"group": "apps", "repo": "face-studio-ar", "glyph": "image", "cat": "ai", "icon": "icon.svg", "new": false, "name": "استوديو الوجوه والفيديو", "catLabel": "استوديو / صانع محتوى", "desc": "بدّل الوجوه واشتغل على الفيديو من موبايلك، والصور مش بتترفع لأي مكان.", "url": "https://mohamedelsayed16399-bit.github.io/face-studio-ar/"}, {"group": "games", "repo": "sand-sword-rpg", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "سيف الرمال | لعبة أدوار عربية", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة أدوار عربية: خريطة ومهام ومهارات وحقيبة، وتقدر تثبتها.", "url": "https://mohamedelsayed16399-bit.github.io/sand-sword-rpg/"}, {"group": "games", "repo": "Love-game", "glyph": "cards", "cat": "fun", "icon": "icon.svg", "new": false, "name": "لعبة الحب أونلاين 💞", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة لاتنين: غرفة خاصة بكود، أسئلة وتحديات، وكارت نتيجة تشاركوه.", "url": "https://mohamedelsayed16399-bit.github.io/Love-game/"}, {"group": "games", "repo": "echo-loop-ar", "glyph": "puzzle", "cat": "games", "icon": "icon.svg", "new": false, "name": "صدى الزمن | لغز الحلقة الزمنية", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لغز الحلقة الزمنية: كل محاولة بتفتح طريق جديد.", "url": "https://mohamedelsayed16399-bit.github.io/echo-loop-ar/"}, {"group": "apps", "repo": "typing-test-ar", "glyph": "learn", "cat": "edu", "icon": "icon.svg", "new": false, "name": "سرعتك بالعربي | اختبار سرعة الكتابة", "catLabel": "تعليم / كلمات / قصص", "desc": "اختبر سرعتك في الكتابة بالعربي: كلمات في الدقيقة ودقة وخريطة أخطاء.", "url": "https://mohamedelsayed16399-bit.github.io/typing-test-ar/"}, {"group": "games", "repo": "pharaoh-curse-3d", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "لعنة الفرعون | Pharaoh's Curse 3D", "catLabel": "لعبة 3D", "desc": "ادخل المقبرة 3D واجمع الذهب واهرب من اللعنة لحد الفجر.", "url": "https://mohamedelsayed16399-bit.github.io/pharaoh-curse-3d/"}, {"group": "games", "repo": "mind-arena-ar", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "ساحة العقل | لعبة استراتيجية بخصم بيتعلم", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة استراتيجية ضد خصم بيتعلم أسلوبك، وتتحدى صاحبك برابط.", "url": "https://mohamedelsayed16399-bit.github.io/mind-arena-ar/"}, {"group": "games", "repo": "neon-storm-3d", "glyph": "racing", "cat": "games", "icon": "icon.svg", "new": false, "name": "عاصفة النيون - Neon Storm 3D", "catLabel": "لعبة 3D", "desc": "لعبة فضاء 3D: سفينتك بتضرب أقرب عدو تلقائياً، وزعيم كل 5 مراحل.", "url": "https://mohamedelsayed16399-bit.github.io/neon-storm-3d/"}, {"group": "apps", "repo": "meme-studio-ar", "glyph": "image", "cat": "fun", "icon": "icon-512.png", "new": false, "name": "استوديو الميمز | ميمز وبوستات بالعربي", "catLabel": "استوديو / صانع محتوى", "desc": "اعمل ميمز وبوستات عربية: ارفع صورتك واكتب نصك وحمّل أو شارك.", "url": "https://mohamedelsayed16399-bit.github.io/meme-studio-ar/"}, {"group": "apps", "repo": "gam3eya", "glyph": "money", "cat": "money", "icon": "icon-512.png", "new": false, "name": "جمعيتي - دفتر الجمعية الذكي", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "دفتر الجمعية: القرعة ودور كل واحد ومين دفع، وابعت الكشف على واتساب.", "url": "https://mohamedelsayed16399-bit.github.io/gam3eya/"}, {"group": "games", "repo": "desert-deck-ar", "glyph": "cards", "cat": "games", "icon": "icon.svg", "new": false, "name": "كروت الصحرا | Desert Deck", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة كروت روغ-لايك عربية: ابنِ مجموعتك وكمّل في الصحرا.", "url": "https://mohamedelsayed16399-bit.github.io/desert-deck-ar/"}, {"group": "games", "repo": "time-loop-ar", "glyph": "puzzle", "cat": "games", "icon": "icon.svg", "new": false, "name": "حلقة الزمن | Time Loop", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لغز الحلقة الزمنية: رتّب خطواتك صح قبل ما الوقت يخلص.", "url": "https://mohamedelsayed16399-bit.github.io/time-loop-ar/"}, {"group": "games", "repo": "space-guard-3d", "glyph": "action", "cat": "games", "icon": "icons/icon-512.png", "new": false, "name": "حارس الفضاء", "catLabel": "لعبة 3D", "desc": "حارس الفضاء 3D: سفينتك بتضرب الأعداء تلقائياً، 10 موجات.", "url": "https://mohamedelsayed16399-bit.github.io/space-guard-3d/"}, {"group": "games", "repo": "zombie-siege-3d", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "حصار الزومبي 3D - Zombie Siege", "catLabel": "لعبة 3D", "desc": "لعبة زومبي 3D: جندي واحد ضد موجات الزومبي في المتصفح.", "url": "https://mohamedelsayed16399-bit.github.io/zombie-siege-3d/"}, {"group": "apps", "repo": "countdown-ar", "glyph": "calendar", "cat": "prod", "icon": "icon.svg", "new": false, "name": "فاضل إيه؟ | عدّاد المناسبات", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "عدّاد تنازلي لأي مناسبة (فرح، سفر، امتحان) مع لينك تشاركه.", "url": "https://mohamedelsayed16399-bit.github.io/countdown-ar/"}, {"group": "games", "repo": "tank-war-3d", "glyph": "action", "cat": "games", "icon": "icons/icon-512.png", "new": false, "name": "حرب الدبابات", "catLabel": "لعبة 3D", "desc": "لعبة دبابات 3D: تحرك وصوّب بالعصا، موجات وألغاز.", "url": "https://mohamedelsayed16399-bit.github.io/tank-war-3d/"}, {"group": "apps", "repo": "speed-reader-ar", "glyph": "learn", "cat": "edu", "icon": "icons/icon-512.png", "new": false, "name": "قارئ سريع | تدرب على القراءة السريعة بالعربي", "catLabel": "تعليم / كلمات / قصص", "desc": "تدرّب على القراءة السريعة بالعربي كلمة كلمة بسرعة تتحكم فيها.", "url": "https://mohamedelsayed16399-bit.github.io/speed-reader-ar/"}, {"group": "apps", "repo": "seefy-cv", "glyph": "cv", "cat": "prod", "icon": "icon.svg", "new": false, "name": "سيفي - اعمل سيرتك الذاتية في دقايق", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "اعمل سيرتك الذاتية بالعربي أو الإنجليزي في دقايق، 4 قوالب وPDF.", "url": "https://mohamedelsayed16399-bit.github.io/seefy-cv/"}, {"group": "games", "repo": "orbit-hopper-ar", "glyph": "action", "cat": "games", "icon": "icon-512.png", "new": false, "name": "قفّاز المدارات", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "انطلق بين الكواكب والجاذبية بتمسكك، والفراغ الأحمر بيجري وراك.", "url": "https://mohamedelsayed16399-bit.github.io/orbit-hopper-ar/"}, {"group": "apps", "repo": "weather-app-ar", "glyph": "world", "cat": "other", "icon": "icon.svg", "new": false, "name": "طقسي - توقعات الطقس", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "توقعات الطقس بالعربي: 7 أيام وحرارة ورطوبة ورياح وجودة هواء.", "url": "https://mohamedelsayed16399-bit.github.io/weather-app-ar/"}, {"group": "apps", "repo": "habits-tracker-app", "glyph": "habit", "cat": "prod", "icon": "icon.svg", "new": false, "name": "عاداتي - متتبع العادات", "catLabel": "عادات / حياة يومية", "desc": "تتبّع العادات وسلاسل الأيام والإنجازات، مع نسخة احتياطية واسترجاع.", "url": "https://mohamedelsayed16399-bit.github.io/habits-tracker-app/"}, {"group": "apps", "repo": "focus-timer-app", "glyph": "calendar", "cat": "prod", "icon": "icon.svg", "new": false, "name": "تركيز - مؤقت بومودورو", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "مؤقت بومودورو بالعربي: جلسات تركيز واستراحة وهدف يومي وسلسلة أيام.", "url": "https://mohamedelsayed16399-bit.github.io/focus-timer-app/"}, {"group": "apps", "repo": "kartak-cards", "glyph": "gift", "cat": "fun", "icon": "icon.svg", "new": false, "name": "كارتك - اعمل كارت دعوة أو تهنئة في ٣٠ ثانية", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "كارت دعوة أو تهنئة في دقايق، من عيد ميلاد لفرح لرمضان.", "url": "https://mohamedelsayed16399-bit.github.io/kartak-cards/"}, {"group": "games", "repo": "knight-arena-3d", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "ساحة الفارس", "catLabel": "لعبة 3D", "desc": "لعبة فارس 3D: اقضي على الموجات، اهزم التنين، واختار تطويراتك.", "url": "https://mohamedelsayed16399-bit.github.io/knight-arena-3d/"}, {"group": "apps", "repo": "karti-card", "glyph": "cv", "cat": "prod", "icon": "icon.svg", "new": false, "name": "كارتي - كارت أعمالك الرقمي على واتساب", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "كارت أعمال رقمي بلينك واحد: واتساب واتصال وسوشيال وخدماتك.", "url": "https://mohamedelsayed16399-bit.github.io/karti-card/"}, {"group": "games", "repo": "pirate-battle-3d", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "معركة القراصنة", "catLabel": "لعبة 3D", "desc": "معركة سفن قراصنة 3D في المتصفح، والمدافع بتضرب تلقائياً.", "url": "https://mohamedelsayed16399-bit.github.io/pirate-battle-3d/"}, {"group": "games", "repo": "highway-chase-3d", "glyph": "racing", "cat": "games", "icon": "icon.svg", "new": false, "name": "مطاردة الطريق السريع", "catLabel": "لعبة 3D", "desc": "سباق 3D في المتصفح: اسحب للتوجيه، أطلق النار، وفعّل النيترو.", "url": "https://mohamedelsayed16399-bit.github.io/highway-chase-3d/"}, {"group": "games", "repo": "shadow-dungeon-ar", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "زنزانة الظلال", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "انزل الزنزانة طابق طابق، ولو مت بتحتفظ بالذهب وتشتري قوة دايمة.", "url": "https://mohamedelsayed16399-bit.github.io/shadow-dungeon-ar/"}, {"group": "apps", "repo": "watsdirect-ar", "glyph": "chat", "cat": "tools", "icon": "icon.svg", "new": false, "name": "واتس مباشر - ابعت واتساب لأي رقم من غير ما تحفظه", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "ابعت واتساب لأي رقم من غير ما تحفظه، ومعاه لينك جاهز للشغل.", "url": "https://mohamedelsayed16399-bit.github.io/watsdirect-ar/"}, {"group": "games", "repo": "laser-mirrors-ar", "glyph": "puzzle", "cat": "games", "icon": "icon.svg", "new": false, "name": "ليزر المرايا", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لغز ليزر: وجّه الشعاع بالمرايا لحد ما تنوّر كل الأهداف.", "url": "https://mohamedelsayed16399-bit.github.io/laser-mirrors-ar/"}, {"group": "games", "repo": "dawwarha-wheel", "glyph": "tool", "cat": "fun", "icon": "icon.svg", "new": false, "name": "دوّرها - عجلة تختارلك وتحسم الخناقة", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "عجلة تحسم الخناقة: ناكل فين، نتفرج على إيه، مين يدفع.", "url": "https://mohamedelsayed16399-bit.github.io/dawwarha-wheel/"}, {"group": "apps", "repo": "js-flashcards-ar", "glyph": "learn", "cat": "edu", "icon": "icon.svg", "new": false, "name": "بطاقات جافاسكريبت", "catLabel": "تعليم / كلمات / قصص", "desc": "بطاقات مراجعة للجافاسكريبت باختبار سريع وسلسلة أيام.", "url": "https://mohamedelsayed16399-bit.github.io/js-flashcards-ar/"}, {"group": "apps", "repo": "fatoorty-ar", "glyph": "money", "cat": "money", "icon": "icon.svg", "new": false, "name": "فاتورتي - اعمل فاتورة أو عرض سعر PDF بالعربي", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "اعمل فاتورة أو عرض سعر بالعربي كـPDF، والإجمالي بالأرقام وبالحروف.", "url": "https://mohamedelsayed16399-bit.github.io/fatoorty-ar/"}, {"group": "apps", "repo": "notes-app-ar", "glyph": "text", "cat": "prod", "icon": "icon-512.png", "new": false, "name": "مذكرتي", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "ملاحظات عربية في المتصفح بقوائم وتثبيت وتصدير، وتثبتها كتطبيق.", "url": "https://mohamedelsayed16399-bit.github.io/notes-app-ar/"}, {"group": "games", "repo": "planet-merge-ar", "glyph": "puzzle", "cat": "games", "icon": "icon-512.png", "new": false, "name": "دمج الكواكب", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "دمج الكواكب: كوكبين زي بعض بيدمجوا في أكبر، وكل 1500 نقطة قنبلة.", "url": "https://mohamedelsayed16399-bit.github.io/planet-merge-ar/"}, {"group": "apps", "repo": "aqsatha-ar", "glyph": "money", "cat": "money", "icon": "icon.svg", "new": false, "name": "قسّطها - التقسيط يستاهل ولا لأ؟ احسب الفايدة الحقيقية", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "احسب الفايدة الحقيقية قبل ما تقسط: كاش ولا قسط، والقسط الشهري وجدول السداد.", "url": "https://mohamedelsayed16399-bit.github.io/aqsatha-ar/"}, {"group": "apps", "repo": "tahnea-cards", "glyph": "gift", "cat": "fun", "icon": "icons/icon-512.png", "new": false, "name": "تهنئتي - كروت تهنئة باسم اللي بتحبه", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "كارت تهنئة بالاسم في ثواني وابعته على واتساب.", "url": "https://mohamedelsayed16399-bit.github.io/tahnea-cards/"}, {"group": "apps", "repo": "pdfy-ar", "glyph": "text", "cat": "tools", "icon": "icon-512.png", "new": false, "name": "صور لـ PDF - حوّل صورك لملف PDF واحد", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "حوّل صورك لملف PDF واحد على جهازك، من غير رفع لأي مكان.", "url": "https://mohamedelsayed16399-bit.github.io/pdfy-ar/"}, {"group": "apps", "repo": "zakhrafha-ar", "glyph": "text", "cat": "tools", "icon": "icon.svg", "new": false, "name": "زخرفها - زخرفة الأسماء والنصوص للبايو والواتساب", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "زخرف اسمك أو نصك للبايو والواتساب وانسخه.", "url": "https://mohamedelsayed16399-bit.github.io/zakhrafha-ar/"}, {"group": "apps", "repo": "qassemha-ar", "glyph": "money", "cat": "money", "icon": "icon.svg", "new": false, "name": "قسّمها - تقسيم حساب المطعم", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "قسّم حساب المطعم أو الخروجة بالعدل، مع الخدمة والضريبة والخصم.", "url": "https://mohamedelsayed16399-bit.github.io/qassemha-ar/"}, {"group": "apps", "repo": "dagt-ar", "glyph": "image", "cat": "tools", "icon": "icon.svg", "new": false, "name": "ضغّط صورتك - صغّر حجم الصورة لحد ما تحدده (KB)", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "صغّر صورة لحجم تحدده بالكيلوبايت، مناسب لمواقع التقديم والحكومة.", "url": "https://mohamedelsayed16399-bit.github.io/dagt-ar/"}, {"group": "games", "repo": "feteer-factory-ar", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "مصنع الفطير", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة مصنع الفطير: اعمل فطائر وحسّن عدّاد الإنتاج.", "url": "https://mohamedelsayed16399-bit.github.io/feteer-factory-ar/"}, {"group": "games", "repo": "cairo-tower-ar", "glyph": "puzzle", "cat": "games", "icon": "icon.svg", "new": false, "name": "برج القاهرة", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "اطلع بالبرج لفوق ووقّف الدور في الوقت المظبوط.", "url": "https://mohamedelsayed16399-bit.github.io/cairo-tower-ar/"}, {"group": "games", "repo": "desert-snake-ar", "glyph": "action", "cat": "games", "icon": "icon.svg", "new": false, "name": "ثعبان الصحرا", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "ثعبان عربي: كُل البلح وكبّر، وابعد عن العقارب والحجارة.", "url": "https://mohamedelsayed16399-bit.github.io/desert-snake-ar/"}, {"group": "games", "repo": "mohafzat-quiz-ar", "glyph": "quiz", "cat": "edu", "icon": "icon-512.png", "new": false, "name": "تحدي المحافظات المصرية", "catLabel": "تعليم / كلمات / قصص", "desc": "10 أسئلة عن محافظات مصر وعواصمها، 12 ثانية للسؤال، وشارك نتيجتك.", "url": "https://mohamedelsayed16399-bit.github.io/mohafzat-quiz-ar/"}, {"group": "games", "repo": "night-word-ar", "glyph": "quiz", "cat": "games", "icon": "icon-512.png", "new": false, "name": "كلمة الليلة", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "خمّن كلمة من 4 حروف في 6 محاولات، وكلمة جديدة كل يوم.", "url": "https://mohamedelsayed16399-bit.github.io/night-word-ar/"}, {"group": "apps", "repo": "omrak-ar", "glyph": "calendar", "cat": "fun", "icon": "icon-512.png", "new": false, "name": "عمرك بالتفصيل - عشت كام يوم؟", "catLabel": "أداة إنتاجية / خدمة عربية", "desc": "اعرف عمرك بالأيام والساعات وعدد نبضات القلب ويوم ميلادك الجاي.", "url": "https://mohamedelsayed16399-bit.github.io/omrak-ar/"}, {"group": "games", "repo": "rat-hunt-ar", "glyph": "action", "cat": "games", "icon": "icon-512.png", "new": false, "name": "صيد الفئران", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "اضرب الفار قبل ما يختفي، والفار الذهبي بنقط ووقت زيادة.", "url": "https://mohamedelsayed16399-bit.github.io/rat-hunt-ar/"}, {"group": "games", "repo": "pharaoh-memory-ar", "glyph": "puzzle", "cat": "games", "icon": "icon-512.png", "new": false, "name": "ذاكرة الفراعنة", "catLabel": "لعبة متصفح 2D / تفاعلية", "desc": "لعبة ذاكرة: الكهنة بيضيّئوا الأزرار بترتيب، افتكر الترتيب وكرره.", "url": "https://mohamedelsayed16399-bit.github.io/pharaoh-memory-ar/"}, {"group": "tools", "repo": "Mo", "glyph": "image", "cat": "tools", "icon": "icons/icon-512.png", "new": false, "name": "محسّن الصور", "catLabel": "تحسين صور / فلاتر", "desc": "حسّن صورك تلقائياً بفلاتر وتعديلات بسيطة من المتصفح.", "url": "https://mohamedelsayed16399-bit.github.io/Mo/"}, {"group": "apps", "repo": "arabic-text-fixer", "glyph": "text", "cat": "tools", "icon": null, "new": false, "name": "مصلح النص العربي", "catLabel": "أدوات / نصوص", "desc": "ينضّف النص المنسوخ من PDF وورد: حروف خفية وتطويل ومسافات وسطور مكسّرة — بلا حساب وبلا رفع.", "url": "https://mohamedelsayed16399-bit.github.io/arabic-text-fixer/"}, {"group": "apps", "repo": "ektebha-sah", "glyph": "learn", "cat": "edu", "icon": null, "new": false, "name": "اكتبها صح", "catLabel": "تعليم / إملاء", "desc": "إملاء عربي يومي: اسمع الجملة، اكتبها، وشوف الغلط حرف بحرف مع القاعدة.", "url": "https://mohamedelsayed16399-bit.github.io/ektebha-sah/"}, {"group": "apps", "repo": "masr-el-naharda", "glyph": "calendar", "cat": "edu", "icon": null, "new": false, "name": "النهارده في تاريخ مصر", "catLabel": "تعليم / تاريخ", "desc": "كارت يومي من تاريخ مصر جاهز للمشاركة على واتساب، وتقدر تدوّر على أي يوم تاني.", "url": "https://mohamedelsayed16399-bit.github.io/masr-el-naharda/"}];</script>
+<script>
+var C=window.CATALOG,state={tab:'all',q:'',cat:'all',sort:'new'};
+var GROUPS={all:'الكل',games:'ألعاب',apps:'تطبيقات',tools:'أدوات'};
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function norm(s){return String(s||'').toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/[إأآا]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')}
+function iconUrl(d){return d.icon?d.url.replace(/\/?$/,'/')+d.icon.replace(/^\//,''):''}
+var COLORS=['#7447f5','#00a189','#e04a26','#2563eb','#db2777','#059669','#d97706','#7c3aed'];
+function tile(d,size){var c=COLORS[[].reduce.call(d.repo,function(a,ch){return a+ch.charCodeAt(0)},0)%COLORS.length];
+ return '<div class="tile" style="background:linear-gradient(135deg,'+c+',#141d42);'+(size?'width:'+size+'px;height:'+size+'px;font-size:'+Math.round(size/2.2)+'px':'')+'">'+esc((d.name||'?').trim().charAt(0))+'</div>'}
+function iconHtml(d,size){var u=iconUrl(d);if(!u)return tile(d,size);
+ return '<img class="'+(size?'dicon':'ic')+'" src="'+esc(u)+'" alt="" loading="lazy" onerror="this.outerHTML=window.__tile(\''+d.repo+'\','+(size||0)+')">' }
+window.__tile=function(repo,size){var d=C.filter(function(x){return x.repo===repo})[0];return d?tile(d,size||0):''};
+function completeness(d){return (d.desc?d.desc.length:0)+(d.icon?40:0)+(d.new?10:0)}
+function card(d){return '<article class="card" data-repo="'+esc(d.repo)+'"><button type="button" class="card-open" data-open="'+esc(d.repo)+'" style="all:unset;display:block;width:100%;cursor:pointer">'+iconHtml(d)+'<h3>'+esc(d.name)+'</h3><p class="meta">'+esc(d.catLabel)+'</p>'+(d.new?'<span class="badge">جديد</span>':'')+'</button><a class="install" href="'+esc(d.url)+'" target="_blank" rel="noopener">تثبيت</a></article>'}
+function counts(){var c={all:C.length};Object.keys(GROUPS).forEach(function(g){if(g!=='all')c[g]=C.filter(function(d){return d.group===g}).length});return c}
+function renderTabs(){var c=counts();$('tabs').innerHTML=Object.keys(GROUPS).map(function(g){return '<button type="button" role="tab" class="tab'+(state.tab===g?' on':'')+'" data-tab="'+g+'">'+GROUPS[g]+' ('+c[g]+')</button>'}).join('');
+ $('bottomNav').innerHTML=Object.keys(GROUPS).map(function(g){return '<button type="button" class="'+(state.tab===g?'on':'')+'" data-tab="'+g+'">'+({all:'🏠 الرئيسية',games:'🎮 ألعاب',apps:'📱 تطبيقات',tools:'🧰 أدوات'})[g]+'</button>'}).join('');
+ $('stats').innerHTML='<span class="stat"><b>'+c.all+'</b> مشروع</span><span class="stat"><b>'+c.games+'</b> لعبة</span><span class="stat"><b>'+c.apps+'</b> تطبيق</span><span class="stat"><b>'+c.tools+'</b> أدوات</span>'}
+function cats(){var s={};C.forEach(function(d){if(state.tab==='all'||d.group===state.tab)s[d.catLabel]=1});return Object.keys(s).sort()}
+function renderCats(){var cs=cats();if(state.cat!=='all'&&cs.indexOf(state.cat)<0)state.cat='all';
+ $('catSel').innerHTML='<option value="all">كل التصنيفات الفرعية</option>'+cs.map(function(c){return '<option'+(state.cat===c?' selected':'')+' value="'+esc(c)+'">'+esc(c)+'</option>'}).join('')}
+function filtered(){var q=norm(state.q);var list=C.filter(function(d){
+ if(state.tab!=='all'&&d.group!==state.tab)return false;
+ if(state.cat!=='all'&&d.catLabel!==state.cat)return false;
+ if(q&&norm(d.name+' '+d.repo+' '+d.catLabel+' '+d.desc).indexOf(q)<0)return false;return true});
+ if(state.sort==='az')list.sort(function(a,b){return a.name.localeCompare(b.name,'ar')});
+ else if(state.sort==='complete')list.sort(function(a,b){return completeness(b)-completeness(a)});
+ else list.sort(function(a,b){return (b.new-a.new)||a.name.localeCompare(b.name,'ar')});return list}
+function rowSec(title,list){if(!list.length)return '';return '<section><div class="sec-head"><h2>'+title+'</h2></div><div class="row">'+list.map(card).join('')+'</div></section>'}
+function render(){renderTabs();renderCats();
+ var showHome=state.tab==='all'&&!state.q&&state.cat==='all';
+ $('sections').innerHTML=showHome?
+  rowSec('✨ جديد في ملعب',C.filter(function(d){return d.new}))+
+  rowSec('🎮 مختارات الألعاب',C.filter(function(d){return d.group==='games'}).sort(function(a,b){return completeness(b)-completeness(a)}).slice(0,12))+
+  rowSec('📱 مختارات التطبيقات',C.filter(function(d){return d.group==='apps'}).sort(function(a,b){return completeness(b)-completeness(a)}).slice(0,12))+
+  rowSec('🧰 أدوات مفيدة',C.filter(function(d){return d.group==='tools'})):'';
+ var list=filtered();
+ $('allTitle').textContent=state.q?'نتائج البحث':(GROUPS[state.tab]==='الكل'?'كل المشاريع':GROUPS[state.tab]);
+ $('resCount').textContent=list.length+' مشروع';
+ $('grid').innerHTML=list.map(card).join('');
+ $('empty').hidden=list.length>0;
+ if(!list.length)$('emptyText').textContent='لا نتائج عن «'+state.q+'» ضمن '+GROUPS[state.tab]+(state.cat!=='all'?' / '+state.cat:'')+'. جرّب كلمة أخرى أو امسح الفلاتر.';
+ bindCards()}
+function toast(m){var t=$('toast');t.textContent=m;t.hidden=false;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(function(){t.style.display='none'},2600)}
+function openDetail(repo){var d=C.filter(function(x){return x.repo===repo})[0];if(!d)return;
+ var sim=C.filter(function(x){return x.repo!==repo&&(x.catLabel===d.catLabel||x.group===d.group)}).slice(0,10);
+ $('dwrap').innerHTML='<button class="back" type="button" id="backBtn">‹ رجوع للمتجر</button>'
+ +'<div class="dhead">'+iconHtml(d,96)+'<div><h2>'+esc(d.name)+'</h2><p class="meta" style="font-size:13px">'+esc(d.catLabel)+' • '+GROUPS[d.group]+'</p>'+(d.new?'<span class="badge">جديد</span>':'')+'</div></div>'
+ +'<div class="preview"><div><div class="big">'+({games:'🎮',apps:'📱',tools:'🧰'})[d.group]+'</div><p>'+esc(d.desc)+'</p></div></div>'
+ +'<div class="actions"><a class="open-btn" href="'+esc(d.url)+'" target="_blank" rel="noopener">فتح الآن</a>'
+ +'<a class="inst-btn" href="'+esc(d.url)+'" target="_blank" rel="noopener">تثبيت على الجهاز</a>'
+ +'<button class="share-btn" type="button" id="shareBtn">مشاركة</button></div>'
+ +'<p class="desc-full">'+esc(d.desc)+'</p>'
+ +'<dl class="info"><dt>التصنيف</dt><dd>'+esc(d.catLabel)+'</dd><dt>القسم</dt><dd>'+GROUPS[d.group]+'</dd><dt>التشغيل</dt><dd>من المتصفح، ويُثبَّت كتطبيق على الجهاز من صفحته</dd><dt>المعرّف</dt><dd dir="ltr" style="text-align:right">'+esc(d.repo)+'</dd></dl>'
+ +(sim.length?'<section><div class="sec-head"><h2>مشاريع مشابهة</h2></div><div class="row">'+sim.map(card).join('')+'</div></section>':'');
+ $('detail').classList.add('open');$('detail').scrollTop=0;document.body.style.overflow='hidden';
+ try{history.pushState({repo:repo},'', '#'+repo)}catch(e){}
+ $('backBtn').onclick=closeDetail;
+ $('shareBtn').onclick=function(){var data={title:d.name,text:d.desc,url:d.url};
+  if(navigator.share)navigator.share(data).catch(function(){});
+  else if(navigator.clipboard)navigator.clipboard.writeText(d.url).then(function(){toast('اتنسخ رابط المشروع')});
+  else toast(d.url)};
+ bindCards()}
+function closeDetail(){$('detail').classList.remove('open');document.body.style.overflow='';try{history.pushState({},'',' ')}catch(e){}}
+function bindCards(){document.querySelectorAll('[data-open]').forEach(function(b){b.onclick=function(){openDetail(b.getAttribute('data-open'))}})}
+document.addEventListener('click',function(e){var t=e.target.closest('[data-tab]');if(t){state.tab=t.getAttribute('data-tab');render();window.scrollTo(0,0)}});
+$('q').addEventListener('input',function(){state.q=this.value.trim();render()});
+$('catSel').addEventListener('change',function(){state.cat=this.value;render()});
+$('sortSel').addEventListener('change',function(){state.sort=this.value;render()});
+$('clearBtn').onclick=function(){state.q='';state.cat='all';state.tab='all';$('q').value='';render()};
+window.addEventListener('popstate',function(){if($('detail').classList.contains('open'))closeDetail()});
+render();
+if(location.hash.length>1)openDetail(decodeURIComponent(location.hash.slice(1)));
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').then(function(r){r.update()}).catch(function(){});
+ var reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(reloaded)return;reloaded=true;location.reload()})}
+</script>
 <script src="install.js"></script>
-<script>
-const FAV_KEY = "playhub_favorites";
-const REC_KEY = "playhub_recent_repos";
-const COUNT_KEY = "playhub_open_counts";
-const THEME_KEY = "playhub_theme";
-let openCounts = {};
-try { openCounts = JSON.parse(localStorage.getItem(COUNT_KEY) || "{}"); } catch(e){ openCounts = {}; try{localStorage.removeItem(COUNT_KEY);}catch(_){} }
-if (!openCounts || typeof openCounts !== "object" || Array.isArray(openCounts)) openCounts = {};
-Object.keys(openCounts).forEach(k=>{ const v = +openCounts[k]; if (isFinite(v) && v > 0) openCounts[k] = v; else delete openCounts[k]; });
-let tagFilter = "";
-let tagFilterLabel = "";
-let favs = new Set();
-try { const f = JSON.parse(localStorage.getItem(FAV_KEY) || "[]"); if (Array.isArray(f)) favs = new Set(f.filter(x=>typeof x==="string")); } catch(e){ try{localStorage.removeItem(FAV_KEY);}catch(_){} }
-let filter = "all";
-let catFilter = "all";
-let sortMode = "default";
-const gridEl = document.getElementById("grid");
-const cardsEls = [...gridEl.querySelectorAll(".card")];
-function nrm(s){return String(s||"").toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/ؤ/g,"و").replace(/ئ/g,"ي");}
-cardsEls.forEach((c,i)=>{ c.dataset.idx = i; c.style.setProperty("--i", i); c._hay = nrm(c.dataset.search || ""); });
-const SHARE_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
-const FALLBACK_ICONS = {"phone-organizer":"📂","we-guide-v22":"🧭","Mo":"🖼️"};
-function fallbackTile(c){
-  const d = document.createElement("div");
-  d.className = "card-icon icon-fallback loaded " + (c.dataset.group || "");
-  d.setAttribute("aria-hidden", "true");
-  const t=c.querySelector("h3").textContent.trim(); let hh=0; for(const ch of c.dataset.repo) hh=(hh*31+ch.charCodeAt(0))%360;
-  d.style.background=`linear-gradient(150deg,hsl(${hh} 75% 45%),hsl(${(hh+70)%360} 80% 32%))`; d.style.color="#fff"; d.style.fontWeight="900"; d.style.display="grid"; d.style.placeItems="center"; d.style.fontSize="22px";
-  d.textContent = FALLBACK_ICONS[c.dataset.repo] || t.slice(0,2);
-  return d;
-}
-const COVER_SVGS = {
-  games: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h4M8 7v4M15 10h.01M18 8h.01M17.3 5H6.7a4.7 4.7 0 0 0-4.6 5.6l.9 4.6A3 3 0 0 0 8 17.6c.8 0 1.6-.4 2.1-1L11 15h2l.9 1.6c.5.6 1.3 1 2.1 1a3 3 0 0 0 3-2.4l.9-4.6A4.7 4.7 0 0 0 17.3 5z"/></svg>',
-  apps: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>',
-  tools: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.2 4.2 0 0 0-5.6 5.6L3 18l3 3 6.1-6.1a4.2 4.2 0 0 0 5.6-5.6l-2.8 2.8-2.1-.7-.7-2.1z"/></svg>'
-};
-cardsEls.forEach(c=>{
-  const sh = c.querySelector(".share");
-  if (sh) sh.innerHTML = SHARE_SVG;
-  const cover = document.createElement("div");
-  cover.className = "cover";
-  cover.setAttribute("aria-hidden", "true");
-  cover.innerHTML = COVER_SVGS[c.dataset.group] || COVER_SVGS.games;
-  c.insertBefore(cover, c.firstChild);
-  const h3 = c.querySelector("h3");
-  const row = document.createElement("div"); row.className = "title-row";
-  h3.parentNode.insertBefore(row, h3);
-  const wrap = document.createElement("span"); wrap.className = "icon-wrap";
-  const parts = h3.textContent.split(/\s+[-|\u2014]\s+/);
-  if (parts.length > 1) {
-    h3.textContent = parts[0].trim();
-    const rest = parts.slice(1).join(" - ").trim();
-    const dsc = c.querySelector(".desc");
-    const dn = dsc ? dsc.textContent.replace(/[.،,؛:!؟\s]+$/g, "").trim() : "";
-    const nrm = (x) => x.replace(/[‐‑‒]/g, "-").replace(/s+/g, " ").replace(/[.،,؛:!؟]+$/g, "").trim();
-    const probe = nrm(rest).slice(0, Math.min(8, rest.length));
-    if (dsc && rest && !nrm(dn).includes(probe)) dsc.textContent = rest + " — " + dsc.textContent;
-  }
-  const ip = c.dataset.icon;
-  const base = c.querySelector(".open").href;
-  const tries = [...new Set([ip,"icon-512.png","icons/icon-512.png","icon-192.png","icon.svg","favicon.svg","favicon.ico"].filter(Boolean))];
-  const img = document.createElement("img");
-  img.className = "card-icon"; img.loading = "lazy"; img.alt = ""; img.width = 56; img.height = 56;
-  let ti = 0;
-  img.onload = ()=>{ img.classList.add("loaded"); c._iconSrc = img.src; };
-  img.onerror = ()=>{ ti++; if (ti < tries.length) img.src = base + tries[ti]; else img.replaceWith(fallbackTile(c)); };
-  img.src = base + tries[0];
-  wrap.appendChild(img);
-  row.appendChild(wrap);
-  row.appendChild(h3);
-  const catEl = c.querySelector(".cat");
-  if (catEl) {
-    const tags = catEl.textContent.split("/").map(s=>s.trim()).filter(Boolean);
-    c._tags = tags.map(nrm);
-    const tw = document.createElement("div"); tw.className = "tags";
-    tags.forEach(t=>{
-      const b = document.createElement("button"); b.type = "button"; b.className = "tag";
-      b.textContent = t; b.dataset.tag = nrm(t);
-      b.setAttribute("aria-label", "تصفية حسب: " + t);
-      tw.appendChild(b);
-    });
-    catEl.replaceWith(tw);
-  } else { c._tags = []; }
-});
-function paintFavs(){cardsEls.forEach(c=>{const b=c.querySelector(".fav");const on=favs.has(c.dataset.repo);b.textContent=on?"★":"☆";b.setAttribute("aria-pressed",on);});}
-function paintCounts(){
-  const total = cardsEls.length;
-  const by = {};
-  cardsEls.forEach(c=>{ by[c.dataset.group] = (by[c.dataset.group]||0)+1; });
-  document.querySelectorAll("#chips button[data-filter]").forEach(b=>{
-    const f = b.dataset.filter;
-    const label = b.textContent.replace(/\s*\(\d+\)\s*$/,"").trim();
-    const n = f==="all" ? total : f==="favs" ? favs.size : f==="new" ? cardsEls.filter(c=>c.dataset.new).length : (by[f]||0);
-    b.textContent = label + " (" + n + ")";
-    b.setAttribute("aria-pressed", f===filter);
-  });
-  const sub = document.getElementById("heroSub");
-  if (sub) sub.textContent = "كل الألعاب والتطبيقات والأدوات العربية في مكان واحد — " + total + " مشروعاً";
-  const setStat = (id, v)=>{ const el = document.getElementById(id); if (el) el.textContent = v; };
-  setStat("statTotal", total); setStat("statGames", by.games||0); setStat("statApps", by.apps||0); setStat("statTools", by.tools||0);
-  const setCls = (cls, v)=>{ document.querySelectorAll("." + cls).forEach(el=>{ el.textContent = v; }); };
-  setCls("fstat-total", total); setCls("fstat-games", by.games||0); setCls("fstat-apps", by.apps||0); setCls("fstat-tools", by.tools||0);
-}
-let rankedBySearch = false;
-function apply(){
-  const words = nrm(document.getElementById("search").value).split(/\s+/).filter(Boolean);
-  const info = cardsEls.map(c=>{
-    const okG = filter==="all" || (filter==="favs" ? favs.has(c.dataset.repo) : filter==="new" ? !!c.dataset.new : c.dataset.group===filter);
-    const okC = catFilter==="all" || c.dataset.cat===catFilter;
-    const okT = !tagFilter || (c._tags||[]).includes(tagFilter);
-    const hits = words.filter(w=>c._hay.includes(w)).length;
-    const strict = !words.length || hits===words.length;
-    return {c, okG, okC, okT, hits, strict};
-  });
-  const strictShown = info.filter(x=>x.okG && x.okT && x.okC && x.strict).length;
-  const fallback = words.length>1 && strictShown===0;
-  let shown = 0;
-  info.forEach(x=>{
-    const show = x.okG && x.okT && x.okC && (fallback ? x.hits>0 : x.strict);
-    x.c.style.display = show ? "" : "none";
-    if (show) shown++;
-  });
-  if (fallback) {
-    [...info].sort((a,b)=>(b.hits-a.hits) || ((+a.c.dataset.idx)-(+b.c.dataset.idx))).forEach(x=>gridEl.appendChild(x.c));
-    rankedBySearch = true;
-  } else if (rankedBySearch) {
-    rankedBySearch = false;
-    applySort();
-  }
-  document.getElementById("empty").style.display = shown ? "none" : "block";
-  document.getElementById("resCount").textContent = "عدد النتائج: " + shown;
-  const rb = document.getElementById("recentBox");
-  if (rb) rb.hidden = shown===0 || !document.getElementById("recentRow").children.length;
-  const tb = document.getElementById("tagBar");
-  tb.style.display = tagFilter ? "flex" : "none";
-  if (tagFilter) document.getElementById("tagBarText").textContent = "تصنيف: " + tagFilterLabel;
-}
-function applySort(){
-  const sorted = [...cardsEls].sort((a,b)=>{
-    if (sortMode==="name-asc") return a.querySelector("h3").textContent.localeCompare(b.querySelector("h3").textContent,"ar");
-    if (sortMode==="name-desc") return b.querySelector("h3").textContent.localeCompare(a.querySelector("h3").textContent,"ar");
-    if (sortMode==="most-opened") return ((openCounts[b.dataset.repo]||0) - (openCounts[a.dataset.repo]||0)) || ((+a.dataset.idx) - (+b.dataset.idx));
-    return (+a.dataset.idx) - (+b.dataset.idx);
-  });
-  sorted.forEach(c=>gridEl.appendChild(c));
-}
-function getRecent(){ try { const r = JSON.parse(localStorage.getItem(REC_KEY) || "[]"); return Array.isArray(r) ? r.filter(x=>typeof x==="string") : []; } catch(e){ try{localStorage.removeItem(REC_KEY);}catch(_){} return []; } }
-function renderRecent(){
-  const box = document.getElementById("recentBox"), row = document.getElementById("recentRow");
-  const items = getRecent().map(repo=>cardsEls.find(c=>c.dataset.repo===repo)).filter(Boolean);
-  box.hidden = !items.length || document.getElementById("empty").style.display === "block";
-  row.innerHTML = "";
-  items.forEach(c=>{
-    const a = document.createElement("a");
-    a.className = "recent-chip";
-    a.href = c.querySelector(".open").href;
-    a.target = "_blank"; a.rel = "noopener";
-    a.dataset.recentRepo = c.dataset.repo;
-    a.textContent = c.querySelector("h3").textContent;
-    row.appendChild(a);
-  });
-}
-function pushRecent(repo){
-  const r = getRecent().filter(x=>x!==repo);
-  r.unshift(repo);
-  localStorage.setItem(REC_KEY, JSON.stringify(r.slice(0,8)));
-  renderRecent();
-}
-function countOpen(repo){
-  openCounts[repo] = (openCounts[repo]||0) + 1;
-  localStorage.setItem(COUNT_KEY, JSON.stringify(openCounts));
-  paintOpens();
-  if (sortMode==="most-opened") applySort();
-}
-function paintOpens(){
-  cardsEls.forEach(c=>{
-    const n = openCounts[c.dataset.repo] || 0;
-    let el = c.querySelector(".opens");
-    if (n > 0) {
-      if (!el) { el = document.createElement("p"); el.className = "opens"; c.querySelector(".repo").after(el); }
-      el.textContent = "🔥 فتحتها " + n + (n===1 ? " مرة" : " مرات");
-      el.hidden = false;
-    } else if (el) { el.hidden = true; }
-  });
-}
-function paintTags(){
-  gridEl.querySelectorAll(".tag").forEach(b=>b.classList.toggle("active", b.dataset.tag===tagFilter && tagFilter!==""));
-}
-function toast(m){
-  const t = document.getElementById("toast");
-  t.textContent = m; t.hidden = false;
-  clearTimeout(t._h); t._h = setTimeout(()=>{ t.hidden = true; }, 2200);
-}
-async function shareCard(c){
-  const a = c.querySelector(".open"), title = c.querySelector("h3").textContent, url = a.href;
-  if (navigator.share) { try { await navigator.share({title:title, url:url}); } catch(e){} }
-  else { try { await navigator.clipboard.writeText(url); toast("اتنسخ الرابط"); } catch(e){ toast(url); } }
-}
-let deb;
-document.getElementById("search").addEventListener("input", ()=>{ clearTimeout(deb); deb = setTimeout(apply, 120); });
-document.getElementById("chips").addEventListener("click", e=>{
-  const b = e.target.closest("button[data-filter]"); if (!b) return;
-  filter = b.dataset.filter;
-  document.querySelectorAll("#chips button").forEach(x=>x.classList.toggle("active", x===b));
-  paintCounts(); apply();
-});
-function paintCatCounts(){
-  const by = {};
-  cardsEls.forEach(c=>{ by[c.dataset.cat] = (by[c.dataset.cat]||0)+1; });
-  document.querySelectorAll("#cats button[data-cat]").forEach(b=>{
-    const k = b.dataset.cat;
-    const label = b.textContent.replace(/\s*\(\d+\)\s*$/,"").trim();
-    b.textContent = label;
-    b.setAttribute("aria-pressed", k===catFilter);
-    b.classList.toggle("active", k===catFilter);
-  });
-}
-document.getElementById("cats").addEventListener("click", e=>{
-  const b = e.target.closest("button[data-cat]"); if (!b) return;
-  catFilter = catFilter === b.dataset.cat && b.dataset.cat !== "all" ? "all" : b.dataset.cat;
-  paintCatCounts(); apply();
-});
-document.getElementById("sortSel").addEventListener("change", e=>{ sortMode = e.target.value; applySort(); });
-document.getElementById("grid").addEventListener("click", e=>{
-  const card = e.target.closest(".card"); if (!card) return;
-  if (e.target.closest(".tag")) {
-    const t = e.target.closest(".tag");
-    if (tagFilter === t.dataset.tag) { tagFilter = ""; tagFilterLabel = ""; }
-    else { tagFilter = t.dataset.tag; tagFilterLabel = t.textContent; }
-    paintTags(); apply();
-  } else if (e.target.closest(".fav")) {
-    const repo = card.dataset.repo;
-    favs.has(repo) ? favs.delete(repo) : favs.add(repo);
-    localStorage.setItem(FAV_KEY, JSON.stringify([...favs]));
-    paintFavs(); paintCounts(); apply();
-  } else if (e.target.closest(".share")) {
-    shareCard(card);
-  } else if (e.target.closest(".open")) {
-    pushRecent(card.dataset.repo);
-    countOpen(card.dataset.repo);
-  }
-});
-document.getElementById("recentRow").addEventListener("click", e=>{
-  const a = e.target.closest(".recent-chip"); if (a) { pushRecent(a.dataset.recentRepo); countOpen(a.dataset.recentRepo); }
-});
-document.getElementById("clearBtn").addEventListener("click", ()=>{
-  document.getElementById("search").value = "";
-  filter = "all"; catFilter = "all";
-  document.querySelectorAll("#chips button").forEach(x=>x.classList.toggle("active", x.dataset.filter==="all"));
-  paintCounts(); paintCatCounts(); apply();
-});
-document.getElementById("tagClear").addEventListener("click", ()=>{
-  tagFilter = ""; tagFilterLabel = "";
-  paintTags(); apply();
-});
-document.getElementById("randBtn").addEventListener("click", ()=>{
-  const vis = cardsEls.filter(c=>c.style.display!=="none");
-  if (!vis.length) { toast("لا نتائج للاختيار منها"); return; }
-  const pick = vis[Math.floor(Math.random()*vis.length)];
-  cardsEls.forEach(c=>c.classList.remove("picked"));
-  pick.classList.add("picked");
-  pick.scrollIntoView({behavior:"smooth", block:"center"});
-  toast("اخترنا لك: " + pick.querySelector("h3").textContent);
-});
-const themeBtn = document.getElementById("themeBtn");
-const SUN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
-const MOON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>';
-function paintTheme(){
-  const light = document.documentElement.dataset.theme === "light";
-  themeBtn.innerHTML = (light ? MOON_SVG + " المظهر الداكن" : SUN_SVG + " المظهر الفاتح");
-  const mc = document.querySelector('meta[name="theme-color"]');
-  if (mc) mc.setAttribute("content", light ? "#e9eefb" : "#070c1d");
-}
-themeBtn.addEventListener("click", ()=>{
-  const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
-  document.documentElement.dataset.theme = next;
-  localStorage.setItem(THEME_KEY, next);
-  paintTheme();
-});
-document.getElementById("shareHubBtn").addEventListener("click", async ()=>{
-  const url = location.href, title = document.title;
-  if (navigator.share) { try { await navigator.share({title:title, url:url}); } catch(e){} }
-  else { try { await navigator.clipboard.writeText(url); toast("اتنسخ رابط المنصة"); } catch(e){ toast(url); } }
-});
-document.addEventListener("keydown", e=>{
-  const t = e.target;
-  const typing = t && (t.tagName==="INPUT" || t.tagName==="TEXTAREA" || t.tagName==="SELECT" || t.isContentEditable);
-  if (e.key === "/" && !typing) { e.preventDefault(); document.getElementById("search").focus(); }
-  else if (e.key === "Escape" && t === document.getElementById("search")) { t.value = ""; apply(); }
-});
-const reducedMotion = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
-const auroraEl = document.querySelector(".aurora");
-const progressEl = document.getElementById("progressBar");
-const toTopBtn = document.getElementById("toTop");
-const controlsEl = document.querySelector(".controls");
-let ticking = false;
-function onScroll(){
-  const y = window.scrollY || 0;
-  const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-  if (progressEl) progressEl.style.transform = "scaleX(" + Math.min(1, y / max) + ")";
-  if (auroraEl && !reducedMotion) auroraEl.style.transform = "translateY(" + Math.min(y * 0.08, 120) + "px)";
-  if (controlsEl) controlsEl.classList.toggle("scrolled", y > 10);
-  if (toTopBtn) toTopBtn.classList.toggle("show", y > 600);
-  ticking = false;
-}
-function scheduleScroll(){
-  if (ticking) return;
-  ticking = true;
-  requestAnimationFrame(onScroll);
-  setTimeout(()=>{ if (ticking) onScroll(); }, 60);
-}
-window.addEventListener("scroll", scheduleScroll, {passive:true});
-window.addEventListener("resize", scheduleScroll, {passive:true});
-onScroll();
-if (toTopBtn) toTopBtn.addEventListener("click", ()=>{ window.scrollTo({top:0, behavior: reducedMotion ? "auto" : "smooth"}); });
-if (window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches) {
-  gridEl.addEventListener("pointermove", e=>{
-    const card = e.target.closest(".card"); if (!card) return;
-    const r = card.getBoundingClientRect();
-    card.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100) + "%");
-    card.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100) + "%");
-  });
-}
-paintFavs(); paintCounts(); paintCatCounts(); renderRecent(); paintOpens(); paintTheme(); apply();
-if ("serviceWorker" in navigator) {
-  let __reloaded=false;
-  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!__reloaded){__reloaded=true;location.reload();}});
-  navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{});
-}
-</script>
-<div id="toast" class="toast" hidden></div>
-<style>@media(max-width:640px){.chips,.catsrow{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding-inline:16px;scroll-padding-inline:16px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%)}.chips::-webkit-scrollbar,.catsrow::-webkit-scrollbar{display:none}}</style><style id="native-dark">
-:root{color-scheme:dark}
-:root[data-theme="light"]{color-scheme:light}
-select option{background:var(--card);color:var(--text)}
-</style>
-<style id="game-detail-v2">
-/* صفحة تفاصيل اللعبة — هوية ملعب البنفسجي/السماوي */
-.gd-banner{position:relative;height:150px;border-radius:26px;overflow:hidden;background:linear-gradient(120deg,#2e1065,#7c3aed 55%,#0e7490);margin-top:6px}
-.gd-banner::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:22px 22px}
-.gd-banner .pix{position:absolute;font-size:15px;opacity:.9}
-.gd-banner .tag{position:absolute;top:12px;inset-inline-end:16px;inset-inline-start:auto;background:#0d0a1fcc;color:#22d3ee;border:1px solid #22d3ee66;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:800}
-.gd-hero{display:flex;gap:15px;align-items:flex-end;margin:-42px 6px 0;position:relative;z-index:1}
-.gd-icon{position:relative;overflow:hidden}.gd-icon .gd-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}.gd-icon .gd-init{opacity:.9}
-.gd-icon{width:96px;height:96px;flex:0 0 96px;border-radius:28px;border:3px solid var(--bg,#0d0a1f);background:linear-gradient(150deg,#134e4a,#2dd4bf);display:grid;place-items:center;font-size:52px;box-shadow:0 14px 34px #000a;transform:rotate(-3deg);background-size:cover;background-position:center}
-.gd-hero h2{margin:0!important;font-size:27px;font-weight:900}
-.gd-short{margin:5px 0 0;color:var(--muted);line-height:1.7;font-size:14px}
-.gd-chips{display:flex;gap:7px;margin:16px 2px 0;flex-wrap:wrap}
-.gd-chip{border:1px solid #2b2160;background:#7c3aed14;border-radius:999px;padding:5px 12px;font-size:12px;color:#cfc9ff}
-.gd-stats{display:flex;margin:20px 0 4px;background:var(--card,#171233);border:1px solid #2b2160;border-radius:20px;padding:16px 6px}
-.gd-stat{flex:1;text-align:center;min-width:0}
-.gd-stat+.gd-stat{border-inline-start:1px dashed #2b2160}
-.gd-stat b{display:block;font-size:16px}
-.gd-stat span{color:var(--muted);font-size:11px}
-.gd-play{display:block;width:100%;margin-top:18px;border:0;cursor:pointer;min-height:60px;background:linear-gradient(90deg,#7c3aed,#2563eb 60%,#22d3ee);color:#fff;font:inherit;font-weight:900;font-size:19px;border-radius:18px;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 18px) 100%,0 100%);box-shadow:0 12px 28px #7c3aed55}
-.gd-play:active{transform:scale(.99)}
-.gd-sub{display:flex;gap:10px;margin-top:12px}
-.gd-sub button{flex:1;min-height:48px;border-radius:14px;font:inherit;font-weight:800;cursor:pointer;background:transparent;border:1.5px solid #2b2160;color:inherit}
-.gd-shots[hidden]{display:none}.gd-shots{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
-.gd-shot{flex:0 0 62%;aspect-ratio:4/5;border-radius:22px;border:1px solid #2b2160;scroll-snap-align:start;display:grid;place-items:center;font-size:56px;background:linear-gradient(160deg,#1e1b4b,#0f766e);background-size:cover;background-position:center}
-.gd-shot:nth-child(2){background-image:linear-gradient(160deg,#4c1d95,#9d174d)}
-.gd-shot:nth-child(3){background-image:linear-gradient(160deg,#164e63,#365314)}
-.gd-rate{display:flex;gap:18px;align-items:center}
-.gd-rate .num{font-size:44px;font-weight:900;line-height:1;background:linear-gradient(180deg,#fff,#a5b4fc);-webkit-background-clip:text;background-clip:text;color:transparent}
-html[data-theme="light"] .gd-rate .num{background:linear-gradient(180deg,#2e1065,#0891b2);-webkit-background-clip:text;background-clip:text}
-.gd-cm{display:flex;gap:11px;padding:12px 2px;border-bottom:1px solid #7c3aed22}
-.gd-ava{width:40px;height:40px;flex:0 0 40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff;font-size:18px}
-</style>
-<style id="hub-detail">
-#hubDetail{position:fixed;inset:0;z-index:99;background:rgba(4,6,18,.72);backdrop-filter:blur(6px);overflow-y:auto;padding:14px}
-#hubDetail[hidden]{display:none}
-.hd-card{max-width:560px;margin:0 auto;background:var(--bg2,#0c1330);color:var(--text);border:1px solid #2b2160;border-radius:28px;padding:16px 16px 26px}
-.hd-back{min-height:44px;border-radius:999px;border:1.5px solid #2b2160;background:transparent;color:inherit;font:inherit;font-weight:800;padding:0 18px;cursor:pointer}
-.card{cursor:pointer}
-.hd-stars button{font-size:30px;background:none;border:0;cursor:pointer;color:#5b6690;padding:4px}
-.hd-stars button.on{color:#22d3ee}
-#hdComment{width:100%;box-sizing:border-box;border-radius:14px;border:1px solid #2b2160;background:transparent;color:inherit;font:inherit;padding:12px;min-height:48px}
-</style>
-<div id="hubDetail" hidden role="dialog" aria-modal="true"><div class="hd-card" id="hdCard"></div></div>
-<script>
-(function(){
-const ov=document.getElementById('hubDetail'),box=document.getElementById('hdCard');
-const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const GL={games:'ألعاب',apps:'تطبيقات',tools:'أدوات'};
-function openDetail(c){
-  const title=c.querySelector('h3').textContent.trim(),desc=(c.querySelector('.desc')||{}).textContent||'';
-  const url=c.querySelector('.open').href,repo=c.dataset.repo,icon=c._iconSrc||(c.dataset.icon?new URL(c.dataset.icon,url).href:'');
-  const tags=[...c.querySelectorAll('.tag')].map(t=>t.textContent);
-  const rate=+(localStorage.getItem('playhub_rate_'+repo)||0);
-  const comments=JSON.parse(localStorage.getItem('playhub_cm_'+repo)||'[]');
-  box.innerHTML=`<button class="hd-back" id="hdBack">‹ رجوع للمنصة</button>
-  <div class="gd-banner"><span class="pix" style="top:16px;inset-inline-start:22px">🟪</span><span class="pix" style="top:34px;inset-inline-end:30px">🟦</span><span class="tag">${esc(GL[c.dataset.group]||'')} · ملعب</span></div>
-  <div class="gd-hero"><div class="gd-icon"><span class="gd-init">${esc(title.slice(0,2))}</span>${icon?`<img class="gd-img" src="${esc(icon)}" alt="" onerror="this.remove()">`:''}</div><div><h2>${esc(title)}</h2><p class="gd-short">${esc(desc)}</p></div></div>
-  <div class="gd-chips">${tags.map(t=>`<span class="gd-chip">${esc(t)}</span>`).join('')}</div>
-  <div class="gd-shots" id="hdShots" hidden></div>
-  <div class="gd-stats"><div class="gd-stat"><b>${esc(GL[c.dataset.group]||'')}</b><span>النوع</span></div><div class="gd-stat"><b>${rate?rate+' ★':'—'}</b><span>تقييمك</span></div><div class="gd-stat"><b>${comments.length}</b><span>تعليق</span></div></div>
-  <a class="gd-play" style="display:grid;place-items:center;text-decoration:none" href="${esc(url)}" target="_blank" rel="noopener">${c.dataset.group==='games'?'▶ العب الآن':'▶ افتح الآن'}</a>
-  <h2>الوصف</h2><div class="box"><p style="line-height:1.95;margin:0">${esc(desc)}</p></div>
-  <h2>قيّم ${esc(title)}</h2><div class="hd-stars">${[1,2,3,4,5].map(n=>`<button data-star="${n}" class="${n<=rate?'on':''}" aria-label="${n} نجوم">★</button>`).join('')}</div>
-  <h2>التعليقات (${comments.length})</h2><div id="hdCms">${comments.map(m=>`<div class="gd-cm"><span class="gd-ava">🎮</span><p style="margin:0;line-height:1.8">${esc(m)}</p></div>`).join('')||'<p class="meta">لسه مفيش تعليقات — اكتب أول تعليق.</p>'}</div>
-  <input id="hdComment" placeholder="اكتب تعليقك"><button class="gd-play" id="hdSend" style="min-height:50px;font-size:16px">انشر التعليق</button>`;
-  ov.hidden=false;document.body.style.overflow='hidden';ov.scrollTop=0;
-  const sh=document.getElementById('hdShots');
-  if(sh){
-    const src=new URL('shot-1.png',url).href, im=new Image();
-    im.onload=()=>{sh.innerHTML=`<div class="gd-shot" style="aspect-ratio:16/9;overflow:hidden;background:#000"><img src="${src}" alt="" style="width:100%;height:100%;object-fit:contain"></div>`;sh.hidden=false;};
-    im.onerror=()=>{sh.hidden=true;sh.remove();};
-    im.src=src;
-  }
-  document.getElementById('hdBack').onclick=close;
-  box.querySelectorAll('[data-star]').forEach(b=>b.onclick=()=>{localStorage.setItem('playhub_rate_'+repo,b.dataset.star);openDetail(c);});
-  document.getElementById('hdSend').onclick=()=>{const v=document.getElementById('hdComment').value.trim();if(!v)return;comments.push(v);localStorage.setItem('playhub_cm_'+repo,JSON.stringify(comments));openDetail(c);};
-}
-function close(){ov.hidden=true;document.body.style.overflow='';}
-ov.addEventListener('click',e=>{if(e.target===ov)close();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
-document.getElementById('grid').addEventListener('click',e=>{
-  const card=e.target.closest('.card');if(!card)return;
-  if(e.target.closest('.fav,.share,.tag'))return;
-  e.preventDefault();openDetail(card);
-});
-})();
-</script>
 </body>
-  </html>
-
-
-
+</html>
