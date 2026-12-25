@@ -73,6 +73,22 @@ html[data-theme="light"]{--bg:#f4f6fb;--surface:#ffffff;--surface2:#eef1fa;--bor
 .gallery figure{flex:0 0 min(78vw,320px);scroll-snap-align:start;margin:0}
 .gallery img{width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top;border-radius:20px;border:1px solid var(--border2);display:block;background:var(--surface2)}
 .gallery figcaption{font-size:12px;color:var(--muted);margin-top:6px;text-align:center}
+.pcard{flex:0 0 232px;scroll-snap-align:start;background:var(--surface);border:1px solid var(--border);border-radius:20px;overflow:hidden;text-align:right;color:var(--text)}
+.pcard .pshot{width:100%;height:150px;object-fit:cover;object-position:top;display:block;background:var(--surface2)}
+.pcard .pbody{padding:12px;display:flex;gap:10px;align-items:center}
+.pcard .ic{width:52px;height:52px;border-radius:14px;flex:none}
+.pcard h3{font-size:14px;margin:0 0 3px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pcard .install{margin:0 12px 12px;width:calc(100% - 24px)}
+.feat{display:flex;gap:14px;overflow-x:auto;padding:12px 2px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.feat::-webkit-scrollbar{display:none}
+.fcard{position:relative;flex:0 0 min(86vw,340px);scroll-snap-align:start;border-radius:24px;overflow:hidden;border:1px solid var(--border2);background:var(--surface);color:#fff;text-align:right;padding:0;cursor:pointer}
+.fcard img.fshot{width:100%;height:300px;object-fit:cover;object-position:top;display:block}
+.fcard .fover{position:absolute;inset:auto 0 0 0;padding:44px 16px 14px;background:linear-gradient(transparent,rgba(4,8,28,.92));display:flex;gap:12px;align-items:center}
+.fcard .ic{width:56px;height:56px;border-radius:15px;flex:none}
+.fcard h3{margin:0 0 3px;font-size:17px;line-height:1.4}
+.fcard .meta{color:#cfd9ff}
+.gallery figure{flex-basis:min(72vw,290px)}
+
 </style>
 </head>
 <body>
@@ -103,9 +119,14 @@ var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function norm(s){return String(s||'').toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/[إأآا]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')}
 var ICONEXT={"masareefy": "webp", "daily-muslim-app": "webp", "hikayat-series": "svg", "arabic-explainer-studio": "webp", "aadati-pro": "webp", "tahaddi-almalumat": "webp", "harb-el-cards": "webp", "ikhtar-moghamartak-ar": "webp", "iqaa-game": "webp", "typing-race-ar": "webp", "kalemat-alyoum-ar": "webp", "hafez-cards": "webp", "marsama-ar": "webp", "skeleton-battle-3d": "svg", "tasbeeh-app-ar": "webp", "alamna-virtual-world": "svg", "foul-man-ar": "webp", "balcony-war-ar": "webp", "game-maker-ar": "svg", "king-of-the-river-3d": "webp", "crazy-cairo-3d": "webp", "video-studio-ar": "svg", "game-engine-3d-ar": "svg", "taarafni": "svg", "shahada": "svg", "ai-image-bot": "svg", "phone-organizer": "webp", "ghost-yourself-game": "svg", "pharaoh-world-3d": "svg", "Survey": "svg", "rule-flip-ar": "svg", "nile-civilization-ar": "svg", "face-studio-ar": "svg", "sand-sword-rpg": "svg", "echo-loop-ar": "svg", "Love-game": "svg", "mind-arena-ar": "svg", "pharaoh-curse-3d": "svg", "neon-storm-3d": "svg", "time-loop-ar": "svg", "desert-deck-ar": "svg", "tank-war-3d": "svg", "space-guard-3d": "svg", "speed-reader-ar": "svg", "tahnea-cards": "svg", "Mo": "webp", "ektebha-sah": "webp", "arabic-text-fixer": "webp", "masr-el-naharda": "webp", "sotouh-game": "svg", "aqsatha-ar": "svg", "arabic-snake-game": "svg", "arena-online-v2": "svg", "arena-online": "svg", "bill-split-ar": "svg", "cairo-tower-ar": "svg", "castle-guard-3d": "svg", "cinema-studio-3d": "svg", "countdown-ar": "svg", "dagt-ar": "svg", "dawwarha-wheel": "svg", "desert-snake-ar": "svg", "econ-world-sim": "svg", "fatoorty-ar": "svg", "feteer-factory-ar": "svg", "focus-timer-app": "svg", "galaxy-runner-3d": "svg", "gam3eya": "svg", "habits-tracker-app": "svg", "highway-chase-3d": "svg", "js-flashcards-ar": "svg", "js-playground-ar": "svg", "kartak-cards": "svg", "karti-card": "svg", "knight-arena-3d": "svg", "laser-mirrors-ar": "svg", "living-city-3d": "svg", "meme-studio-ar": "svg", "mohafzat-quiz-ar": "svg", "night-word-ar": "svg", "notes-app-ar": "svg", "omrak-ar": "svg", "orbit-hopper-ar": "svg", "pdfy-ar": "svg", "pharaoh-memory-ar": "svg", "pirate-battle-3d": "svg", "planet-merge-ar": "svg", "qassemha-ar": "svg", "rat-hunt-ar": "svg", "seefy-cv": "svg", "shadow-dungeon-ar": "svg", "shop-toolkit-ar": "svg", "speech-to-text": "svg", "typing-test-ar": "svg", "watsdirect-ar": "svg", "weather-app-ar": "svg", "whatsapp-chat-viewer": "svg", "zakhrafha-ar": "svg", "zombie-siege-3d": "svg", "masrofy-app": "svg", "egypt-games": "svg", "echoes-game": "svg"};
-function iconHtml(d,size){var e=ICONEXT[d.repo]||'svg';return '<img class="'+(size?'dicon':'ic')+'" src="assets/icons/'+esc(d.repo)+'.'+e+'" alt="أيقونة '+esc(d.name)+'" loading="lazy">'}
+function iconHtml(d,size){return '<img class="'+(size?'dicon':'ic')+'" src="assets/icons/'+esc(d.repo)+'.svg" alt="أيقونة '+esc(d.name)+'" loading="lazy">'}
 function completeness(d){return (d.desc?d.desc.length:0)+(d.icon?40:0)+(d.new?10:0)}
 function card(d){return '<article class="card" data-repo="'+esc(d.repo)+'"><button type="button" class="card-open" data-open="'+esc(d.repo)+'" style="all:unset;display:block;width:100%;cursor:pointer">'+iconHtml(d)+'<h3>'+esc(d.name)+'</h3><p class="meta">'+esc(d.catLabel)+'</p>'+(d.new?'<span class="badge">جديد</span>':'')+'</button><a class="install" href="'+esc(d.url)+'" target="_blank" rel="noopener">تثبيت</a></article>'}
+var SHOT2=["egypt-games", "echoes-game", "daily-muslim-app", "hikayat-series", "shop-toolkit-ar", "aadati-pro", "arabic-snake-game", "masareefy", "harb-el-cards", "hafez-cards", "ikhtar-moghamartak-ar", "kalemat-alyoum-ar", "tahaddi-almalumat", "typing-race-ar", "tasbeeh-app-ar", "galaxy-runner-3d", "econ-world-sim", "sotouh-game", "foul-man-ar", "alamna-virtual-world", "video-studio-ar", "game-engine-3d-ar", "phone-organizer", "taarafni", "speech-to-text", "shahada", "masrofy-app", "bill-split-ar", "Survey", "nile-civilization-ar", "rule-flip-ar", "face-studio-ar", "echo-loop-ar", "typing-test-ar", "pharaoh-curse-3d", "mind-arena-ar", "meme-studio-ar", "gam3eya", "countdown-ar", "speed-reader-ar", "seefy-cv", "orbit-hopper-ar", "habits-tracker-app", "focus-timer-app", "kartak-cards", "karti-card", "watsdirect-ar", "dawwarha-wheel", "js-flashcards-ar", "fatoorty-ar", "tahnea-cards", "pdfy-ar", "zakhrafha-ar", "qassemha-ar", "cairo-tower-ar", "rat-hunt-ar", "arabic-text-fixer", "masr-el-naharda"];
+function shotImg(d,cls){return '<img class="'+cls+'" src="assets/shots/'+esc(d.repo)+'.webp" alt="صورة دعائية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.style.display=\'none\'">'}
+function pcard(d){return '<article class="pcard" data-repo="'+esc(d.repo)+'"><button type="button" class="card-open" data-open="'+esc(d.repo)+'" style="all:unset;display:block;width:100%;cursor:pointer">'+shotImg(d,'pshot')+'<span class="pbody">'+iconHtml(d)+'<span><h3>'+esc(d.name)+'</h3><p class="meta">'+esc(d.catLabel)+'</p>'+(d.new?'<span class="badge">جديد</span>':'')+'</span></span></button><a class="install" href="'+esc(d.url)+'" target="_blank" rel="noopener">تثبيت</a></article>'}
+function fcard(d){return '<button type="button" class="fcard" data-open="'+esc(d.repo)+'">'+shotImg(d,'fshot')+'<span class="fover">'+iconHtml(d)+'<span><h3>'+esc(d.name)+'</h3><p class="meta">'+esc(d.catLabel)+'</p></span></span></button>'}
+function featSec(list){if(!list.length)return '';return '<section><div class="sec-head"><h2>أبرز الألعاب — صور من جوه اللعب</h2></div><div class="feat">'+list.map(fcard).join('')+'</div></section>'}
 function counts(){var c={all:C.length};Object.keys(GROUPS).forEach(function(g){if(g!=='all')c[g]=C.filter(function(d){return d.group===g}).length});return c}
 function renderTabs(){var c=counts();$('tabs').innerHTML=Object.keys(GROUPS).map(function(g){return '<button type="button" role="tab" class="tab'+(state.tab===g?' on':'')+'" data-tab="'+g+'">'+GROUPS[g]+' ('+c[g]+')</button>'}).join('');
  $('bottomNav').innerHTML=Object.keys(GROUPS).map(function(g){return '<button type="button" class="'+(state.tab===g?'on':'')+'" data-tab="'+g+'">'+({all:'الرئيسية',games:'ألعاب',apps:'تطبيقات',tools:'أدوات'})[g]+'</button>'}).join('');
@@ -120,10 +141,11 @@ function filtered(){var q=norm(state.q);var list=C.filter(function(d){
  if(state.sort==='az')list.sort(function(a,b){return a.name.localeCompare(b.name,'ar')});
  else if(state.sort==='complete')list.sort(function(a,b){return completeness(b)-completeness(a)});
  else list.sort(function(a,b){return (b.new-a.new)||a.name.localeCompare(b.name,'ar')});return list}
-function rowSec(title,list){if(!list.length)return '';return '<section><div class="sec-head"><h2>'+title+'</h2></div><div class="row">'+list.map(card).join('')+'</div></section>'}
+function rowSec(title,list){if(!list.length)return '';return '<section><div class="sec-head"><h2>'+title+'</h2></div><div class="row">'+list.map(pcard).join('')+'</div></section>'}
 function render(){renderTabs();renderCats();
  var showHome=state.tab==='all'&&!state.q&&state.cat==='all';
  $('sections').innerHTML=showHome?
+  featSec(['echoes-game','egypt-games','castle-guard-3d','galaxy-runner-3d','crazy-cairo-3d','king-of-the-river-3d','knight-arena-3d','pirate-battle-3d'].map(function(r){return C.filter(function(d){return d.repo===r})[0]}).filter(Boolean))+
   rowSec('جديد في ملعب',C.filter(function(d){return d.new}))+
   rowSec('مختارات الألعاب',C.filter(function(d){return d.group==='games'}).sort(function(a,b){return completeness(b)-completeness(a)}).slice(0,12))+
   rowSec('مختارات التطبيقات',C.filter(function(d){return d.group==='apps'}).sort(function(a,b){return completeness(b)-completeness(a)}).slice(0,12))+
@@ -140,7 +162,7 @@ function openDetail(repo){var d=C.filter(function(x){return x.repo===repo})[0];i
  var sim=C.filter(function(x){return x.repo!==repo&&(x.catLabel===d.catLabel||x.group===d.group)}).slice(0,10);
  $('dwrap').innerHTML='<button class="back" type="button" id="backBtn">‹ رجوع للمتجر</button>'
  +'<div class="dhead">'+iconHtml(d,96)+'<div><h2>'+esc(d.name)+'</h2><p class="meta" style="font-size:13px">'+esc(d.catLabel)+' • '+GROUPS[d.group]+'</p>'+(d.new?'<span class="badge">جديد</span>':'')+'</div></div>'
- +'<div class="gallery"><figure><img src="assets/shots/'+esc(d.repo)+'.webp" alt="لقطة حقيقية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>لقطة حقيقية من داخل المشروع</figcaption></figure></div>'
+ +'<div class="gallery"><figure><img src="assets/shots/'+esc(d.repo)+'.webp" alt="صورة دعائية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>صورة دعائية من داخل المشروع</figcaption></figure>'+(SHOT2.indexOf(d.repo)>=0?'<figure><img src="assets/shots/'+esc(d.repo)+'-2.webp" alt="لقطة ثانية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>لقطة ثانية من داخل المشروع</figcaption></figure>':'')+'</div>'
  +'<div class="actions"><a class="open-btn" href="'+esc(d.url)+'" target="_blank" rel="noopener">فتح الآن</a>'
  +'<a class="inst-btn" href="'+esc(d.url)+'" target="_blank" rel="noopener">تثبيت على الجهاز</a>'
  +'<button class="share-btn" type="button" id="shareBtn">مشاركة</button></div>'
