@@ -74,7 +74,7 @@ html[data-theme="light"]{--bg:#f4f6fb;--surface:#ffffff;--surface2:#eef1fa;--bor
 .gallery img{width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top;border-radius:20px;border:1px solid var(--border2);display:block;background:var(--surface2)}
 .gallery figcaption{font-size:12px;color:var(--muted);margin-top:6px;text-align:center}
 .pcard{flex:0 0 232px;scroll-snap-align:start;background:var(--surface);border:1px solid var(--border);border-radius:20px;overflow:hidden;text-align:right;color:var(--text)}
-.pcard .pshot{width:100%;height:150px;object-fit:cover;object-position:top;display:block;background:var(--surface2)}
+.pcard .pshot{width:100%;height:150px;object-fit:cover;object-position:50% 55%;display:block;background:var(--surface2)}
 .pcard .pbody{padding:12px;display:flex;gap:10px;align-items:center}
 .pcard .ic{width:52px;height:52px;border-radius:14px;flex:none}
 .pcard h3{font-size:14px;margin:0 0 3px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -82,7 +82,7 @@ html[data-theme="light"]{--bg:#f4f6fb;--surface:#ffffff;--surface2:#eef1fa;--bor
 .feat{display:flex;gap:14px;overflow-x:auto;padding:12px 2px;scroll-snap-type:x mandatory;scrollbar-width:none}
 .feat::-webkit-scrollbar{display:none}
 .fcard{position:relative;flex:0 0 min(86vw,340px);scroll-snap-align:start;border-radius:24px;overflow:hidden;border:1px solid var(--border2);background:var(--surface);color:#fff;text-align:right;padding:0;cursor:pointer}
-.fcard img.fshot{width:100%;height:300px;object-fit:cover;object-position:top;display:block}
+.fcard img.fshot{width:100%;height:300px;object-fit:cover;object-position:50% 62%;display:block}
 .fcard .fover{position:absolute;inset:auto 0 0 0;padding:44px 16px 14px;background:linear-gradient(transparent,rgba(4,8,28,.92));display:flex;gap:12px;align-items:center}
 .fcard .ic{width:56px;height:56px;border-radius:15px;flex:none}
 .fcard h3{margin:0 0 3px;font-size:17px;line-height:1.4}
@@ -123,7 +123,7 @@ function iconHtml(d,size){return '<img class="'+(size?'dicon':'ic')+'" src="asse
 function completeness(d){return (d.desc?d.desc.length:0)+(d.icon?40:0)+(d.new?10:0)}
 function card(d){return '<article class="card" data-repo="'+esc(d.repo)+'"><button type="button" class="card-open" data-open="'+esc(d.repo)+'" style="all:unset;display:block;width:100%;cursor:pointer">'+iconHtml(d)+'<h3>'+esc(d.name)+'</h3><p class="meta">'+esc(d.catLabel)+'</p>'+(d.new?'<span class="badge">جديد</span>':'')+'</button><a class="install" href="'+esc('https://mohamedelsayed16399-bit.github.io/'+d.repo+'/apk/'+d.repo+'.apk')+'" download>⬇ تنزيل APK</a></article>'}
 var SHOT2=["egypt-games", "echoes-game", "daily-muslim-app", "hikayat-series", "shop-toolkit-ar", "aadati-pro", "arabic-snake-game", "masareefy", "harb-el-cards", "hafez-cards", "ikhtar-moghamartak-ar", "kalemat-alyoum-ar", "tahaddi-almalumat", "typing-race-ar", "tasbeeh-app-ar", "galaxy-runner-3d", "econ-world-sim", "sotouh-game", "foul-man-ar", "alamna-virtual-world", "video-studio-ar", "game-engine-3d-ar", "phone-organizer", "taarafni", "speech-to-text", "shahada", "masrofy-app", "bill-split-ar", "Survey", "nile-civilization-ar", "rule-flip-ar", "face-studio-ar", "echo-loop-ar", "typing-test-ar", "pharaoh-curse-3d", "mind-arena-ar", "meme-studio-ar", "gam3eya", "countdown-ar", "speed-reader-ar", "seefy-cv", "orbit-hopper-ar", "habits-tracker-app", "focus-timer-app", "kartak-cards", "karti-card", "watsdirect-ar", "dawwarha-wheel", "js-flashcards-ar", "fatoorty-ar", "tahnea-cards", "pdfy-ar", "zakhrafha-ar", "qassemha-ar", "cairo-tower-ar", "rat-hunt-ar", "arabic-text-fixer", "masr-el-naharda"];
-function shotImg(d,cls){return '<img class="'+cls+'" src="assets/shots/'+esc(d.repo)+'.webp?v=20251225c" alt="صورة دعائية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.style.display=\'none\'">'}
+function shotImg(d,cls){return '<img class="'+cls+'" src="assets/shots/'+esc(d.repo)+'.webp?v=20251225d" alt="صورة دعائية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.style.display=\'none\'">'}
 function pcard(d){return '<article class="pcard" data-repo="'+esc(d.repo)+'"><button type="button" class="card-open" data-open="'+esc(d.repo)+'" style="all:unset;display:block;width:100%;cursor:pointer">'+shotImg(d,'pshot')+'<span class="pbody">'+iconHtml(d)+'<span><h3>'+esc(d.name)+'</h3><p class="meta">'+esc(d.catLabel)+'</p>'+(d.new?'<span class="badge">جديد</span>':'')+'</span></span></button><a class="install" href="'+esc('https://mohamedelsayed16399-bit.github.io/'+d.repo+'/apk/'+d.repo+'.apk')+'" download>⬇ تنزيل APK</a></article>'}
 function fcard(d){return '<button type="button" class="fcard" data-open="'+esc(d.repo)+'">'+shotImg(d,'fshot')+'<span class="fover">'+iconHtml(d)+'<span><h3>'+esc(d.name)+'</h3><p class="meta">'+esc(d.catLabel)+'</p></span></span></button>'}
 function featSec(list){if(!list.length)return '';return '<section><div class="sec-head"><h2>أبرز الألعاب — صور من جوه اللعب</h2></div><div class="feat">'+list.map(fcard).join('')+'</div></section>'}
@@ -162,7 +162,7 @@ function openDetail(repo){var d=C.filter(function(x){return x.repo===repo})[0];i
  var sim=C.filter(function(x){return x.repo!==repo&&(x.catLabel===d.catLabel||x.group===d.group)}).slice(0,10);
  $('dwrap').innerHTML='<button class="back" type="button" id="backBtn">‹ رجوع للمتجر</button>'
  +'<div class="dhead">'+iconHtml(d,96)+'<div><h2>'+esc(d.name)+'</h2><p class="meta" style="font-size:13px">'+esc(d.catLabel)+' • '+GROUPS[d.group]+'</p>'+(d.new?'<span class="badge">جديد</span>':'')+'</div></div>'
- +'<div class="gallery"><figure><img src="assets/shots/'+esc(d.repo)+'.webp?v=20251225c" alt="صورة دعائية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>صورة دعائية من داخل المشروع</figcaption></figure>'+(SHOT2.indexOf(d.repo)>=0?'<figure><img src="assets/shots/'+esc(d.repo)+'-2.webp?v=20251225c" alt="لقطة ثانية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>لقطة ثانية من داخل المشروع</figcaption></figure>':'')+'</div>'
+ +'<div class="gallery"><figure><img src="assets/shots/'+esc(d.repo)+'.webp?v=20251225d" alt="صورة دعائية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>صورة دعائية من داخل المشروع</figcaption></figure>'+(SHOT2.indexOf(d.repo)>=0?'<figure><img src="assets/shots/'+esc(d.repo)+'-2.webp?v=20251225d" alt="لقطة ثانية من داخل '+esc(d.name)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>لقطة ثانية من داخل المشروع</figcaption></figure>':'')+'</div>'
  +'<div class="actions"><a class="open-btn" href="'+esc(d.url)+'" target="_blank" rel="noopener">▶ افتح في المتصفح</a>'
  +'<a class="inst-btn" href="'+esc('https://mohamedelsayed16399-bit.github.io/'+d.repo+'/apk/'+d.repo+'.apk')+'" download>⬇ نزّل APK وثبّته</a>'
  +'<button class="share-btn" type="button" id="shareBtn">مشاركة</button></div>'
