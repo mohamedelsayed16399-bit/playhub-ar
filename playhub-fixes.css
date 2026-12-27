@@ -1,0 +1,17 @@
+/* ملعب — إصلاحات 2026-12-27 (ملف جديد، يُربط بعد ستايل الصفحة) */
+/* تبويبات: الأربعة ظاهرة على 360px بلا قصّ، مع مؤشر تمرير احتياطي */
+.tabs{overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 18px);mask-image:linear-gradient(to left,transparent 0,#000 18px)}
+.tabs.no-overflow{-webkit-mask-image:none;mask-image:none}
+.tab{flex:1 1 0;min-width:0;padding:0 4px;font-size:13px;white-space:nowrap}
+@media(min-width:480px){.tab{font-size:15px;padding:0 14px}}
+/* بطاقات أكثف: فراغ أقل وزر التثبيت ملتصق بالأسفل */
+.grid{gap:10px}
+.grid .card{display:flex;flex-direction:column;padding:10px}
+.grid .card .ic{width:56px;height:56px}
+.grid .card h3{min-height:0;margin:8px 0 2px}
+.grid .card .install{margin-top:auto;padding-top:0}
+.card .install{margin-top:8px}
+/* شريط سفلي معتم لا يظهر المحتوى من خلفه */
+nav.bottom{background:var(--bg)}
+/* تركيز واضح لزر الإغلاق/المشاركة */
+#detail .back:focus-visible,.share-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}

@@ -7,7 +7,15 @@
 <meta name="description" content="ملعب: متجر عربي يجمع ألعاب وتطبيقات وأدوات محمد السيد في مكان واحد، بحث وتصنيفات وتفاصيل وتثبيت.">
 <meta name="theme-color" content="#0b1026">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="manifest" href="manifest.json">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://mohamedelsayed16399-bit.github.io/playhub-ar/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ملعب – متجر الألعاب والتطبيقات العربية">
+<meta property="og:description" content="ملعب: متجر عربي يجمع ألعاب وتطبيقات وأدوات محمد السيد في مكان واحد، بحث وتصنيفات وتفاصيل وتثبيت.">
+<meta property="og:url" content="https://mohamedelsayed16399-bit.github.io/playhub-ar/">
+<meta property="og:image" content="https://mohamedelsayed16399-bit.github.io/playhub-ar/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="playhub-fixes.css">
 <script>(function(){var t=null;try{t=localStorage.getItem("playhub-theme")}catch(e){}if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)})();</script>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -195,5 +203,6 @@ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').then(
 <script src="install.js"></script>
 <div id="dl-toast" role="status" style="display:none;position:fixed;inset-inline:16px;bottom:84px;z-index:9999;background:#0b3d34;color:#fff;padding:14px 16px;border-radius:14px;font-size:15px;line-height:1.7;box-shadow:0 8px 30px rgba(0,0,0,.35)">⬇ بدأ تنزيل ملف APK… اسحب شريط الإشعارات لتحت لمتابعة التنزيل، ولما يخلص اضغط على الملف للتثبيت.</div>
 <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[download][href$=".apk"]');if(!a)return;e.preventDefault();var t=document.getElementById('dl-toast');t.style.display='block';var old=a.textContent;a.textContent='⬇ جارٍ التنزيل…';var f=document.createElement('iframe');f.style.display='none';f.src=a.href;document.body.appendChild(f);setTimeout(function(){t.style.display='none';a.textContent=old;f.remove()},8000)});</script>
+<script src="playhub-fixes.js"></script>
 </body>
 </html>
