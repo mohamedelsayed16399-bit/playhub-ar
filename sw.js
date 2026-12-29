@@ -1,6 +1,6 @@
 /* ملعب SW — جولة 2026-12-29: إصلاح خطأ صياغة كان يكسر التثبيت والتحديث،
    شبكة أولًا للصفحة، كاش للأيقونات، بلا تخزين APK. */
-const CACHE = "playhub-ar-v108-alaalkhat";
+const CACHE = "playhub-ar-v109-animr44";
 const PREFIX = "playhub-ar-";
 const CORE = ["./", "index.html", "manifest.json", "manifest.webmanifest",
   "icon.svg", "icon-192.png", "icon-512.png", "install.js",
